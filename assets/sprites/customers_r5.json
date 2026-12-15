@@ -1,0 +1,346 @@
+{
+ "sprites": {
+  "b_dock_1": {
+   "file": "b_dock_1.webp",
+   "w": 393,
+   "h": 242,
+   "anchor": [
+    195,
+    143
+   ]
+  },
+  "b_lighthouse_2": {
+   "file": "b_lighthouse_2.webp",
+   "w": 393,
+   "h": 277,
+   "anchor": [
+    195,
+    179
+   ]
+  },
+  "b_dock_2": {
+   "file": "b_dock_2.webp",
+   "w": 393,
+   "h": 231,
+   "anchor": [
+    195,
+    132
+   ]
+  },
+  "b_dock_3": {
+   "file": "b_dock_3.webp",
+   "w": 393,
+   "h": 256,
+   "anchor": [
+    195,
+    157
+   ]
+  },
+  "b_warehouse_1": {
+   "file": "b_warehouse_1.webp",
+   "w": 393,
+   "h": 234,
+   "anchor": [
+    195,
+    136
+   ]
+  },
+  "b_warehouse_2": {
+   "file": "b_warehouse_2.webp",
+   "w": 393,
+   "h": 257,
+   "anchor": [
+    195,
+    159
+   ]
+  },
+  "b_warehouse_3": {
+   "file": "b_warehouse_3.webp",
+   "w": 404,
+   "h": 280,
+   "anchor": [
+    195,
+    182
+   ]
+  },
+  "b_cannery_1": {
+   "file": "b_cannery_1.webp",
+   "w": 393,
+   "h": 238,
+   "anchor": [
+    195,
+    140
+   ]
+  },
+  "b_cannery_2": {
+   "file": "b_cannery_2.webp",
+   "w": 393,
+   "h": 256,
+   "anchor": [
+    195,
+    158
+   ]
+  },
+  "b_cannery_3": {
+   "file": "b_cannery_3.webp",
+   "w": 393,
+   "h": 288,
+   "anchor": [
+    195,
+    190
+   ]
+  },
+  "b_lighthouse_1": {
+   "file": "b_lighthouse_1.webp",
+   "w": 393,
+   "h": 249,
+   "anchor": [
+    195,
+    151
+   ]
+  },
+  "b_lighthouse_3": {
+   "file": "b_lighthouse_3.webp",
+   "w": 393,
+   "h": 306,
+   "anchor": [
+    195,
+    208
+   ]
+  },
+  "b_terminal_1": {
+   "file": "b_terminal_1.webp",
+   "w": 788,
+   "h": 469,
+   "anchor": [
+    387,
+    274
+   ]
+  },
+  "b_terminal_2": {
+   "file": "b_terminal_2.webp",
+   "w": 800,
+   "h": 485,
+   "anchor": [
+    399,
+    290
+   ]
+  },
+  "b_solar_1": {
+   "file": "b_solar_1.webp",
+   "w": 393,
+   "h": 225,
+   "anchor": [
+    195,
+    127
+   ]
+  },
+  "b_solar_2": {
+   "file": "b_solar_2.webp",
+   "w": 393,
+   "h": 232,
+   "anchor": [
+    195,
+    134
+   ]
+  },
+  "b_solar_3": {
+   "file": "b_solar_3.webp",
+   "w": 401,
+   "h": 259,
+   "anchor": [
+    195,
+    161
+   ]
+  },
+  "b_wind_1": {
+   "file": "b_wind_1.webp",
+   "w": 393,
+   "h": 316,
+   "anchor": [
+    195,
+    218
+   ]
+  },
+  "b_wind_2": {
+   "file": "b_wind_2.webp",
+   "w": 393,
+   "h": 318,
+   "anchor": [
+    195,
+    220
+   ]
+  },
+  "b_wind_3": {
+   "file": "b_wind_3.webp",
+   "w": 395,
+   "h": 355,
+   "anchor": [
+    195,
+    257
+   ]
+  },
+  "b_battery_1": {
+   "file": "b_battery_1.webp",
+   "w": 393,
+   "h": 205,
+   "anchor": [
+    195,
+    107
+   ]
+  },
+  "b_battery_2": {
+   "file": "b_battery_2.webp",
+   "w": 393,
+   "h": 215,
+   "anchor": [
+    195,
+    117
+   ]
+  },
+  "b_battery_3": {
+   "file": "b_battery_3.webp",
+   "w": 393,
+   "h": 235,
+   "anchor": [
+    195,
+    137
+   ]
+  },
+  "b_recycling_1": {
+   "file": "b_recycling_1.webp",
+   "w": 393,
+   "h": 231,
+   "anchor": [
+    195,
+    133
+   ]
+  },
+  "b_recycling_2": {
+   "file": "b_recycling_2.webp",
+   "w": 393,
+   "h": 248,
+   "anchor": [
+    195,
+    150
+   ]
+  },
+  "b_recycling_3": {
+   "file": "b_recycling_3.webp",
+   "w": 394,
+   "h": 273,
+   "anchor": [
+    195,
+    175
+   ]
+  },
+  "b_solarpark_1": {
+   "file": "b_solarpark_1.webp",
+   "w": 782,
+   "h": 398,
+   "anchor": [
+    387,
+    204
+   ]
+  },
+  "b_solarpark_2": {
+   "file": "b_solarpark_2.webp",
+   "w": 782,
+   "h": 588,
+   "anchor": [
+    387,
+    394
+   ]
+  },
+  "amb_boat_0": {
+   "file": "amb_boat_0.webp",
+   "w": 256,
+   "h": 192,
+   "anchor": [
+    128.0,
+    96.0
+   ]
+  },
+  "amb_boat_1": {
+   "file": "amb_boat_1.webp",
+   "w": 256,
+   "h": 288,
+   "anchor": [
+    128.0,
+    144.0
+   ]
+  },
+  "amb_boat_2": {
+   "file": "amb_boat_2.webp",
+   "w": 256,
+   "h": 192,
+   "anchor": [
+    128.0,
+    96.0
+   ]
+  },
+  "amb_turbine_0": {
+   "file": "amb_turbine_0.webp",
+   "w": 448,
+   "h": 576,
+   "anchor": [
+    224.0,
+    482.0
+   ]
+  },
+  "amb_turbine_1": {
+   "file": "amb_turbine_1.webp",
+   "w": 448,
+   "h": 576,
+   "anchor": [
+    224.0,
+    482.0
+   ]
+  },
+  "amb_turbine_2": {
+   "file": "amb_turbine_2.webp",
+   "w": 448,
+   "h": 576,
+   "anchor": [
+    224.0,
+    482.0
+   ]
+  },
+  "amb_turbine_3": {
+   "file": "amb_turbine_3.webp",
+   "w": 448,
+   "h": 576,
+   "anchor": [
+    224.0,
+    482.0
+   ]
+  },
+  "b_gasplant_1": {
+   "file": "b_gasplant_1.webp",
+   "w": 395,
+   "h": 226,
+   "anchor": [
+    195,
+    128
+   ]
+  },
+  "b_gasplant_2": {
+   "file": "b_gasplant_2.webp",
+   "w": 404,
+   "h": 245,
+   "anchor": [
+    195,
+    147
+   ]
+  },
+  "b_gasplant_3": {
+   "file": "b_gasplant_3.webp",
+   "w": 435,
+   "h": 266,
+   "anchor": [
+    199,
+    168
+   ]
+  }
+ }
+}

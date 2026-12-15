@@ -1,0 +1,744 @@
+{
+  "_note": "Neighbourhood rules of a city with a `neighbors` graph (cityN.json). zoneMatchBonus = fraction a building gains on a parcel of its own zone (zones are soft). serviceReach: a service (school, clinic, ...) counts with floor + (1-floor) * min(1, share of all housing within `hops` parcels / fullShare). rules: a / b = building id | tag | '*'; onA hits the parcel holding a, onB the one holding b; cap = fraction of a house's capacity, yield = fraction of a trade building's income, sat = satisfaction points of the whole city (sum of all pairs, capped by satCap). satToPct = the preview counts one satisfaction point as this many percent. move = price of moving a finished building to another empty parcel (minutes of nominal income, at least minCost). stage1 = the complete override used by the stage-1 city (keys replace the ones above): its neighbourhood is the heart of the stage.",
+  "version": 1,
+  "zoneMatchBonus": 0.15,
+  "serviceReach": {
+    "hops": 2,
+    "floor": 0.35,
+    "fullShare": 0.5
+  },
+  "satCap": 10,
+  "satToPct": 4,
+  "move": {
+    "costMinutes": 0.5,
+    "minCost": 60
+  },
+  "rules": [
+    {
+      "a": "park",
+      "b": "house",
+      "onB": {
+        "cap": 0.12,
+        "sat": 1.2
+      }
+    },
+    {
+      "a": "park",
+      "b": "shop",
+      "onB": {
+        "yield": 0.1
+      }
+    },
+    {
+      "a": "industrial",
+      "b": "house",
+      "onB": {
+        "cap": -0.1,
+        "sat": -1.5
+      }
+    },
+    {
+      "a": "industrial",
+      "b": "park",
+      "onB": {
+        "sat": -0.5
+      }
+    },
+    {
+      "a": "shop",
+      "b": "shop",
+      "onA": {
+        "yield": -0.25
+      },
+      "onB": {
+        "yield": -0.25
+      }
+    },
+    {
+      "a": "shop",
+      "b": "house",
+      "onA": {
+        "yield": 0.2
+      },
+      "onB": {
+        "sat": 0.4
+      }
+    },
+    {
+      "a": "workshop",
+      "b": "shop",
+      "onA": {
+        "yield": 0.1
+      },
+      "onB": {
+        "yield": 0.15
+      }
+    },
+    {
+      "a": "workshop",
+      "b": "workshop",
+      "onA": {
+        "yield": 0.15
+      },
+      "onB": {
+        "yield": 0.15
+      }
+    },
+    {
+      "a": "school",
+      "b": "house",
+      "onB": {
+        "sat": 0.3
+      }
+    },
+    {
+      "a": "clinic",
+      "b": "house",
+      "onB": {
+        "sat": 0.3
+      }
+    }
+  ],
+  "stage1": {
+    "zoneMatchBonus": 0.05,
+    "serviceReach": {
+      "hops": 2,
+      "floor": 0.4,
+      "fullShare": 0.4
+    },
+    "satCap": 28,
+    "satToPct": 6,
+    "move": {
+      "costMinutes": 0.5,
+      "minCost": 60
+    },
+    "rules": [
+      {
+        "a": "park",
+        "b": "house",
+        "onB": {
+          "cap": 0.1,
+          "sat": 10.0
+        }
+      },
+      {
+        "a": "park",
+        "b": "shop",
+        "onB": {
+          "yield": 0.1,
+          "sat": 1.0
+        }
+      },
+      {
+        "a": "industrial",
+        "b": "house",
+        "onB": {
+          "cap": -0.3,
+          "sat": -12.0
+        }
+      },
+      {
+        "a": "industrial",
+        "b": "park",
+        "onB": {
+          "sat": -4.0
+        }
+      },
+      {
+        "a": "industrial",
+        "b": "school",
+        "onB": {
+          "sat": -5.0
+        }
+      },
+      {
+        "a": "industrial",
+        "b": "clinic",
+        "onB": {
+          "sat": -5.0
+        }
+      },
+      {
+        "a": "shop",
+        "b": "shop",
+        "onA": {
+          "yield": -0.5,
+          "sat": -1.0
+        },
+        "onB": {
+          "yield": -0.5,
+          "sat": -1.0
+        }
+      },
+      {
+        "a": "shop",
+        "b": "house",
+        "onA": {
+          "yield": 0.35
+        },
+        "onB": {
+          "sat": 3.0
+        }
+      },
+      {
+        "a": "workshop",
+        "b": "shop",
+        "onA": {
+          "yield": 0.15,
+          "sat": 2.0
+        },
+        "onB": {
+          "yield": 0.2,
+          "sat": 2.0
+        }
+      },
+      {
+        "a": "workshop",
+        "b": "workshop",
+        "onA": {
+          "yield": 0.25
+        },
+        "onB": {
+          "yield": 0.25
+        }
+      },
+      {
+        "a": "school",
+        "b": "house",
+        "onB": {
+          "sat": 1.5
+        }
+      },
+      {
+        "a": "clinic",
+        "b": "house",
+        "onB": {
+          "sat": 1.5
+        }
+      },
+      {
+        "a": "house",
+        "b": "house",
+        "onA": {
+          "cap": -0.08,
+          "sat": -0.75
+        },
+        "onB": {
+          "cap": -0.08,
+          "sat": -0.75
+        }
+      },
+      {
+        "a": "school",
+        "b": "school",
+        "onA": {
+          "sat": -0.75
+        },
+        "onB": {
+          "sat": -0.75
+        }
+      },
+      {
+        "a": "clinic",
+        "b": "clinic",
+        "onA": {
+          "sat": -0.75
+        },
+        "onB": {
+          "sat": -0.75
+        }
+      },
+      {
+        "a": "park",
+        "b": "school",
+        "onB": {
+          "sat": 3.0
+        }
+      },
+      {
+        "a": "park",
+        "b": "clinic",
+        "onB": {
+          "sat": 3.0
+        }
+      },
+      {
+        "a": "workshop",
+        "b": "house",
+        "onB": {
+          "cap": -0.05,
+          "sat": -0.5
+        }
+      },
+      {
+        "a": "workshop",
+        "b": "park",
+        "onB": {
+          "sat": -1.0
+        }
+      },
+      {
+        "a": "industrial",
+        "b": "shop",
+        "onB": {
+          "sat": -1.0
+        }
+      }
+    ]
+  },
+  "stage2": {
+    "_note": "Stage 2 (town): reach 3 parcels (the town is wider), power lines scar houses but light workshops, water fronts and green corridors lift the town, police make shops and homes safe, school + clinic make a civic centre.",
+    "zoneMatchBonus": 0.05,
+    "serviceReach": {
+      "hops": 3,
+      "floor": 0.4,
+      "fullShare": 0.45
+    },
+    "satCap": 40,
+    "satToPct": 6,
+    "move": {
+      "costMinutes": 0.5,
+      "minCost": 600
+    },
+    "rules": [
+      {
+        "a": "park",
+        "b": "house",
+        "onB": {
+          "cap": 0.1,
+          "sat": 2.5
+        }
+      },
+      {
+        "a": "park",
+        "b": "shop",
+        "onB": {
+          "yield": 0.1,
+          "sat": 1.0
+        }
+      },
+      {
+        "a": "park",
+        "b": "park",
+        "onA": {
+          "sat": 1.5
+        },
+        "onB": {
+          "sat": 1.5
+        }
+      },
+      {
+        "a": "water",
+        "b": "park",
+        "onB": {
+          "sat": 1.5
+        }
+      },
+      {
+        "a": "water",
+        "b": "house",
+        "onB": {
+          "cap": 0.08,
+          "sat": 1.0
+        }
+      },
+      {
+        "a": "dump",
+        "b": "house",
+        "onB": {
+          "cap": -0.45,
+          "sat": -15.0
+        }
+      },
+      {
+        "a": "dump",
+        "b": "park",
+        "onB": {
+          "sat": -6.0
+        }
+      },
+      {
+        "a": "dump",
+        "b": "civic",
+        "onB": {
+          "sat": -8.0
+        }
+      },
+      {
+        "a": "dump",
+        "b": "shop",
+        "onB": {
+          "sat": -1.0
+        }
+      },
+      {
+        "a": "power",
+        "b": "house",
+        "onB": {
+          "cap": -0.2,
+          "sat": -5.0
+        }
+      },
+      {
+        "a": "power",
+        "b": "workshop",
+        "onB": {
+          "yield": 0.3
+        }
+      },
+      {
+        "a": "guard",
+        "b": "house",
+        "onB": {
+          "sat": 2.0
+        }
+      },
+      {
+        "a": "guard",
+        "b": "shop",
+        "onB": {
+          "yield": 0.25
+        }
+      },
+      {
+        "a": "school",
+        "b": "clinic",
+        "onA": {
+          "sat": 1.5
+        },
+        "onB": {
+          "sat": 1.5
+        }
+      },
+      {
+        "a": "school",
+        "b": "shop",
+        "onB": {
+          "yield": 0.2
+        }
+      },
+      {
+        "a": "shop",
+        "b": "shop",
+        "onA": {
+          "yield": -0.5,
+          "sat": -2.0
+        },
+        "onB": {
+          "yield": -0.5,
+          "sat": -2.0
+        }
+      },
+      {
+        "a": "shop",
+        "b": "house",
+        "onA": {
+          "yield": 0.35
+        },
+        "onB": {
+          "sat": 3.0
+        }
+      },
+      {
+        "a": "workshop",
+        "b": "shop",
+        "onA": {
+          "yield": 0.15,
+          "sat": 2.0
+        },
+        "onB": {
+          "yield": 0.2,
+          "sat": 2.0
+        }
+      },
+      {
+        "a": "workshop",
+        "b": "workshop",
+        "onA": {
+          "yield": 0.25
+        },
+        "onB": {
+          "yield": 0.25
+        }
+      },
+      {
+        "a": "workshop",
+        "b": "house",
+        "onB": {
+          "cap": -0.1,
+          "sat": -5.0
+        }
+      },
+      {
+        "a": "workshop",
+        "b": "park",
+        "onB": {
+          "sat": -3.0
+        }
+      },
+      {
+        "a": "house",
+        "b": "house",
+        "onA": {
+          "cap": -0.08,
+          "sat": -3.0
+        },
+        "onB": {
+          "cap": -0.08,
+          "sat": -3.0
+        }
+      },
+      {
+        "a": "civic",
+        "b": "house",
+        "onB": {
+          "sat": 1.5
+        }
+      },
+      {
+        "a": "park",
+        "b": "civic",
+        "onB": {
+          "sat": 1.5
+        }
+      }
+    ]
+  },
+  "stage3": {
+    "_note": "Stage 3 (city): industry pollutes (houses, schools, parks, water) but a cluster of factories pays and a fire station guards them; the university is a landmark whose halo lifts every neighbour and tourists feed shops next to it and next to parks.",
+    "zoneMatchBonus": 0.05,
+    "serviceReach": {
+      "hops": 2,
+      "floor": 0.4,
+      "fullShare": 0.4
+    },
+    "satCap": 34,
+    "satToPct": 6,
+    "move": {
+      "costMinutes": 0.5,
+      "minCost": 4500
+    },
+    "rules": [
+      {
+        "a": "park",
+        "b": "house",
+        "onB": {
+          "cap": 0.1,
+          "sat": 2.5
+        }
+      },
+      {
+        "a": "park",
+        "b": "shop",
+        "onB": {
+          "yield": 0.25,
+          "sat": 1.0
+        }
+      },
+      {
+        "a": "industrial",
+        "b": "house",
+        "onB": {
+          "cap": -0.4,
+          "sat": -14.0
+        }
+      },
+      {
+        "a": "industrial",
+        "b": "school",
+        "onB": {
+          "sat": -5.0
+        }
+      },
+      {
+        "a": "industrial",
+        "b": "clinic",
+        "onB": {
+          "sat": -5.0
+        }
+      },
+      {
+        "a": "industrial",
+        "b": "park",
+        "onB": {
+          "sat": -4.0
+        }
+      },
+      {
+        "a": "industrial",
+        "b": "water",
+        "onB": {
+          "sat": -2.5
+        }
+      },
+      {
+        "a": "industrial",
+        "b": "shop",
+        "onB": {
+          "sat": -1.0
+        }
+      },
+      {
+        "a": "industrial",
+        "b": "landmark",
+        "onB": {
+          "sat": -6.0
+        }
+      },
+      {
+        "a": "workshop",
+        "b": "workshop",
+        "onA": {
+          "yield": 0.3
+        },
+        "onB": {
+          "yield": 0.3
+        }
+      },
+      {
+        "a": "firestation",
+        "b": "workshop",
+        "onB": {
+          "yield": 0.2
+        }
+      },
+      {
+        "a": "guard",
+        "b": "house",
+        "onB": {
+          "sat": 1.5
+        }
+      },
+      {
+        "a": "landmark",
+        "b": "house",
+        "onB": {
+          "cap": 0.1,
+          "sat": 2.0
+        }
+      },
+      {
+        "a": "landmark",
+        "b": "shop",
+        "onB": {
+          "yield": 0.3,
+          "sat": 1.0
+        }
+      },
+      {
+        "a": "landmark",
+        "b": "park",
+        "onB": {
+          "sat": 2.0
+        }
+      },
+      {
+        "a": "landmark",
+        "b": "school",
+        "onB": {
+          "sat": 1.0
+        }
+      },
+      {
+        "a": "water",
+        "b": "house",
+        "onB": {
+          "cap": 0.06,
+          "sat": 1.0
+        }
+      },
+      {
+        "a": "shop",
+        "b": "shop",
+        "onA": {
+          "yield": -0.5,
+          "sat": -2.0
+        },
+        "onB": {
+          "yield": -0.5,
+          "sat": -2.0
+        }
+      },
+      {
+        "a": "shop",
+        "b": "house",
+        "onA": {
+          "yield": 0.35
+        },
+        "onB": {
+          "sat": 3.0
+        }
+      },
+      {
+        "a": "workshop",
+        "b": "shop",
+        "onA": {
+          "yield": 0.15
+        },
+        "onB": {
+          "yield": 0.2
+        }
+      },
+      {
+        "a": "house",
+        "b": "house",
+        "onA": {
+          "cap": -0.08,
+          "sat": -3.0
+        },
+        "onB": {
+          "cap": -0.08,
+          "sat": -3.0
+        }
+      },
+      {
+        "a": "school",
+        "b": "house",
+        "onB": {
+          "sat": 1.5
+        }
+      },
+      {
+        "a": "clinic",
+        "b": "house",
+        "onB": {
+          "sat": 1.5
+        }
+      },
+      {
+        "a": "school",
+        "b": "school",
+        "onA": {
+          "sat": -2.0
+        },
+        "onB": {
+          "sat": -2.0
+        }
+      },
+      {
+        "a": "clinic",
+        "b": "clinic",
+        "onA": {
+          "sat": -2.0
+        },
+        "onB": {
+          "sat": -2.0
+        }
+      },
+      {
+        "a": "park",
+        "b": "school",
+        "onB": {
+          "sat": 1.5
+        }
+      },
+      {
+        "a": "park",
+        "b": "clinic",
+        "onB": {
+          "sat": 1.5
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,223 @@
+{
+ "incident_fire": {
+  "en": "Fire",
+  "ar": "حريق",
+  "tr": "Yangın"
+ },
+ "incident_leak": {
+  "en": "Water leak",
+  "ar": "تسرّب ماء",
+  "tr": "Su kaçağı"
+ },
+ "incident_blackout": {
+  "en": "Blackout",
+  "ar": "انقطاع كهرباء",
+  "tr": "Elektrik kesintisi"
+ },
+ "incident_sickness": {
+  "en": "Sick residents",
+  "ar": "مرضى في الحي",
+  "tr": "Hasta sakinler"
+ },
+ "crew_general": {
+  "en": "Crew",
+  "ar": "فريق",
+  "tr": "Ekip"
+ },
+ "crew_fire": {
+  "en": "Fire crew",
+  "ar": "فريق إطفاء",
+  "tr": "İtfaiye ekibi"
+ },
+ "crew_repair": {
+  "en": "Repair crew",
+  "ar": "فريق صيانة",
+  "tr": "Onarım ekibi"
+ },
+ "crew_medical": {
+  "en": "Medical crew",
+  "ar": "فريق طبي",
+  "tr": "Sağlık ekibi"
+ },
+ "emgIncident": {
+  "en": "{kind}: send a crew",
+  "ar": "{kind}: أرسل فريقاً",
+  "tr": "{kind}: ekip gönder"
+ },
+ "@emgIncident": {
+  "placeholders": {
+   "kind": {
+    "type": "String"
+   }
+  }
+ },
+ "emgCrewsBusy": {
+  "en": "All crews are busy",
+  "ar": "كل الفرق مشغولة",
+  "tr": "Tüm ekipler meşgul"
+ },
+ "emgIncidentLost": {
+  "en": "{kind} not stopped: -{coins}",
+  "ar": "لم يُوقَف: {kind} ‎-{coins}",
+  "tr": "{kind} durdurulamadı: -{coins}"
+ },
+ "@emgIncidentLost": {
+  "placeholders": {
+   "kind": {
+    "type": "String"
+   },
+   "coins": {
+    "type": "String"
+   }
+  }
+ },
+ "emgIncidentSaved": {
+  "en": "{kind} handled: +{coins}",
+  "ar": "تمت المعالجة: {kind} ‎+{coins}",
+  "tr": "{kind} halledildi: +{coins}"
+ },
+ "@emgIncidentSaved": {
+  "placeholders": {
+   "kind": {
+    "type": "String"
+   },
+   "coins": {
+    "type": "String"
+   }
+  }
+ },
+ "finaleWave": {
+  "en": "Wave {n} of {total}",
+  "ar": "الموجة {n}/{total}",
+  "tr": "Dalga {n}/{total}"
+ },
+ "@finaleWave": {
+  "placeholders": {
+   "n": {
+    "type": "String"
+   },
+   "total": {
+    "type": "String"
+   }
+  }
+ },
+ "finalePrep": {
+  "en": "Prepare: pick {n} of 4 ({picked}/{n})",
+  "ar": "استعدّ: اختر {n} من 4 ({picked}/{n})",
+  "tr": "Hazırlan: 4 seçenekten {n} seç ({picked}/{n})"
+ },
+ "@finalePrep": {
+  "placeholders": {
+   "n": {
+    "type": "String"
+   },
+   "picked": {
+    "type": "String"
+   }
+  }
+ },
+ "finalePickParcel": {
+  "en": "Tap a building",
+  "ar": "المس مبنى",
+  "tr": "Bir binaya dokun"
+ },
+ "finaleOptBarrier": {
+  "en": "Barriers",
+  "ar": "حواجز",
+  "tr": "Bariyer"
+ },
+ "finaleOptGenerator": {
+  "en": "Backup power",
+  "ar": "مولّد",
+  "tr": "Jeneratör"
+ },
+ "finaleOptCrew": {
+  "en": "Crew",
+  "ar": "فريق",
+  "tr": "Ekip"
+ },
+ "finaleOptShelter": {
+  "en": "Shelter",
+  "ar": "ملجأ",
+  "tr": "Sığınak"
+ },
+ "finaleDescBarrier": {
+  "en": "A building and its neighbours: hits there do only light damage.",
+  "ar": "مبنى وجيرانه: الضربات هناك تسبّب ضرراً خفيفاً فقط.",
+  "tr": "Bir bina ve komşuları: oradaki darbeler sadece hafif hasar verir."
+ },
+ "finaleDescGenerator": {
+  "en": "One building is safe: nothing can hit it.",
+  "ar": "مبنى واحد آمن: لا شيء يصيبه.",
+  "tr": "Tek bir bina güvende: hiçbir şey ona zarar vermez."
+ },
+ "finaleDescCrew": {
+  "en": "One more crew for the waves.",
+  "ar": "فريق إضافي طوال الموجات.",
+  "tr": "Dalgalar için bir ekip daha."
+ },
+ "finaleDescShelter": {
+  "en": "Residents are safe: half the mood loss, faster repairs.",
+  "ar": "السكان في أمان: نصف خسارة الرضا وإصلاح أسرع.",
+  "tr": "Sakinler güvende: moral kaybı yarıya iner, onarım hızlanır."
+ },
+ "finaleDescDefault": {
+  "en": "Pick 2 preparations, then press Ready.",
+  "ar": "اختر استعدادين ثم اضغط جاهز.",
+  "tr": "2 hazırlık seç, sonra Hazır'a bas."
+ },
+ "finaleReady": {
+  "en": "Ready",
+  "ar": "جاهز",
+  "tr": "Hazır"
+ },
+ "finaleResultTitle": {
+  "en": "The storm is over",
+  "ar": "انتهت الكارثة",
+  "tr": "Afet sona erdi"
+ },
+ "finaleResultSaved": {
+  "en": "{saved} of {total} hits stopped",
+  "ar": "تم إيقاف {saved} من {total} ضربة",
+  "tr": "{total} darbenin {saved} tanesi durduruldu"
+ },
+ "@finaleResultSaved": {
+  "placeholders": {
+   "saved": {
+    "type": "String"
+   },
+   "total": {
+    "type": "String"
+   }
+  }
+ },
+ "finaleResultReward": {
+  "en": "Reward: {coins}",
+  "ar": "المكافأة: {coins}",
+  "tr": "Ödül: {coins}"
+ },
+ "@finaleResultReward": {
+  "placeholders": {
+   "coins": {
+    "type": "String"
+   }
+  }
+ },
+ "finaleResultOk": {
+  "en": "Continue",
+  "ar": "متابعة",
+  "tr": "Devam"
+ },
+ "finaleStars": {
+  "en": "{n} stars",
+  "ar": "{n} نجوم",
+  "tr": "{n} yıldız"
+ },
+ "@finaleStars": {
+  "placeholders": {
+   "n": {
+    "type": "String"
+   }
+  }
+ }
+}

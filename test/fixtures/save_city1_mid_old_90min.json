@@ -1,0 +1,352 @@
+{
+ "v": 3,
+ "rw": 4,
+ "stage": 0,
+ "done": false,
+ "ready": false,
+ "coins": 160383748.5349909,
+ "total": 1891198854.5034811,
+ "levels": [
+  10,
+  10,
+  8
+ ],
+ "pending": [
+  26656.448883251738,
+  0.0,
+  1110808.678419354
+ ],
+ "auto": [
+  true,
+  false,
+  false
+ ],
+ "mgrAssigned": [
+  null,
+  null,
+  null
+ ],
+ "gems": 9,
+ "sld": 0,
+ "mod": 0,
+ "gxt": 0,
+ "lgx": -1000000000.0,
+ "fua": 0,
+ "pls": 5400.000000002114,
+ "rqs": [
+  "bakery_queue",
+  "new_neighbour",
+  "water_leak",
+  "rainy_roofs",
+  "garden_club",
+  "clinic_night",
+  "dry_well",
+  "market_day",
+  "stray_dogs",
+  "tool_shed",
+  "trade_fair",
+  "fire_safety",
+  "street_music",
+  "lost_cat",
+  "park_bench",
+  "crow_fields",
+  "old_clock",
+  "too_noisy",
+  "bridge_toll",
+  "library_corner",
+  "school_trip",
+  "school_trip_thanks",
+  "power_flicker",
+  "night_market",
+  "festival_lights",
+  "shelter_drill",
+  "festival_crowd"
+ ],
+ "fst": [
+  3,
+  0,
+  0,
+  0,
+  0
+ ],
+ "gd": 6,
+ "gdb": 0,
+ "rqp": null,
+ "rqd": {},
+ "rqt": 73.18088454655162,
+ "rqbp": 0.0,
+ "rqbl": 0.0,
+ "rqa": 40,
+ "cn": {
+  "b": {},
+  "g": {},
+  "sp": 0
+ },
+ "rg": {
+  "rec": {
+   "village": {
+    "f": false,
+    "g": false,
+    "m": false,
+    "fs": 3,
+    "ri": 0.0,
+    "ps": 0.0
+   }
+  },
+  "ms": [],
+  "act": "village"
+ },
+ "ch": {
+  "ld": 0,
+  "d": [],
+  "st": 0,
+  "bst": 0,
+  "lc": 0,
+  "sp": [],
+  "td": 0
+ },
+ "chs": 0,
+ "dco": [],
+ "lm": {},
+ "nt": {
+  "n": 0,
+  "bk": 0,
+  "ch": [],
+  "ts": 5400.000000002114,
+  "bt": 0.0,
+  "h": []
+ },
+ "pk": {
+  "d": 0,
+  "m": 0,
+  "f": 0
+ },
+ "stats": {
+  "c": 2693,
+  "v": 44,
+  "g": 27,
+  "u": 27,
+  "b": 4,
+  "ac": 269
+ },
+ "life": {
+  "c": 2693,
+  "v": 44,
+  "g": 27,
+  "u": 27,
+  "b": 4,
+  "ac": 269,
+  "sc": 0,
+  "bb": 3,
+  "dp": 0,
+  "hb": 11,
+  "ps": 2,
+  "mp": 141,
+  "ms": 5,
+  "cb": 44,
+  "db": 4,
+  "mx": 100,
+  "ad": 0
+ },
+ "seen": [],
+ "ach": [
+  "land1",
+  "houses5",
+  "city10",
+  "collect50",
+  "stars5",
+  "happy80",
+  "happy95",
+  "vip3",
+  "gold5",
+  "collect500",
+  "combo4",
+  "vip25"
+ ],
+ "lpd": 0,
+ "slots": [
+  {
+   "i": 27,
+   "b": 0.0,
+   "m": 0
+  },
+  null,
+  null
+ ],
+ "qh": 27,
+ "qc": 27,
+ "qf": true,
+ "dd": 0,
+ "dday": -1,
+ "boost": 0.0,
+ "saved": 0,
+ "first": 0,
+ "sess": 0,
+ "loc": "",
+ "snd": true,
+ "mus": true,
+ "city": {
+  "pc": [
+   [
+    "house",
+    3,
+    2,
+    0.0
+   ],
+   [
+    "clinic",
+    3,
+    2,
+    0.0
+   ],
+   [
+    "school",
+    3,
+    2,
+    0.0
+   ],
+   [
+    "house",
+    2,
+    2,
+    0.0
+   ],
+   [
+    "house",
+    2,
+    2,
+    0.0
+   ],
+   [
+    "school",
+    2,
+    2,
+    0.0
+   ],
+   [
+    "shelter",
+    3,
+    2,
+    0.0
+   ],
+   [
+    "power",
+    2,
+    2,
+    0.0
+   ],
+   [
+    "water",
+    2,
+    2,
+    0.0
+   ],
+   [
+    "park",
+    2,
+    2,
+    0.0
+   ],
+   [
+    "park",
+    2,
+    2,
+    0.0
+   ],
+   [
+    "house",
+    2,
+    2,
+    0.0
+   ],
+   [
+    "clinic",
+    2,
+    2,
+    0.0
+   ],
+   [
+    "house",
+    2,
+    2,
+    0.0
+   ],
+   [
+    "waste",
+    3,
+    2,
+    0.0
+   ],
+   [
+    "shop",
+    3,
+    2,
+    0.0
+   ],
+   [
+    "workshop",
+    3,
+    2,
+    0.0
+   ],
+   [
+    "workshop",
+    3,
+    2,
+    0.0
+   ]
+  ],
+  "ds": [
+   "core",
+   "east",
+   "north",
+   "south",
+   "west"
+  ],
+  "pop": 141.26,
+  "pol": "cheap",
+  "pb": [],
+  "age": 5400.000000002114,
+  "ss": 5311.900000001793,
+  "cd": {},
+  "n": 2,
+  "k": [
+   "garbage",
+   "outbreak"
+  ],
+  "b": 0.0,
+  "sat": 98.63602791196938,
+  "mp": 141,
+  "ms": 5,
+  "mx": 100.0,
+  "ind": [
+   99.99999999999822,
+   99.99999999999822,
+   99.99999999999822,
+   99.99999999999822,
+   99.99999999999822,
+   100.0,
+   99.99999999999822,
+   0.0
+  ],
+  "lt": 0.0,
+  "hd": {
+   "60": 5236.90000000152,
+   "65": 5206.900000001411
+  },
+  "ev": [
+   0,
+   1
+  ],
+  "ew": {},
+  "dt": 0.0,
+  "uf": false,
+  "mo": 4,
+  "cp": 44,
+  "ds_surv": 1,
+  "ds_dmg": 0.0,
+  "ds_1st": false,
+  "ds_res": true,
+  "ds_time": 0.0
+ }
+}

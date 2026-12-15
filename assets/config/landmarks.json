@@ -1,0 +1,520 @@
+{
+ "version": 1,
+ "maxParallel": 2,
+ "speedupGemsPerMinute": 1,
+ "effectCaps": {
+  "satisfaction_pct": 9,
+  "request_reward_pct": 17,
+  "warning_extra_sec": 16,
+  "upgrade_discount_pct": 6,
+  "challenge_reward_pct": 12,
+  "recovery_speed_pct": 12,
+  "collect_bonus_pct": 8,
+  "offline_cap_hours": 2,
+  "transport_speed_pct": 20,
+  "income_pct": 10,
+  "build_discount_pct": 6,
+  "service_range_pct": 8,
+  "upkeep_discount_pct": 15,
+  "disaster_damage_reduction_pct": 10,
+  "region_income_pct": 12,
+  "crew_speed_pct": 20,
+  "term_star_bonus_pct": 5,
+  "adjacency_bonus_pct": 10,
+  "landmark_discount_pct": 5
+ },
+ "landmarks": [
+  {
+   "id": "town_clock_tower",
+   "unlockStars": 0,
+   "halo": "F2C94C",
+   "stages": [
+    {
+     "coinHours": 1.0,
+     "gems": 0,
+     "workSeconds": 300
+    },
+    {
+     "coinHours": 1.5,
+     "gems": 10,
+     "workSeconds": 600
+    },
+    {
+     "coinHours": 2.5,
+     "gems": 15,
+     "workSeconds": 900
+    }
+   ],
+   "effects": {
+    "satisfaction_pct": 1.5
+   }
+  },
+  {
+   "id": "grand_fountain",
+   "unlockStars": 1,
+   "halo": "56CCF2",
+   "stages": [
+    {
+     "coinHours": 1.0,
+     "gems": 0,
+     "workSeconds": 300
+    },
+    {
+     "coinHours": 1.5,
+     "gems": 12,
+     "workSeconds": 600
+    },
+    {
+     "coinHours": 3.0,
+     "gems": 18,
+     "workSeconds": 900
+    }
+   ],
+   "effects": {
+    "request_reward_pct": 3
+   }
+  },
+  {
+   "id": "lighthouse",
+   "unlockStars": 3,
+   "halo": "F2994A",
+   "stages": [
+    {
+     "coinHours": 1.0,
+     "gems": 0,
+     "workSeconds": 300
+    },
+    {
+     "coinHours": 2.0,
+     "gems": 16,
+     "workSeconds": 600
+    },
+    {
+     "coinHours": 3.0,
+     "gems": 24,
+     "workSeconds": 900
+    },
+    {
+     "coinHours": 5.0,
+     "gems": 32,
+     "workSeconds": 1200
+    }
+   ],
+   "effects": {
+    "warning_extra_sec": 4
+   }
+  },
+  {
+   "id": "old_library",
+   "unlockStars": 3,
+   "halo": "BB6BD9",
+   "stages": [
+    {
+     "coinHours": 1.0,
+     "gems": 0,
+     "workSeconds": 300
+    },
+    {
+     "coinHours": 2.0,
+     "gems": 16,
+     "workSeconds": 600
+    },
+    {
+     "coinHours": 3.0,
+     "gems": 24,
+     "workSeconds": 900
+    },
+    {
+     "coinHours": 5.0,
+     "gems": 32,
+     "workSeconds": 1200
+    }
+   ],
+   "effects": {
+    "upgrade_discount_pct": 1.5,
+    "challenge_reward_pct": 3
+   }
+  },
+  {
+   "id": "botanical_garden",
+   "unlockStars": 4,
+   "halo": "6FCF97",
+   "stages": [
+    {
+     "coinHours": 1.5,
+     "gems": 0,
+     "workSeconds": 300
+    },
+    {
+     "coinHours": 2.0,
+     "gems": 18,
+     "workSeconds": 600
+    },
+    {
+     "coinHours": 3.5,
+     "gems": 27,
+     "workSeconds": 900
+    },
+    {
+     "coinHours": 5.5,
+     "gems": 36,
+     "workSeconds": 1200
+    }
+   ],
+   "effects": {
+    "satisfaction_pct": 1,
+    "recovery_speed_pct": 3
+   }
+  },
+  {
+   "id": "observatory",
+   "unlockStars": 5,
+   "halo": "2D9CDB",
+   "stages": [
+    {
+     "coinHours": 1.5,
+     "gems": 0,
+     "workSeconds": 300
+    },
+    {
+     "coinHours": 2.5,
+     "gems": 20,
+     "workSeconds": 600
+    },
+    {
+     "coinHours": 3.5,
+     "gems": 30,
+     "workSeconds": 900
+    },
+    {
+     "coinHours": 6.0,
+     "gems": 40,
+     "workSeconds": 1200
+    }
+   ],
+   "effects": {
+    "collect_bonus_pct": 2,
+    "offline_cap_hours": 0.5
+   }
+  },
+  {
+   "id": "central_station",
+   "unlockStars": 6,
+   "halo": "EB5757",
+   "stages": [
+    {
+     "coinHours": 1.5,
+     "gems": 0,
+     "workSeconds": 300
+    },
+    {
+     "coinHours": 2.5,
+     "gems": 22,
+     "workSeconds": 600
+    },
+    {
+     "coinHours": 4.0,
+     "gems": 33,
+     "workSeconds": 900
+    },
+    {
+     "coinHours": 6.0,
+     "gems": 44,
+     "workSeconds": 1200
+    }
+   ],
+   "effects": {
+    "transport_speed_pct": 5,
+    "income_pct": 1
+   }
+  },
+  {
+   "id": "science_museum",
+   "unlockStars": 7,
+   "halo": "9B51E0",
+   "stages": [
+    {
+     "coinHours": 1.5,
+     "gems": 0,
+     "workSeconds": 300
+    },
+    {
+     "coinHours": 2.5,
+     "gems": 24,
+     "workSeconds": 600
+    },
+    {
+     "coinHours": 4.0,
+     "gems": 36,
+     "workSeconds": 900
+    },
+    {
+     "coinHours": 6.5,
+     "gems": 48,
+     "workSeconds": 1200
+    }
+   ],
+   "effects": {
+    "build_discount_pct": 1.5
+   }
+  },
+  {
+   "id": "sky_bridge",
+   "unlockStars": 8,
+   "halo": "2F80ED",
+   "stages": [
+    {
+     "coinHours": 1.5,
+     "gems": 0,
+     "workSeconds": 300
+    },
+    {
+     "coinHours": 2.5,
+     "gems": 26,
+     "workSeconds": 600
+    },
+    {
+     "coinHours": 4.5,
+     "gems": 39,
+     "workSeconds": 900
+    },
+    {
+     "coinHours": 7.0,
+     "gems": 52,
+     "workSeconds": 1200
+    }
+   ],
+   "effects": {
+    "service_range_pct": 2
+   }
+  },
+  {
+   "id": "solar_tower",
+   "unlockStars": 9,
+   "halo": "FFB347",
+   "stages": [
+    {
+     "coinHours": 2.0,
+     "gems": 0,
+     "workSeconds": 300
+    },
+    {
+     "coinHours": 3.0,
+     "gems": 28,
+     "workSeconds": 600
+    },
+    {
+     "coinHours": 4.5,
+     "gems": 42,
+     "workSeconds": 900
+    },
+    {
+     "coinHours": 7.0,
+     "gems": 56,
+     "workSeconds": 1200
+    },
+    {
+     "coinHours": 11.5,
+     "gems": 70,
+     "workSeconds": 1500
+    }
+   ],
+   "effects": {
+    "upkeep_discount_pct": 3,
+    "income_pct": 0.5
+   }
+  },
+  {
+   "id": "harbor_monument",
+   "unlockStars": 10,
+   "halo": "27AE60",
+   "stages": [
+    {
+     "coinHours": 2.0,
+     "gems": 0,
+     "workSeconds": 300
+    },
+    {
+     "coinHours": 3.0,
+     "gems": 30,
+     "workSeconds": 600
+    },
+    {
+     "coinHours": 4.5,
+     "gems": 45,
+     "workSeconds": 900
+    },
+    {
+     "coinHours": 7.5,
+     "gems": 60,
+     "workSeconds": 1200
+    }
+   ],
+   "effects": {
+    "income_pct": 1.5
+   }
+  },
+  {
+   "id": "wind_garden",
+   "unlockStars": 11,
+   "halo": "A0E7E5",
+   "stages": [
+    {
+     "coinHours": 2.0,
+     "gems": 0,
+     "workSeconds": 300
+    },
+    {
+     "coinHours": 3.0,
+     "gems": 32,
+     "workSeconds": 600
+    },
+    {
+     "coinHours": 5.0,
+     "gems": 48,
+     "workSeconds": 900
+    },
+    {
+     "coinHours": 8.0,
+     "gems": 64,
+     "workSeconds": 1200
+    }
+   ],
+   "effects": {
+    "disaster_damage_reduction_pct": 2.5
+   }
+  },
+  {
+   "id": "grand_market_hall",
+   "unlockStars": 12,
+   "halo": "E2B93B",
+   "stages": [
+    {
+     "coinHours": 2.0,
+     "gems": 0,
+     "workSeconds": 300
+    },
+    {
+     "coinHours": 3.0,
+     "gems": 34,
+     "workSeconds": 600
+    },
+    {
+     "coinHours": 5.0,
+     "gems": 51,
+     "workSeconds": 900
+    },
+    {
+     "coinHours": 8.0,
+     "gems": 68,
+     "workSeconds": 1200
+    }
+   ],
+   "effects": {
+    "region_income_pct": 3
+   }
+  },
+  {
+   "id": "mayors_hall",
+   "unlockStars": 13,
+   "halo": "C0392B",
+   "stages": [
+    {
+     "coinHours": 2.0,
+     "gems": 0,
+     "workSeconds": 300
+    },
+    {
+     "coinHours": 3.5,
+     "gems": 36,
+     "workSeconds": 600
+    },
+    {
+     "coinHours": 5.5,
+     "gems": 54,
+     "workSeconds": 900
+    },
+    {
+     "coinHours": 8.5,
+     "gems": 72,
+     "workSeconds": 1200
+    },
+    {
+     "coinHours": 13.5,
+     "gems": 90,
+     "workSeconds": 1500
+    }
+   ],
+   "effects": {
+    "crew_speed_pct": 4,
+    "request_reward_pct": 1.5
+   }
+  },
+  {
+   "id": "star_plaza",
+   "unlockStars": 14,
+   "halo": "FFD166",
+   "stages": [
+    {
+     "coinHours": 2.0,
+     "gems": 0,
+     "workSeconds": 300
+    },
+    {
+     "coinHours": 3.5,
+     "gems": 38,
+     "workSeconds": 600
+    },
+    {
+     "coinHours": 5.5,
+     "gems": 57,
+     "workSeconds": 900
+    }
+   ],
+   "effects": {
+    "term_star_bonus_pct": 1.5
+   }
+  },
+  {
+   "id": "eternal_arch",
+   "unlockStars": 15,
+   "halo": "FF8FA3",
+   "stages": [
+    {
+     "coinHours": 2.0,
+     "gems": 0,
+     "workSeconds": 300
+    },
+    {
+     "coinHours": 3.5,
+     "gems": 40,
+     "workSeconds": 600
+    },
+    {
+     "coinHours": 6.0,
+     "gems": 60,
+     "workSeconds": 900
+    },
+    {
+     "coinHours": 9.0,
+     "gems": 80,
+     "workSeconds": 1200
+    },
+    {
+     "coinHours": 14.5,
+     "gems": 100,
+     "workSeconds": 1500
+    }
+   ],
+   "effects": {
+    "adjacency_bonus_pct": 2,
+    "landmark_discount_pct": 1
+   }
+  }
+ ],
+  "adSpeedup": {
+    "_note": "A rewarded ad cuts the remaining build time of a LONG stage (workSeconds >= minStageSeconds) by cutSeconds, with no cap per stage (the offer ends when nothing is left to cut). The reward is written on the button before the ad.",
+    "minStageSeconds": 600,
+    "cutSeconds": 300
+  }
+}

@@ -1,0 +1,671 @@
+{
+ "_note": "R5 neighbourhood rules of the new cities. `stage4` / `stage5` are complete overrides in the shape of adjacency.json -> stage1 (merge with EconomyConfig._adjacencyOf: the block of the city replaces the shared keys). Effects: cap (fraction of a house's capacity), yield (fraction of a trade building's income), sat (satisfaction points, capped by satCap). The extra key `carbon` (city 5, carbon units per minute of the building that is hit) is ignored by today's parser. Tags used: industrial, green, commerce, trade, port, storage, food, beacon, landmark (city 4); industrial, dirty, green, clean_energy, storage, circular (city 5).",
+ "version": 1,
+ "stage4": {
+  "zoneMatchBonus": 0.05,
+  "serviceReach": {
+   "hops": 2,
+   "floor": 0.4,
+   "fullShare": 0.4
+  },
+  "satCap": 30,
+  "satToPct": 6,
+  "move": {
+   "costMinutes": 0.5,
+   "minCost": 60
+  },
+  "rules": [
+   {
+    "a": "park",
+    "b": "house",
+    "onB": {
+     "cap": 0.1,
+     "sat": 3.0
+    }
+   },
+   {
+    "a": "park",
+    "b": "shop",
+    "onB": {
+     "yield": 0.1,
+     "sat": 1.0
+    }
+   },
+   {
+    "a": "industrial",
+    "b": "house",
+    "onB": {
+     "cap": -0.3,
+     "sat": -9.0
+    }
+   },
+   {
+    "a": "industrial",
+    "b": "park",
+    "onB": {
+     "sat": -4.0
+    }
+   },
+   {
+    "a": "industrial",
+    "b": "school",
+    "onB": {
+     "sat": -5.0
+    }
+   },
+   {
+    "a": "industrial",
+    "b": "clinic",
+    "onB": {
+     "sat": -5.0
+    }
+   },
+   {
+    "a": "shop",
+    "b": "shop",
+    "onA": {
+     "yield": -0.5,
+     "sat": -1.0
+    },
+    "onB": {
+     "yield": -0.5,
+     "sat": -1.0
+    }
+   },
+   {
+    "a": "shop",
+    "b": "house",
+    "onA": {
+     "yield": 0.35
+    },
+    "onB": {
+     "sat": 3.0
+    }
+   },
+   {
+    "a": "workshop",
+    "b": "shop",
+    "onA": {
+     "yield": 0.15,
+     "sat": 2.0
+    },
+    "onB": {
+     "yield": 0.2,
+     "sat": 2.0
+    }
+   },
+   {
+    "a": "workshop",
+    "b": "workshop",
+    "onA": {
+     "yield": 0.25
+    },
+    "onB": {
+     "yield": 0.25
+    }
+   },
+   {
+    "a": "school",
+    "b": "house",
+    "onB": {
+     "sat": 1.5
+    }
+   },
+   {
+    "a": "clinic",
+    "b": "house",
+    "onB": {
+     "sat": 1.5
+    }
+   },
+   {
+    "a": "house",
+    "b": "house",
+    "onA": {
+     "cap": -0.08,
+     "sat": -0.75
+    },
+    "onB": {
+     "cap": -0.08,
+     "sat": -0.75
+    }
+   },
+   {
+    "a": "school",
+    "b": "school",
+    "onA": {
+     "sat": -0.75
+    },
+    "onB": {
+     "sat": -0.75
+    }
+   },
+   {
+    "a": "clinic",
+    "b": "clinic",
+    "onA": {
+     "sat": -0.75
+    },
+    "onB": {
+     "sat": -0.75
+    }
+   },
+   {
+    "a": "park",
+    "b": "school",
+    "onB": {
+     "sat": 1.5
+    }
+   },
+   {
+    "a": "park",
+    "b": "clinic",
+    "onB": {
+     "sat": 1.5
+    }
+   },
+   {
+    "a": "workshop",
+    "b": "house",
+    "onB": {
+     "cap": -0.05,
+     "sat": -0.5
+    }
+   },
+   {
+    "a": "workshop",
+    "b": "park",
+    "onB": {
+     "sat": -1.0
+    }
+   },
+   {
+    "a": "industrial",
+    "b": "shop",
+    "onB": {
+     "sat": -1.0
+    }
+   },
+   {
+    "a": "dock",
+    "b": "warehouse",
+    "onA": {
+     "yield": 0.25
+    },
+    "onB": {
+     "yield": 0.3
+    }
+   },
+   {
+    "a": "dock",
+    "b": "cannery",
+    "onA": {
+     "yield": 0.2,
+     "sat": -1.0
+    },
+    "onB": {
+     "yield": 0.2
+    }
+   },
+   {
+    "a": "dock",
+    "b": "dock",
+    "onA": {
+     "yield": -0.3
+    },
+    "onB": {
+     "yield": -0.3
+    }
+   },
+   {
+    "a": "dock",
+    "b": "house",
+    "onB": {
+     "cap": -0.06,
+     "sat": -1.0
+    }
+   },
+   {
+    "a": "warehouse",
+    "b": "house",
+    "onB": {
+     "cap": -0.06,
+     "sat": -0.5
+    }
+   },
+   {
+    "a": "warehouse",
+    "b": "shop",
+    "onB": {
+     "yield": 0.15
+    }
+   },
+   {
+    "a": "cannery",
+    "b": "shop",
+    "onB": {
+     "yield": 0.1,
+     "sat": -1.0
+    }
+   },
+   {
+    "a": "cannery",
+    "b": "cannery",
+    "onA": {
+     "yield": -0.2
+    },
+    "onB": {
+     "yield": -0.2
+    }
+   },
+   {
+    "a": "lighthouse",
+    "b": "dock",
+    "onB": {
+     "yield": 0.2
+    }
+   },
+   {
+    "a": "lighthouse",
+    "b": "terminal",
+    "onB": {
+     "yield": 0.2
+    }
+   },
+   {
+    "a": "lighthouse",
+    "b": "house",
+    "onB": {
+     "sat": 1.0
+    }
+   },
+   {
+    "a": "lighthouse",
+    "b": "park",
+    "onB": {
+     "sat": 1.5
+    }
+   },
+   {
+    "a": "terminal",
+    "b": "dock",
+    "onA": {
+     "yield": 0.3
+    },
+    "onB": {
+     "yield": 0.3
+    }
+   },
+   {
+    "a": "terminal",
+    "b": "warehouse",
+    "onA": {
+     "yield": 0.25
+    },
+    "onB": {
+     "yield": 0.25
+    }
+   },
+   {
+    "a": "terminal",
+    "b": "house",
+    "onB": {
+     "cap": -0.2,
+     "sat": -3.0
+    }
+   },
+   {
+    "a": "park",
+    "b": "dock",
+    "onB": {
+     "sat": 1.0
+    }
+   },
+   {
+    "a": "landmark",
+    "b": "house",
+    "onB": {
+     "cap": 0.05,
+     "sat": 1.0
+    }
+   }
+  ]
+ },
+ "stage5": {
+  "zoneMatchBonus": 0.05,
+  "serviceReach": {
+   "hops": 2,
+   "floor": 0.4,
+   "fullShare": 0.4
+  },
+  "satCap": 30,
+  "satToPct": 6,
+  "move": {
+   "costMinutes": 0.5,
+   "minCost": 60
+  },
+  "rules": [
+   {
+    "a": "park",
+    "b": "house",
+    "onB": {
+     "cap": 0.1,
+     "sat": 3.0
+    }
+   },
+   {
+    "a": "park",
+    "b": "shop",
+    "onB": {
+     "yield": 0.1,
+     "sat": 1.0
+    }
+   },
+   {
+    "a": "industrial",
+    "b": "house",
+    "onB": {
+     "cap": -0.3,
+     "sat": -9.0
+    }
+   },
+   {
+    "a": "industrial",
+    "b": "park",
+    "onB": {
+     "sat": -4.0
+    }
+   },
+   {
+    "a": "industrial",
+    "b": "school",
+    "onB": {
+     "sat": -5.0
+    }
+   },
+   {
+    "a": "industrial",
+    "b": "clinic",
+    "onB": {
+     "sat": -5.0
+    }
+   },
+   {
+    "a": "shop",
+    "b": "shop",
+    "onA": {
+     "yield": -0.5,
+     "sat": -1.0
+    },
+    "onB": {
+     "yield": -0.5,
+     "sat": -1.0
+    }
+   },
+   {
+    "a": "shop",
+    "b": "house",
+    "onA": {
+     "yield": 0.35
+    },
+    "onB": {
+     "sat": 3.0
+    }
+   },
+   {
+    "a": "workshop",
+    "b": "shop",
+    "onA": {
+     "yield": 0.15,
+     "sat": 2.0
+    },
+    "onB": {
+     "yield": 0.2,
+     "sat": 2.0
+    }
+   },
+   {
+    "a": "workshop",
+    "b": "workshop",
+    "onA": {
+     "yield": 0.25
+    },
+    "onB": {
+     "yield": 0.25
+    }
+   },
+   {
+    "a": "school",
+    "b": "house",
+    "onB": {
+     "sat": 1.5
+    }
+   },
+   {
+    "a": "clinic",
+    "b": "house",
+    "onB": {
+     "sat": 1.5
+    }
+   },
+   {
+    "a": "house",
+    "b": "house",
+    "onA": {
+     "cap": -0.08,
+     "sat": -0.75
+    },
+    "onB": {
+     "cap": -0.08,
+     "sat": -0.75
+    }
+   },
+   {
+    "a": "school",
+    "b": "school",
+    "onA": {
+     "sat": -0.75
+    },
+    "onB": {
+     "sat": -0.75
+    }
+   },
+   {
+    "a": "clinic",
+    "b": "clinic",
+    "onA": {
+     "sat": -0.75
+    },
+    "onB": {
+     "sat": -0.75
+    }
+   },
+   {
+    "a": "park",
+    "b": "school",
+    "onB": {
+     "sat": 1.5
+    }
+   },
+   {
+    "a": "park",
+    "b": "clinic",
+    "onB": {
+     "sat": 1.5
+    }
+   },
+   {
+    "a": "workshop",
+    "b": "house",
+    "onB": {
+     "cap": -0.05,
+     "sat": -0.5
+    }
+   },
+   {
+    "a": "workshop",
+    "b": "park",
+    "onB": {
+     "sat": -1.0
+    }
+   },
+   {
+    "a": "gasplant",
+    "b": "house",
+    "onB": {
+     "cap": -0.3,
+     "sat": -9.0
+    }
+   },
+   {
+    "a": "gasplant",
+    "b": "park",
+    "onB": {
+     "sat": -4.0,
+     "carbon": 3
+    }
+   },
+   {
+    "a": "gasplant",
+    "b": "solar",
+    "onB": {
+     "sat": -0.5
+    }
+   },
+   {
+    "a": "solar",
+    "b": "house",
+    "onB": {
+     "sat": 1.0,
+     "cap": 0.03
+    }
+   },
+   {
+    "a": "solar",
+    "b": "battery",
+    "onA": {
+     "sat": 0.5,
+     "carbon": -1
+    },
+    "onB": {
+     "sat": 0.5
+    }
+   },
+   {
+    "a": "solar",
+    "b": "solar",
+    "onA": {
+     "sat": -0.3
+    },
+    "onB": {
+     "sat": -0.3
+    }
+   },
+   {
+    "a": "wind",
+    "b": "house",
+    "onB": {
+     "cap": -0.05,
+     "sat": -1.5
+    }
+   },
+   {
+    "a": "wind",
+    "b": "park",
+    "onB": {
+     "sat": 0.5
+    }
+   },
+   {
+    "a": "wind",
+    "b": "wind",
+    "onA": {
+     "sat": -0.5
+    },
+    "onB": {
+     "sat": -0.5
+    }
+   },
+   {
+    "a": "battery",
+    "b": "solar",
+    "onB": {
+     "sat": 0.5
+    }
+   },
+   {
+    "a": "battery",
+    "b": "house",
+    "onB": {
+     "sat": -0.5
+    }
+   },
+   {
+    "a": "recycling",
+    "b": "workshop",
+    "onB": {
+     "yield": 0.3,
+     "sat": 0.5
+    }
+   },
+   {
+    "a": "recycling",
+    "b": "shop",
+    "onB": {
+     "yield": 0.1
+    }
+   },
+   {
+    "a": "recycling",
+    "b": "house",
+    "onB": {
+     "cap": -0.05,
+     "sat": -1.0
+    }
+   },
+   {
+    "a": "recycling",
+    "b": "park",
+    "onB": {
+     "sat": 1.0,
+     "carbon": -1
+    }
+   },
+   {
+    "a": "recycling",
+    "b": "waste",
+    "onB": {
+     "sat": 0.5
+    }
+   },
+   {
+    "a": "solarpark",
+    "b": "house",
+    "onB": {
+     "sat": 1.5
+    }
+   },
+   {
+    "a": "solarpark",
+    "b": "workshop",
+    "onB": {
+     "yield": 0.2
+    }
+   },
+   {
+    "a": "clean_energy",
+    "b": "school",
+    "onB": {
+     "sat": 1.0
+    }
+   },
+   {
+    "a": "park",
+    "b": "solar",
+    "onB": {
+     "sat": 0.5
+    }
+   }
+  ]
+ }
+}

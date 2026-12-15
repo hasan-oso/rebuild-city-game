@@ -1,0 +1,23 @@
+{
+ "_note": "Round 9: the three celebration levels and the small feel numbers. Presentation only, no balance.",
+ "version": 1,
+ "small": {"countMs": 300, "popMs": 260},
+ "medium": {"bannerMs": 1200, "stampMs": 340, "stampFrom": 1.7, "ringMs": 420},
+ "big": {
+  "entryMs": 420,
+  "skipAfterMs": 1000,
+  "armMs": 350,
+  "raysMs": 2600,
+  "rewardDelayMs": 420,
+  "rewardCountMs": 1100,
+  "starStepMs": 220,
+  "sparks": 6,
+  "queueGapMs": 350,
+  "maxQueued": 4,
+  "fadeMs": 220
+ },
+ "shake": {"ms": 320, "amplitude": 5},
+ "avatar": {"nodMs": 420, "bobDp": 2.2, "tiltDeg": 2.4, "bobPerSecond": 2.6, "emoteMs": 360},
+ "gate": {"bobMs": 1800, "bobDp": 5, "bobCycles": 3, "holdMs": 600},
+ "tapHint": {"pulses": 3, "cycleMs": 900}
+}

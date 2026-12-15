@@ -1,0 +1,43 @@
+// ignore_for_file: avoid_print
+// Probe (.txt, not part of the suite): copy to test/sim/zz_fsat_test.dart. env CITY=3 BOTS=ads,ideal,green,com SEEDS=1,2,..
+// Prints per bot and seed the satisfaction over the last 15 minutes before the stage ends (min / mean) and the time.
+import 'dart:io';
+import 'dart:math' as math;
+import 'package:flutter_test/flutter_test.dart';
+import 'package:omranha/game/config.dart';
+import 'package:omranha/game/engine.dart';
+import 'package:omranha/game/state.dart';
+
+import 'bot.dart';
+import 'r3_common.dart';
+
+void main() {
+  test('fsat', () {
+    final cfg = EconomyConfig.loadFile();
+    final city = int.parse(Platform.environment['CITY'] ?? '3');
+    final seeds = (Platform.environment['SEEDS'] ?? '1,2,3,4,5,6,7,8,9,10').split(',').map(int.parse).toList();
+    for (final kind in (Platform.environment['BOTS'] ?? 'ads,ideal,green,com').split(',')) {
+      final worst = <double>[];
+      for (final seed in seeds) {
+        final e = GameEngine(cfg, GameState(cfg, stage: city - 1), rng: math.Random(seed));
+        final p = switch (kind) {
+          'ads' => r3Ideal(ads: true),
+          'ideal' => r3Ideal(),
+          'green' => r3Green(city - 1),
+          _ => r3Commercial(city - 1),
+        };
+        final b = Bot(e, p);
+        final samples = <(double, double)>[];
+        b.onMinute = (en, t) => samples.add((t, en.satisfaction));
+        final r = b.run(seed).stages.first;
+        final end = r.duration;
+        final tail = [for (final s in samples) if (s.$1 >= end - 900) s.$2];
+        final mn = tail.isEmpty ? -1.0 : tail.reduce(math.min), mean = tail.isEmpty ? -1.0 : tail.reduce((a, b) => a + b) / tail.length;
+        worst.add(mn);
+        print('fsat $kind s$seed fin ${r.finished} ${(end / 60).toStringAsFixed(1)} min last15 min ${mn.toStringAsFixed(1)} mean ${mean.toStringAsFixed(1)} ${r.finished ? '' : r.stall}');
+        e.dispose();
+      }
+      print('FSAT $kind worst-seed min ${worst.reduce(math.min).toStringAsFixed(1)}');
+    }
+  }, timeout: const Timeout(Duration(minutes: 60)));
+}

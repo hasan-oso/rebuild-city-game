@@ -1,0 +1,333 @@
+{
+ "v": 3,
+ "rw": 4,
+ "stage": 0,
+ "done": false,
+ "ready": false,
+ "coins": 93029805.9732935,
+ "total": 604866661.8325309,
+ "levels": [
+  10,
+  10,
+  5
+ ],
+ "pending": [
+  27462.97664,
+  0.0,
+  178815.27070000002
+ ],
+ "auto": [
+  true,
+  false,
+  false
+ ],
+ "mgrAssigned": [
+  null,
+  null,
+  null
+ ],
+ "gems": 5,
+ "sld": 0,
+ "mod": 0,
+ "gxt": 0,
+ "lgx": -1000000000.0,
+ "fua": 0,
+ "pls": 2400.0999999989126,
+ "rqs": [
+  "bakery_queue",
+  "park_bench",
+  "night_market",
+  "new_neighbour",
+  "water_leak",
+  "rainy_roofs",
+  "garden_club",
+  "too_noisy",
+  "clinic_night",
+  "crow_fields",
+  "dry_well",
+  "library_corner",
+  "bridge_toll",
+  "old_clock",
+  "market_day",
+  "school_trip",
+  "school_trip_thanks",
+  "stray_dogs"
+ ],
+ "fst": [
+  0,
+  0,
+  0,
+  0,
+  0
+ ],
+ "gd": 6,
+ "gdb": 0,
+ "rqp": null,
+ "rqd": {},
+ "rqt": 19.943161964155458,
+ "rqbp": 0.0,
+ "rqbl": 0.0,
+ "rqa": 18,
+ "cn": {
+  "b": {},
+  "g": {},
+  "sp": 0
+ },
+ "rg": {
+  "rec": {},
+  "ms": [],
+  "act": "village"
+ },
+ "ch": {
+  "ld": 0,
+  "d": [],
+  "st": 0,
+  "bst": 0,
+  "lc": 0,
+  "sp": [],
+  "td": 0
+ },
+ "chs": 0,
+ "dco": [],
+ "lm": {},
+ "nt": {
+  "n": 0,
+  "bk": 0,
+  "ch": [],
+  "ts": 2400.0999999989126,
+  "bt": 0.0,
+  "h": []
+ },
+ "pk": {
+  "d": 0,
+  "m": 0,
+  "f": 0
+ },
+ "stats": {
+  "c": 1081,
+  "v": 20,
+  "g": 13,
+  "u": 24,
+  "b": 4,
+  "ac": 100
+ },
+ "life": {
+  "c": 1081,
+  "v": 20,
+  "g": 13,
+  "u": 24,
+  "b": 4,
+  "ac": 100,
+  "sc": 0,
+  "bb": 3,
+  "dp": 0,
+  "hb": 10,
+  "ps": 2,
+  "mp": 125,
+  "ms": 5,
+  "cb": 40,
+  "db": 4,
+  "mx": 100,
+  "ad": 0
+ },
+ "seen": [],
+ "ach": [
+  "land1",
+  "houses5",
+  "city10",
+  "collect50",
+  "stars5",
+  "happy80",
+  "happy95",
+  "vip3",
+  "gold5",
+  "collect500",
+  "combo4"
+ ],
+ "lpd": 0,
+ "slots": [
+  {
+   "i": 23,
+   "b": 0.0,
+   "m": 0
+  },
+  null,
+  null
+ ],
+ "qh": 27,
+ "qc": 26,
+ "qf": false,
+ "dd": 0,
+ "dday": -1,
+ "boost": 0.0,
+ "saved": 0,
+ "first": 0,
+ "sess": 0,
+ "loc": "",
+ "snd": true,
+ "mus": true,
+ "city": {
+  "pc": [
+   [
+    "house",
+    2,
+    2,
+    0.0
+   ],
+   [
+    "clinic",
+    2,
+    2,
+    0.0
+   ],
+   [
+    "school",
+    2,
+    2,
+    0.0
+   ],
+   [
+    "house",
+    2,
+    2,
+    0.0
+   ],
+   [
+    "house",
+    2,
+    2,
+    0.0
+   ],
+   [
+    "school",
+    1,
+    2,
+    0.0
+   ],
+   [
+    "shelter",
+    3,
+    2,
+    0.0
+   ],
+   [
+    "power",
+    2,
+    2,
+    0.0
+   ],
+   [
+    "water",
+    2,
+    2,
+    0.0
+   ],
+   [
+    "park",
+    2,
+    2,
+    0.0
+   ],
+   [
+    "park",
+    2,
+    2,
+    0.0
+   ],
+   [
+    "house",
+    2,
+    2,
+    0.0
+   ],
+   [
+    "clinic",
+    2,
+    2,
+    0.0
+   ],
+   [
+    "house",
+    2,
+    2,
+    0.0
+   ],
+   [
+    "waste",
+    3,
+    2,
+    0.0
+   ],
+   [
+    "shop",
+    3,
+    2,
+    0.0
+   ],
+   [
+    "workshop",
+    3,
+    2,
+    0.0
+   ],
+   [
+    "workshop",
+    3,
+    2,
+    0.0
+   ]
+  ],
+  "ds": [
+   "core",
+   "east",
+   "north",
+   "south",
+   "west"
+  ],
+  "pop": 125.16000000000001,
+  "pol": "cheap",
+  "pb": [],
+  "age": 2400.0999999989126,
+  "ss": 2311.9999999989927,
+  "cd": {},
+  "n": 2,
+  "k": [
+   "garbage",
+   "outbreak"
+  ],
+  "b": 0.0,
+  "sat": 100.0,
+  "mp": 125,
+  "ms": 5,
+  "mx": 100.0,
+  "ind": [
+   99.99999999999822,
+   99.99995242910899,
+   99.99999999999822,
+   99.99999999999822,
+   99.99999999999822,
+   100.0,
+   99.99999999999822,
+   0.0
+  ],
+  "lt": 0.0,
+  "hd": {
+   "60": 2236.999999999061,
+   "65": 2206.9999999990882
+  },
+  "ev": [
+   0,
+   1
+  ],
+  "ew": {},
+  "dt": 0.0,
+  "uf": false,
+  "mo": 4,
+  "cp": 40,
+  "ds_surv": 0,
+  "ds_dmg": 0.0,
+  "ds_1st": false,
+  "ds_res": false,
+  "ds_time": 0.0
+ }
+}

@@ -1,0 +1,3 @@
+import 'r3_common.dart';
+
+void main() => r3EconomyTests(3 - 1);

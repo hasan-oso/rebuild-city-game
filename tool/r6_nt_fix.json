@@ -1,0 +1,56 @@
+{
+ "newTermPermanent": {
+  "en": "Permanent income: {before} now, {after} after this term.",
+  "ar": "الدخل الدائم: {before} الآن، و{after} بعد هذه الفترة.",
+  "tr": "Kalıcı gelir: şimdi {before}, bu dönemden sonra {after}."
+ },
+ "@newTermPermanent": {
+  "placeholders": {
+   "before": {
+    "type": "String"
+   },
+   "after": {
+    "type": "String"
+   }
+  }
+ },
+ "newTermCharterReward": {
+  "en": "Bonus stars: {pct}",
+  "ar": "نجوم إضافية: {pct}",
+  "tr": "Ek yıldız: {pct}"
+ },
+ "@newTermCharterReward": {
+  "placeholders": {
+   "pct": {
+    "type": "String"
+   }
+  }
+ },
+ "newTermCharterRewardChip": {
+  "en": "{pct}",
+  "ar": "{pct}",
+  "tr": "{pct}"
+ },
+ "@newTermCharterRewardChip": {
+  "placeholders": {
+   "pct": {
+    "type": "String"
+   }
+  }
+ },
+ "newTermCardTerms": {
+  "en": "Terms completed: {n}, permanent income {pct}",
+  "ar": "الفترات المنجزة: {n}، دخل دائم {pct}",
+  "tr": "Biten dönem: {n}, kalıcı gelir {pct}"
+ },
+ "@newTermCardTerms": {
+  "placeholders": {
+   "pct": {
+    "type": "String"
+   },
+   "n": {
+    "type": "int"
+   }
+  }
+ }
+}

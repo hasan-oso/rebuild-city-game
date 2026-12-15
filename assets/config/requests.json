@@ -1,0 +1,2465 @@
+{
+ "_note": "Citizen requests (REWORK_PLAN 3.2). cards = decision cards: one situation, two choices, effects shown before choosing. cond: min = play seconds before the card may appear, types = buildings that must stand (all of them), low = {need, below %} an indicator under the value, after = id of the card whose answer calls this one (chain, `followUp` on a choice). effects: c = coins (minutes of nominal income, negative = a cost), g = gems, b = satisfaction bump points (at most maxBump of the city), m = income multiplier {pct, sec} (negative pct = a malus). pacing: a card every minSeconds..maxSeconds of active play (never during a disaster, never before firstAfterSeconds); a chain card comes followUpDelaySeconds after the answer; a card is not repeated before every other eligible one was seen. values = the balance model of the unit test: both choices of a card are worth within `maxGap` of each other. Texts: ARB req_<id>_text, req_<id>_a, req_<id>_b. city (optional) = the city number (1-based) the card belongs to: a card with `city` only appears in that city, and the picker draws such cards about two times in three when one is eligible; cards without `city` are shared by every city.",
+ "version": 1,
+ "pacing": {
+  "minSeconds": 90,
+  "maxSeconds": 150,
+  "firstAfterSeconds": 240,
+  "followUpDelaySeconds": 120
+ },
+ "values": {
+  "coinMinute": 1.0,
+  "gem": 6.0,
+  "bumpPoint": 1.2,
+  "maxGap": 0.45
+ },
+ "cards": [
+  {
+   "id": "night_market",
+   "cond": {
+    "types": [
+     "shop"
+    ],
+    "min": 300
+   },
+   "choices": [
+    {
+     "id": "a",
+     "effects": [
+      {
+       "k": "m",
+       "pct": 35,
+       "sec": 300
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "effects": [
+      {
+       "k": "b",
+       "pts": 1.5
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bakery_queue",
+   "cond": {
+    "min": 240
+   },
+   "choices": [
+    {
+     "id": "a",
+     "effects": [
+      {
+       "k": "c",
+       "min": -1.0
+      },
+      {
+       "k": "b",
+       "pts": 2.5
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "effects": [
+      {
+       "k": "c",
+       "min": 1.5
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "park_bench",
+   "cond": {
+    "types": [
+     "park"
+    ],
+    "min": 300
+   },
+   "choices": [
+    {
+     "id": "a",
+     "effects": [
+      {
+       "k": "c",
+       "min": -1.0
+      },
+      {
+       "k": "b",
+       "pts": 2.5
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "effects": [
+      {
+       "k": "c",
+       "min": 1.5
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "school_trip",
+   "cond": {
+    "types": [
+     "school"
+    ],
+    "min": 420
+   },
+   "choices": [
+    {
+     "id": "a",
+     "effects": [
+      {
+       "k": "c",
+       "min": -1.5
+      },
+      {
+       "k": "b",
+       "pts": 2.5
+      }
+     ],
+     "followUp": "school_trip_thanks"
+    },
+    {
+     "id": "b",
+     "effects": [
+      {
+       "k": "c",
+       "min": 1.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "school_trip_thanks",
+   "cond": {
+    "after": "school_trip",
+    "min": 0
+   },
+   "choices": [
+    {
+     "id": "a",
+     "effects": [
+      {
+       "k": "b",
+       "pts": 2
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "effects": [
+      {
+       "k": "c",
+       "min": 2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "clinic_night",
+   "cond": {
+    "types": [
+     "clinic"
+    ],
+    "min": 480
+   },
+   "choices": [
+    {
+     "id": "a",
+     "effects": [
+      {
+       "k": "c",
+       "min": -1.5
+      },
+      {
+       "k": "b",
+       "pts": 2.5
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "effects": [
+      {
+       "k": "b",
+       "pts": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "garbage_smell",
+   "cond": {
+    "types": [
+     "waste"
+    ],
+    "low": {
+     "need": "clean",
+     "below": 75
+    },
+    "min": 420
+   },
+   "choices": [
+    {
+     "id": "a",
+     "effects": [
+      {
+       "k": "c",
+       "min": -1.5
+      },
+      {
+       "k": "b",
+       "pts": 2.5
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "effects": [
+      {
+       "k": "b",
+       "pts": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "market_day",
+   "cond": {
+    "types": [
+     "shop"
+    ],
+    "min": 600
+   },
+   "choices": [
+    {
+     "id": "a",
+     "effects": [
+      {
+       "k": "m",
+       "pct": 30,
+       "sec": 300
+      },
+      {
+       "k": "b",
+       "pts": 0.5
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "effects": [
+      {
+       "k": "c",
+       "min": 1.5
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "lost_cat",
+   "cond": {
+    "min": 360
+   },
+   "choices": [
+    {
+     "id": "a",
+     "effects": [
+      {
+       "k": "b",
+       "pts": 2.0
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "effects": [
+      {
+       "k": "c",
+       "min": 1.5
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "power_flicker",
+   "cond": {
+    "types": [
+     "power"
+    ],
+    "min": 600
+   },
+   "choices": [
+    {
+     "id": "a",
+     "effects": [
+      {
+       "k": "c",
+       "min": -1.5
+      },
+      {
+       "k": "b",
+       "pts": 2.5
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "effects": [
+      {
+       "k": "b",
+       "pts": 0.8
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "water_leak",
+   "cond": {
+    "types": [
+     "water"
+    ],
+    "min": 600
+   },
+   "choices": [
+    {
+     "id": "a",
+     "effects": [
+      {
+       "k": "c",
+       "min": -1.5
+      },
+      {
+       "k": "b",
+       "pts": 2.5
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "effects": [
+      {
+       "k": "c",
+       "min": 1.2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "new_neighbour",
+   "cond": {
+    "types": [
+     "house"
+    ],
+    "min": 300
+   },
+   "choices": [
+    {
+     "id": "a",
+     "effects": [
+      {
+       "k": "b",
+       "pts": 2.5
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "effects": [
+      {
+       "k": "c",
+       "min": 2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "street_music",
+   "cond": {
+    "types": [
+     "house"
+    ],
+    "min": 420
+   },
+   "choices": [
+    {
+     "id": "a",
+     "effects": [
+      {
+       "k": "b",
+       "pts": 2.0
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "effects": [
+      {
+       "k": "c",
+       "min": 1.5
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tool_shed",
+   "cond": {
+    "types": [
+     "workshop"
+    ],
+    "min": 600
+   },
+   "choices": [
+    {
+     "id": "a",
+     "effects": [
+      {
+       "k": "m",
+       "pct": 35,
+       "sec": 300
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "effects": [
+      {
+       "k": "b",
+       "pts": 1.5
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "festival_lights",
+   "cond": {
+    "min": 900
+   },
+   "choices": [
+    {
+     "id": "a",
+     "effects": [
+      {
+       "k": "c",
+       "min": -2
+      },
+      {
+       "k": "b",
+       "pts": 3.0
+      }
+     ],
+     "followUp": "festival_crowd"
+    },
+    {
+     "id": "b",
+     "effects": [
+      {
+       "k": "b",
+       "pts": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "festival_crowd",
+   "cond": {
+    "after": "festival_lights",
+    "min": 0
+   },
+   "choices": [
+    {
+     "id": "a",
+     "effects": [
+      {
+       "k": "m",
+       "pct": 30,
+       "sec": 300
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "effects": [
+      {
+       "k": "b",
+       "pts": 1.5
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "shelter_drill",
+   "cond": {
+    "types": [
+     "shelter"
+    ],
+    "min": 720
+   },
+   "choices": [
+    {
+     "id": "a",
+     "effects": [
+      {
+       "k": "c",
+       "min": -2.0
+      },
+      {
+       "k": "g",
+       "n": 1
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "effects": [
+      {
+       "k": "c",
+       "min": 1
+      },
+      {
+       "k": "b",
+       "pts": 2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "crow_fields",
+   "cond": {
+    "min": 480
+   },
+   "choices": [
+    {
+     "id": "a",
+     "effects": [
+      {
+       "k": "c",
+       "min": -1
+      },
+      {
+       "k": "b",
+       "pts": 1.5
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "effects": [
+      {
+       "k": "c",
+       "min": 0.5
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "too_noisy",
+   "cond": {
+    "types": [
+     "workshop"
+    ],
+    "min": 720
+   },
+   "choices": [
+    {
+     "id": "a",
+     "effects": [
+      {
+       "k": "c",
+       "min": -1.5
+      },
+      {
+       "k": "b",
+       "pts": 3.5
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "effects": [
+      {
+       "k": "m",
+       "pct": -15,
+       "sec": 300
+      },
+      {
+       "k": "b",
+       "pts": 2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dry_well",
+   "cond": {
+    "min": 540
+   },
+   "choices": [
+    {
+     "id": "a",
+     "effects": [
+      {
+       "k": "c",
+       "min": -2
+      },
+      {
+       "k": "b",
+       "pts": 2.5
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "effects": [
+      {
+       "k": "b",
+       "pts": 0.6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bridge_toll",
+   "cond": {
+    "min": 660
+   },
+   "choices": [
+    {
+     "id": "a",
+     "effects": [
+      {
+       "k": "c",
+       "min": 3
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "effects": [
+      {
+       "k": "b",
+       "pts": 2.5
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "garden_club",
+   "cond": {
+    "types": [
+     "park"
+    ],
+    "min": 720
+   },
+   "choices": [
+    {
+     "id": "a",
+     "effects": [
+      {
+       "k": "c",
+       "min": -1
+      },
+      {
+       "k": "b",
+       "pts": 2.0
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "effects": [
+      {
+       "k": "c",
+       "min": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "stray_dogs",
+   "cond": {
+    "min": 600
+   },
+   "choices": [
+    {
+     "id": "a",
+     "effects": [
+      {
+       "k": "c",
+       "min": -1.5
+      },
+      {
+       "k": "b",
+       "pts": 2.5
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "effects": [
+      {
+       "k": "b",
+       "pts": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "old_clock",
+   "cond": {
+    "min": 840
+   },
+   "choices": [
+    {
+     "id": "a",
+     "effects": [
+      {
+       "k": "c",
+       "min": -2
+      },
+      {
+       "k": "b",
+       "pts": 3.0
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "effects": [
+      {
+       "k": "b",
+       "pts": 0.8
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "rainy_roofs",
+   "cond": {
+    "types": [
+     "house"
+    ],
+    "min": 780
+   },
+   "choices": [
+    {
+     "id": "a",
+     "effects": [
+      {
+       "k": "c",
+       "min": -1.5
+      },
+      {
+       "k": "b",
+       "pts": 2.5
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "effects": [
+      {
+       "k": "b",
+       "pts": 1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "trade_fair",
+   "cond": {
+    "types": [
+     "shop",
+     "workshop"
+    ],
+    "min": 900
+   },
+   "choices": [
+    {
+     "id": "a",
+     "effects": [
+      {
+       "k": "m",
+       "pct": 40,
+       "sec": 300
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "effects": [
+      {
+       "k": "c",
+       "min": -1
+      },
+      {
+       "k": "b",
+       "pts": 3.5
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "library_corner",
+   "cond": {
+    "types": [
+     "school"
+    ],
+    "min": 660
+   },
+   "choices": [
+    {
+     "id": "a",
+     "effects": [
+      {
+       "k": "c",
+       "min": -1.5
+      },
+      {
+       "k": "b",
+       "pts": 3.0
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "effects": [
+      {
+       "k": "b",
+       "pts": 1.2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "fire_safety",
+   "cond": {
+    "types": [
+     "shelter"
+    ],
+    "min": 780
+   },
+   "choices": [
+    {
+     "id": "a",
+     "effects": [
+      {
+       "k": "c",
+       "min": -1
+      },
+      {
+       "k": "g",
+       "n": 1
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "effects": [
+      {
+       "k": "c",
+       "min": 2
+      },
+      {
+       "k": "b",
+       "pts": 2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c2_power_lines",
+   "cond": {
+    "types": [
+     "power"
+    ],
+    "min": 480
+   },
+   "city": 2,
+   "choices": [
+    {
+     "id": "a",
+     "effects": [
+      {
+       "k": "c",
+       "min": -2.0
+      },
+      {
+       "k": "b",
+       "pts": 3.4
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "effects": [
+      {
+       "k": "c",
+       "min": 0.8
+      },
+      {
+       "k": "m",
+       "pct": 15,
+       "sec": 300
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c2_spare_generator",
+   "cond": {
+    "types": [
+     "power"
+    ],
+    "min": 600
+   },
+   "city": 2,
+   "choices": [
+    {
+     "id": "a",
+     "effects": [
+      {
+       "k": "m",
+       "pct": 40,
+       "sec": 300
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "effects": [
+      {
+       "k": "b",
+       "pts": 2.1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c2_storm_shutters",
+   "cond": {
+    "types": [
+     "shelter"
+    ],
+    "min": 600
+   },
+   "city": 2,
+   "choices": [
+    {
+     "id": "a",
+     "effects": [
+      {
+       "k": "c",
+       "min": -2.5
+      },
+      {
+       "k": "b",
+       "pts": 4.0
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "effects": [
+      {
+       "k": "c",
+       "min": 1.0
+      },
+      {
+       "k": "m",
+       "pct": 15,
+       "sec": 300
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c2_night_crew",
+   "cond": {
+    "types": [
+     "power"
+    ],
+    "min": 700
+   },
+   "city": 2,
+   "choices": [
+    {
+     "id": "a",
+     "effects": [
+      {
+       "k": "c",
+       "min": -1.5
+      },
+      {
+       "k": "b",
+       "pts": 3.3
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "effects": [
+      {
+       "k": "b",
+       "pts": 1.6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c2_reading_hour",
+   "cond": {
+    "min": 420
+   },
+   "city": 2,
+   "choices": [
+    {
+     "id": "a",
+     "effects": [
+      {
+       "k": "m",
+       "pct": 25,
+       "sec": 480
+      },
+      {
+       "k": "b",
+       "pts": 0.2
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "effects": [
+      {
+       "k": "c",
+       "min": 2.0
+      },
+      {
+       "k": "b",
+       "pts": 0.6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c2_bank_line",
+   "cond": {
+    "min": 480
+   },
+   "city": 2,
+   "choices": [
+    {
+     "id": "a",
+     "effects": [
+      {
+       "k": "c",
+       "min": -1.0
+      },
+      {
+       "k": "m",
+       "pct": 40,
+       "sec": 300
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "effects": [
+      {
+       "k": "b",
+       "pts": 1.2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c2_school_bus",
+   "cond": {
+    "types": [
+     "school"
+    ],
+    "min": 540
+   },
+   "city": 2,
+   "choices": [
+    {
+     "id": "a",
+     "effects": [
+      {
+       "k": "c",
+       "min": -2.0
+      },
+      {
+       "k": "b",
+       "pts": 3.4
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "effects": [
+      {
+       "k": "c",
+       "min": 0.8
+      },
+      {
+       "k": "m",
+       "pct": 15,
+       "sec": 300
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c2_quiet_ward",
+   "cond": {
+    "types": [
+     "clinic"
+    ],
+    "min": 600
+   },
+   "city": 2,
+   "choices": [
+    {
+     "id": "a",
+     "effects": [
+      {
+       "k": "c",
+       "min": -2.5
+      },
+      {
+       "k": "b",
+       "pts": 4.4
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "effects": [
+      {
+       "k": "c",
+       "min": 1.0
+      },
+      {
+       "k": "m",
+       "pct": -10,
+       "sec": 240
+      },
+      {
+       "k": "b",
+       "pts": 1.4
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c2_flu_week",
+   "cond": {
+    "types": [
+     "clinic"
+    ],
+    "min": 500
+   },
+   "city": 2,
+   "choices": [
+    {
+     "id": "a",
+     "effects": [
+      {
+       "k": "c",
+       "min": -2.0
+      },
+      {
+       "k": "g",
+       "n": 1
+      },
+      {
+       "k": "b",
+       "pts": 0.5
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "effects": [
+      {
+       "k": "c",
+       "min": 0.8
+      },
+      {
+       "k": "b",
+       "pts": 1.5
+      },
+      {
+       "k": "m",
+       "pct": 30,
+       "sec": 300
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c2_police_scooter",
+   "cond": {
+    "types": [
+     "police"
+    ],
+    "min": 700
+   },
+   "city": 2,
+   "choices": [
+    {
+     "id": "a",
+     "effects": [
+      {
+       "k": "c",
+       "min": -1.0
+      },
+      {
+       "k": "m",
+       "pct": 35,
+       "sec": 420
+      },
+      {
+       "k": "b",
+       "pts": 0.7
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "effects": [
+      {
+       "k": "b",
+       "pts": 1.5
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c2_two_squares",
+   "cond": {
+    "min": 800
+   },
+   "city": 2,
+   "choices": [
+    {
+     "id": "a",
+     "effects": [
+      {
+       "k": "c",
+       "min": -1.5
+      },
+      {
+       "k": "b",
+       "pts": 3.0
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "effects": [
+      {
+       "k": "c",
+       "min": -0.35
+      },
+      {
+       "k": "m",
+       "pct": 40,
+       "sec": 300
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c2_clogged_gutters",
+   "cond": {
+    "types": [
+     "house"
+    ],
+    "min": 700
+   },
+   "city": 2,
+   "choices": [
+    {
+     "id": "a",
+     "effects": [
+      {
+       "k": "c",
+       "min": -1.8
+      },
+      {
+       "k": "b",
+       "pts": 3.8
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "effects": [
+      {
+       "k": "m",
+       "pct": -15,
+       "sec": 300
+      },
+      {
+       "k": "b",
+       "pts": 2.5
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c2_water_tower",
+   "cond": {
+    "types": [
+     "water"
+    ],
+    "min": 800
+   },
+   "city": 2,
+   "choices": [
+    {
+     "id": "a",
+     "effects": [
+      {
+       "k": "c",
+       "min": -2.4
+      },
+      {
+       "k": "b",
+       "pts": 3.8
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "effects": [
+      {
+       "k": "c",
+       "min": 0.95
+      },
+      {
+       "k": "m",
+       "pct": 15,
+       "sec": 300
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c2_storm_closing",
+   "cond": {
+    "types": [
+     "shop"
+    ],
+    "min": 600
+   },
+   "city": 2,
+   "choices": [
+    {
+     "id": "a",
+     "effects": [
+      {
+       "k": "m",
+       "pct": 35,
+       "sec": 300
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "effects": [
+      {
+       "k": "b",
+       "pts": 1.9
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c2_siren_order",
+   "cond": {
+    "types": [
+     "workshop"
+    ],
+    "min": 800
+   },
+   "city": 2,
+   "choices": [
+    {
+     "id": "a",
+     "effects": [
+      {
+       "k": "c",
+       "min": -1.0
+      },
+      {
+       "k": "m",
+       "pct": 40,
+       "sec": 420
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "effects": [
+      {
+       "k": "c",
+       "min": 0.4
+      },
+      {
+       "k": "m",
+       "pct": 30,
+       "sec": 300
+      },
+      {
+       "k": "b",
+       "pts": 0.3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c2_park_lanterns",
+   "cond": {
+    "types": [
+     "park"
+    ],
+    "min": 600
+   },
+   "city": 2,
+   "choices": [
+    {
+     "id": "a",
+     "effects": [
+      {
+       "k": "c",
+       "min": -1.2
+      },
+      {
+       "k": "b",
+       "pts": 2.5
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "effects": [
+      {
+       "k": "m",
+       "pct": 25,
+       "sec": 300
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c2_school_leak",
+   "cond": {
+    "types": [
+     "school"
+    ],
+    "min": 700
+   },
+   "city": 2,
+   "choices": [
+    {
+     "id": "a",
+     "effects": [
+      {
+       "k": "c",
+       "min": -2.0
+      },
+      {
+       "k": "b",
+       "pts": 3.4
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "effects": [
+      {
+       "k": "c",
+       "min": 0.8
+      },
+      {
+       "k": "m",
+       "pct": -20,
+       "sec": 240
+      },
+      {
+       "k": "b",
+       "pts": 1.3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c2_sorting_bins",
+   "cond": {
+    "types": [
+     "waste"
+    ],
+    "min": 600
+   },
+   "city": 2,
+   "choices": [
+    {
+     "id": "a",
+     "effects": [
+      {
+       "k": "c",
+       "min": -1.5
+      },
+      {
+       "k": "b",
+       "pts": 3.0
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "effects": [
+      {
+       "k": "c",
+       "min": 0.6
+      },
+      {
+       "k": "m",
+       "pct": -10,
+       "sec": 300
+      },
+      {
+       "k": "b",
+       "pts": 1.2
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c2_harvest_stage",
+   "cond": {
+    "min": 900
+   },
+   "city": 2,
+   "choices": [
+    {
+     "id": "a",
+     "effects": [
+      {
+       "k": "c",
+       "min": -3.0
+      },
+      {
+       "k": "b",
+       "pts": 5.1
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "effects": [
+      {
+       "k": "c",
+       "min": 0.4
+      },
+      {
+       "k": "b",
+       "pts": 1.8
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c2_storm_watch",
+   "cond": {
+    "types": [
+     "shelter"
+    ],
+    "min": 900
+   },
+   "city": 2,
+   "choices": [
+    {
+     "id": "a",
+     "effects": [
+      {
+       "k": "c",
+       "min": -1.0
+      },
+      {
+       "k": "m",
+       "pct": 30,
+       "sec": 600
+      },
+      {
+       "k": "b",
+       "pts": 0.3
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "effects": [
+      {
+       "k": "b",
+       "pts": 2.4
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c3_filter_chimney",
+   "cond": {
+    "min": 500
+   },
+   "city": 3,
+   "choices": [
+    {
+     "id": "a",
+     "effects": [
+      {
+       "k": "c",
+       "min": -1.5
+      },
+      {
+       "k": "b",
+       "pts": 2.7
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "effects": [
+      {
+       "k": "m",
+       "pct": 20,
+       "sec": 420
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c3_night_match",
+   "cond": {
+    "min": 600
+   },
+   "city": 3,
+   "choices": [
+    {
+     "id": "a",
+     "effects": [
+      {
+       "k": "m",
+       "pct": 45,
+       "sec": 300
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "effects": [
+      {
+       "k": "b",
+       "pts": 2.1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c3_weekend_sale",
+   "cond": {
+    "min": 600
+   },
+   "city": 3,
+   "choices": [
+    {
+     "id": "a",
+     "effects": [
+      {
+       "k": "c",
+       "min": -1.0
+      },
+      {
+       "k": "m",
+       "pct": 50,
+       "sec": 360
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "effects": [
+      {
+       "k": "c",
+       "min": 0.4
+      },
+      {
+       "k": "m",
+       "pct": 30,
+       "sec": 300
+      },
+      {
+       "k": "b",
+       "pts": 0.3
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c3_tour_group",
+   "cond": {
+    "min": 700
+   },
+   "city": 3,
+   "choices": [
+    {
+     "id": "a",
+     "effects": [
+      {
+       "k": "m",
+       "pct": 40,
+       "sec": 420
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "effects": [
+      {
+       "k": "b",
+       "pts": 2.6
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c3_tower_lift",
+   "cond": {
+    "min": 800
+   },
+   "city": 3,
+   "choices": [
+    {
+     "id": "a",
+     "effects": [
+      {
+       "k": "c",
+       "min": -2.0
+      },
+      {
+       "k": "b",
+       "pts": 3.0
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "effects": [
+      {
+       "k": "c",
+       "min": 0.8
+      },
+      {
+       "k": "m",
+       "pct": -15,
+       "sec": 300
+      },
+      {
+       "k": "b",
+       "pts": 1.5
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c3_new_lab",
+   "cond": {
+    "types": [
+     "university"
+    ],
+    "min": 700
+   },
+   "city": 3,
+   "choices": [
+    {
+     "id": "a",
+     "effects": [
+      {
+       "k": "c",
+       "min": -3.0
+      },
+      {
+       "k": "g",
+       "n": 1
+      },
+      {
+       "k": "b",
+       "pts": 0.2
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "effects": [
+      {
+       "k": "c",
+       "min": 1.2
+      },
+      {
+       "k": "b",
+       "pts": 1.5
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c3_student_beds",
+   "cond": {
+    "types": [
+     "university",
+     "house"
+    ],
+    "min": 800
+   },
+   "city": 3,
+   "choices": [
+    {
+     "id": "a",
+     "effects": [
+      {
+       "k": "c",
+       "min": -2.0
+      },
+      {
+       "k": "b",
+       "pts": 3.3
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "effects": [
+      {
+       "k": "c",
+       "min": 0.8
+      },
+      {
+       "k": "m",
+       "pct": -10,
+       "sec": 300
+      },
+      {
+       "k": "b",
+       "pts": 1.1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c3_campus_fair",
+   "cond": {
+    "types": [
+     "university"
+    ],
+    "min": 900
+   },
+   "city": 3,
+   "choices": [
+    {
+     "id": "a",
+     "effects": [
+      {
+       "k": "m",
+       "pct": -25,
+       "sec": 240
+      },
+      {
+       "k": "b",
+       "pts": 3.9
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "effects": [
+      {
+       "k": "c",
+       "min": 3.35
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c3_hydrants",
+   "cond": {
+    "types": [
+     "firestation"
+    ],
+    "min": 600
+   },
+   "city": 3,
+   "choices": [
+    {
+     "id": "a",
+     "effects": [
+      {
+       "k": "c",
+       "min": -2.5
+      },
+      {
+       "k": "b",
+       "pts": 3.8
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "effects": [
+      {
+       "k": "c",
+       "min": 1.0
+      },
+      {
+       "k": "m",
+       "pct": 15,
+       "sec": 300
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c3_school_drill",
+   "cond": {
+    "types": [
+     "firestation",
+     "school"
+    ],
+    "min": 800
+   },
+   "city": 3,
+   "choices": [
+    {
+     "id": "a",
+     "effects": [
+      {
+       "k": "c",
+       "min": -1.2
+      },
+      {
+       "k": "b",
+       "pts": 2.7
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "effects": [
+      {
+       "k": "c",
+       "min": 0.5
+      },
+      {
+       "k": "b",
+       "pts": 1.0
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c3_old_wiring",
+   "cond": {
+    "types": [
+     "house"
+    ],
+    "min": 700
+   },
+   "city": 3,
+   "choices": [
+    {
+     "id": "a",
+     "effects": [
+      {
+       "k": "c",
+       "min": -2.5
+      },
+      {
+       "k": "b",
+       "pts": 4.2
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "effects": [
+      {
+       "k": "c",
+       "min": 1.0
+      },
+      {
+       "k": "m",
+       "pct": 25,
+       "sec": 300
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c3_dry_lawn",
+   "cond": {
+    "types": [
+     "park"
+    ],
+    "min": 700
+   },
+   "city": 3,
+   "choices": [
+    {
+     "id": "a",
+     "effects": [
+      {
+       "k": "c",
+       "min": -1.0
+      },
+      {
+       "k": "b",
+       "pts": 2.5
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "effects": [
+      {
+       "k": "c",
+       "min": 0.4
+      },
+      {
+       "k": "m",
+       "pct": -10,
+       "sec": 240
+      },
+      {
+       "k": "b",
+       "pts": 1.4
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c3_grill_spots",
+   "cond": {
+    "types": [
+     "park"
+    ],
+    "min": 800
+   },
+   "city": 3,
+   "choices": [
+    {
+     "id": "a",
+     "effects": [
+      {
+       "k": "m",
+       "pct": 30,
+       "sec": 360
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "effects": [
+      {
+       "k": "b",
+       "pts": 1.8
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c3_brass_band",
+   "cond": {
+    "types": [
+     "police"
+    ],
+    "min": 800
+   },
+   "city": 3,
+   "choices": [
+    {
+     "id": "a",
+     "effects": [
+      {
+       "k": "m",
+       "pct": -20,
+       "sec": 240
+      },
+      {
+       "k": "b",
+       "pts": 3.4
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "effects": [
+      {
+       "k": "c",
+       "min": 2.95
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c3_rush_hour",
+   "cond": {
+    "min": 700
+   },
+   "city": 3,
+   "choices": [
+    {
+     "id": "a",
+     "effects": [
+      {
+       "k": "c",
+       "min": -1.5
+      },
+      {
+       "k": "m",
+       "pct": 40,
+       "sec": 540
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "effects": [
+      {
+       "k": "c",
+       "min": -0.15
+      },
+      {
+       "k": "b",
+       "pts": 2.1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c3_peak_power",
+   "cond": {
+    "types": [
+     "power"
+    ],
+    "min": 800
+   },
+   "city": 3,
+   "choices": [
+    {
+     "id": "a",
+     "effects": [
+      {
+       "k": "c",
+       "min": 2.0
+      },
+      {
+       "k": "m",
+       "pct": -10,
+       "sec": 300
+      },
+      {
+       "k": "b",
+       "pts": 0.3
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "effects": [
+      {
+       "k": "c",
+       "min": -1.0
+      },
+      {
+       "k": "b",
+       "pts": 2.1
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c3_water_pumps",
+   "cond": {
+    "types": [
+     "water"
+    ],
+    "min": 800
+   },
+   "city": 3,
+   "choices": [
+    {
+     "id": "a",
+     "effects": [
+      {
+       "k": "c",
+       "min": -2.5
+      },
+      {
+       "k": "g",
+       "n": 1
+      },
+      {
+       "k": "b",
+       "pts": 0.3
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "effects": [
+      {
+       "k": "c",
+       "min": 1.0
+      },
+      {
+       "k": "b",
+       "pts": 1.7
+      },
+      {
+       "k": "m",
+       "pct": 10,
+       "sec": 300
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c3_shelter_shelves",
+   "cond": {
+    "types": [
+     "shelter"
+    ],
+    "min": 900
+   },
+   "city": 3,
+   "choices": [
+    {
+     "id": "a",
+     "effects": [
+      {
+       "k": "c",
+       "min": -1.0
+      },
+      {
+       "k": "m",
+       "pct": 30,
+       "sec": 600
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "effects": [
+      {
+       "k": "b",
+       "pts": 1.9
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c3_roof_gardens",
+   "cond": {
+    "types": [
+     "house"
+    ],
+    "min": 700
+   },
+   "city": 3,
+   "choices": [
+    {
+     "id": "a",
+     "effects": [
+      {
+       "k": "c",
+       "min": -2.5
+      },
+      {
+       "k": "b",
+       "pts": 4.2
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "effects": [
+      {
+       "k": "c",
+       "min": 1.0
+      },
+      {
+       "k": "m",
+       "pct": 25,
+       "sec": 300
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c3_extra_truck",
+   "cond": {
+    "types": [
+     "firestation",
+     "shelter"
+    ],
+    "min": 1000
+   },
+   "city": 3,
+   "choices": [
+    {
+     "id": "a",
+     "effects": [
+      {
+       "k": "c",
+       "min": -3.0
+      },
+      {
+       "k": "b",
+       "pts": 5.2
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "effects": [
+      {
+       "k": "c",
+       "min": 1.2
+      },
+      {
+       "k": "b",
+       "pts": 1.5
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "c3_old_quarter",
+   "cond": {
+    "min": 900
+   },
+   "city": 3,
+   "choices": [
+    {
+     "id": "a",
+     "effects": [
+      {
+       "k": "c",
+       "min": -2.0
+      },
+      {
+       "k": "b",
+       "pts": 3.5
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "effects": [
+      {
+       "k": "c",
+       "min": 0.1
+      },
+      {
+       "k": "m",
+       "pct": 45,
+       "sec": 300
+      },
+      {
+       "k": "b",
+       "pts": 0.1
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

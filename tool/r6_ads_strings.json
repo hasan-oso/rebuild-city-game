@@ -1,0 +1,26 @@
+{
+ "finaleRetryBonusAd": {
+  "en": "Watch an ad: retry with {n} extra preparation pick",
+  "ar": "شاهد إعلانًا: أعد المحاولة بخيار تحضير إضافي {n}",
+  "tr": "Reklam izle: denemede {n} ek hazırlık seçimi"
+ },
+ "@finaleRetryBonusAd": {
+  "placeholders": {
+   "n": {
+    "type": "int"
+   }
+  }
+ },
+ "finaleRetryBonusReady": {
+  "en": "Retry bonus ready: {n} extra preparation pick on the next try.",
+  "ar": "مكافأة الإعادة جاهزة: خيار تحضير إضافي {n} في المحاولة القادمة.",
+  "tr": "Deneme bonusu hazır: sonraki denemede {n} ek hazırlık seçimi."
+ },
+ "@finaleRetryBonusReady": {
+  "placeholders": {
+   "n": {
+    "type": "int"
+   }
+  }
+ }
+}

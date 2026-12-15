@@ -1,0 +1,386 @@
+{
+ "_note": "Mayor achievements: each reads ONE counter (key in the counters map, see docs/r8-retention.md), 3 tiers (bronze/silver/gold) at targets[0..2]. Tier rewards and rank points are shared (tiers). adDoubleFromTier: tiers with index >= this may be claimed doubled by an optional ad (flag only). Ranks: points = total rank points needed; perks: incomePctPerRank (capped), extra daily challenge slots and offline cap hours at the listed rank indexes.",
+ "tiers": [
+  {
+   "id": "bronze",
+   "coinMinutes": 10,
+   "gems": 1,
+   "stars": 0,
+   "points": 10
+  },
+  {
+   "id": "silver",
+   "coinMinutes": 30,
+   "gems": 3,
+   "stars": 0,
+   "points": 30
+  },
+  {
+   "id": "gold",
+   "coinMinutes": 90,
+   "gems": 8,
+   "stars": 1,
+   "points": 80
+  }
+ ],
+ "adDoubleFromTier": 1,
+ "perks": {
+  "incomePctPerRank": 1.0,
+  "incomePctCap": 12.0,
+  "extraDailySlotAtRanks": [
+   7
+  ],
+  "offlineHoursAtRanks": [
+   10
+  ],
+  "offlineHoursPerRank": 1.0
+ },
+ "achievements": [
+  {
+   "id": "builder",
+   "counter": "buildingsBuilt",
+   "targets": [
+    10,
+    100,
+    500
+   ]
+  },
+  {
+   "id": "upgrader",
+   "counter": "upgrades",
+   "targets": [
+    25,
+    250,
+    1500
+   ]
+  },
+  {
+   "id": "bubbles",
+   "counter": "bubblesCollected",
+   "targets": [
+    100,
+    1000,
+    10000
+   ]
+  },
+  {
+   "id": "flawless",
+   "counter": "disasters3Stars",
+   "targets": [
+    1,
+    5,
+    20
+   ]
+  },
+  {
+   "id": "survivor",
+   "counter": "disastersSurvived",
+   "targets": [
+    3,
+    15,
+    60
+   ]
+  },
+  {
+   "id": "founder",
+   "counter": "citiesFinished",
+   "targets": [
+    1,
+    5,
+    20
+   ]
+  },
+  {
+   "id": "landmarks",
+   "counter": "landmarksBuilt",
+   "targets": [
+    1,
+    5,
+    15
+   ]
+  },
+  {
+   "id": "habit",
+   "counter": "challengeStreakBest",
+   "targets": [
+    3,
+    10,
+    30
+   ]
+  },
+  {
+   "id": "challenger",
+   "counter": "dailyChallengesDone",
+   "targets": [
+    5,
+    40,
+    200
+   ]
+  },
+  {
+   "id": "weekly",
+   "counter": "weeklyChallengesDone",
+   "targets": [
+    1,
+    6,
+    26
+   ]
+  },
+  {
+   "id": "neighbours",
+   "counter": "adjacencyBonuses",
+   "targets": [
+    5,
+    50,
+    300
+   ]
+  },
+  {
+   "id": "reelected",
+   "counter": "termsServed",
+   "targets": [
+    1,
+    3,
+    10
+   ]
+  },
+  {
+   "id": "happytown",
+   "counter": "satisfactionHeldMin",
+   "targets": [
+    10,
+    120,
+    1000
+   ]
+  },
+  {
+   "id": "crowd",
+   "counter": "maxPopulation",
+   "targets": [
+    100,
+    2000,
+    50000
+   ]
+  },
+  {
+   "id": "stars",
+   "counter": "starsEarned",
+   "targets": [
+    5,
+    30,
+    120
+   ]
+  },
+  {
+   "id": "council",
+   "counter": "councilLevels",
+   "targets": [
+    5,
+    25,
+    80
+   ]
+  },
+  {
+   "id": "host",
+   "counter": "vipServed",
+   "targets": [
+    5,
+    50,
+    300
+   ]
+  },
+  {
+   "id": "goldrush",
+   "counter": "goldCollected",
+   "targets": [
+    3,
+    30,
+    200
+   ]
+  },
+  {
+   "id": "combo",
+   "counter": "bestCombo",
+   "targets": [
+    5,
+    15,
+    40
+   ]
+  },
+  {
+   "id": "dedicated",
+   "counter": "playMinutes",
+   "targets": [
+    30,
+    300,
+    3000
+   ]
+  },
+  {
+   "id": "regular",
+   "counter": "daysPlayed",
+   "targets": [
+    3,
+    14,
+    60
+   ]
+  },
+  {
+   "id": "neverMiss",
+   "counter": "calendarStreakBest",
+   "targets": [
+    7,
+    14,
+    28
+   ]
+  },
+  {
+   "id": "keeper",
+   "counter": "calendarClaims",
+   "targets": [
+    7,
+    28,
+    100
+   ]
+  },
+  {
+   "id": "welcome",
+   "counter": "visitorsHelped",
+   "targets": [
+    3,
+    25,
+    150
+   ]
+  },
+  {
+   "id": "solver",
+   "counter": "problemsSolved",
+   "targets": [
+    5,
+    50,
+    300
+   ]
+  },
+  {
+   "id": "districts",
+   "counter": "districtsBought",
+   "targets": [
+    1,
+    4,
+    10
+   ]
+  },
+  {
+   "id": "decorator",
+   "counter": "decorPlaced",
+   "targets": [
+    3,
+    15,
+    40
+   ]
+  },
+  {
+   "id": "beloved",
+   "counter": "maxSatisfaction",
+   "targets": [
+    60,
+    80,
+    95
+   ]
+  },
+  {
+   "id": "homes",
+   "counter": "housesBuilt",
+   "targets": [
+    10,
+    100,
+    600
+   ]
+  },
+  {
+   "id": "money",
+   "counter": "incomeDigits",
+   "targets": [
+    4,
+    8,
+    12
+   ]
+  },
+  {
+   "id": "stone",
+   "counter": "landmarkStages",
+   "targets": [
+    3,
+    20,
+    60
+   ]
+  },
+  {
+   "id": "responder",
+   "counter": "emergencyHelps",
+   "targets": [
+    1,
+    10,
+    40
+   ]
+  }
+ ],
+ "ranks": [
+  {
+   "id": "newcomer",
+   "points": 0
+  },
+  {
+   "id": "volunteer",
+   "points": 30
+  },
+  {
+   "id": "clerk",
+   "points": 80
+  },
+  {
+   "id": "councillor",
+   "points": 160
+  },
+  {
+   "id": "planner",
+   "points": 280
+  },
+  {
+   "id": "builder",
+   "points": 440
+  },
+  {
+   "id": "steward",
+   "points": 650
+  },
+  {
+   "id": "treasurer",
+   "points": 900
+  },
+  {
+   "id": "deputy",
+   "points": 1200
+  },
+  {
+   "id": "mayor",
+   "points": 1560
+  },
+  {
+   "id": "seniormayor",
+   "points": 1980
+  },
+  {
+   "id": "governor",
+   "points": 2450
+  },
+  {
+   "id": "grandmayor",
+   "points": 2950
+  },
+  {
+   "id": "legend",
+   "points": 3500
+  }
+ ]
+}

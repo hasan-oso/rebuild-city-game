@@ -1,0 +1,45 @@
+{
+ "_note": "Store screenshot captions (<= 5 words), feature graphic tagline and subline. Read by test/tool/store_screens_test.dart (renders them with the real Cairo shaping) and tools/store_compose.py.",
+ "captions": {
+  "en": [
+   "Smart neighbours, big bonuses",
+   "Citizens ask, you decide",
+   "Send crews, save your city",
+   "Finish a city, earn a chest",
+   "New challenges every day",
+   "A new gift every day",
+   "Grow with City Council",
+   "Build landmarks that last"
+  ],
+  "ar": [
+   "جيران أذكى، مكافآت أكبر",
+   "السكان يطلبون وأنت تقرّر",
+   "أرسل الفرق وأنقذ مدينتك",
+   "أنجز مدينة واربح الكنز",
+   "تحديات جديدة كل يوم",
+   "هدية جديدة كل يوم",
+   "طوّر مدينتك بمجلس المدينة",
+   "ابنِ معالم تخلّد مدينتك"
+  ],
+  "tr": [
+   "Akıllı komşuluk, büyük bonus",
+   "Halk ister, sen karar ver",
+   "Ekipleri gönder, şehri kurtar",
+   "Şehri bitir, sandığı kazan",
+   "Her gün yeni görevler",
+   "Her gün yeni bir hediye",
+   "Şehir Meclisiyle güçlen",
+   "Kalıcı anıtlar dik"
+  ]
+ },
+ "tagline": {
+  "en": "Where you build matters",
+  "ar": "مكان المبنى يصنع الفرق",
+  "tr": "Nereye kurduğun önemli"
+ },
+ "featureSub": {
+  "en": "Citizens ask. Emergencies. Three cities.",
+  "ar": "سكان يطلبون. طوارئ. ثلاث مدن.",
+  "tr": "Halk ister. Acil durumlar. Üç şehir."
+ }
+}

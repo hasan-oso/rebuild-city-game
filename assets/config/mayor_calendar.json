@@ -1,0 +1,65 @@
+{
+ "_note": "Mayor's calendar. week = the 7-day repeating calendar (coinMinutes = minutes of CURRENT nominal income, converted by the engine), adDouble = the claim screen may offer an optional rewarded ad that doubles coins and gems. chests = 28-day track milestones (day of the track). Freeze: earned each time day 7 is claimed. Repair: one optional ad, at most every repairCooldownDays, only for a lapse of up to repairMaxMissed uncovered days.",
+ "trackLength": 28,
+ "maxFreezes": 2,
+ "maxDropPerLapse": 3,
+ "repairCooldownDays": 7,
+ "repairMaxMissed": 2,
+ "minCoins": 300,
+ "week": [
+  {
+   "coinMinutes": 15
+  },
+  {
+   "coinMinutes": 20,
+   "gems": 1,
+   "adDouble": true
+  },
+  {
+   "coinMinutes": 25
+  },
+  {
+   "coinMinutes": 30,
+   "gems": 2
+  },
+  {
+   "coinMinutes": 40,
+   "adDouble": true
+  },
+  {
+   "coinMinutes": 50,
+   "gems": 3
+  },
+  {
+   "coinMinutes": 90,
+   "gems": 8,
+   "stars": 1,
+   "adDouble": true
+  }
+ ],
+ "chests": [
+  {
+   "day": 7,
+   "coinMinutes": 60,
+   "gems": 5
+  },
+  {
+   "day": 14,
+   "coinMinutes": 120,
+   "gems": 10,
+   "stars": 1
+  },
+  {
+   "day": 21,
+   "coinMinutes": 180,
+   "gems": 15,
+   "stars": 1
+  },
+  {
+   "day": 28,
+   "coinMinutes": 360,
+   "gems": 30,
+   "stars": 3
+  }
+ ]
+}

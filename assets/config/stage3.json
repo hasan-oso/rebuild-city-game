@@ -1,0 +1,271 @@
+{
+  "_note": "Stage 3 (city). Same schema as stage1.json (see its _note). Automation mode: lanes (a collector serves its own lane and `range` neighbouring lanes on each side, taking `pct` of each pending pile per cycle). R3: ten big levels like stage 1 (cap 10, income x2 at every even level), levelGates = finished city buildings a lane level needs (the town decides the pace), migration = old saves of the 75/100-level lanes are scaled to the new cap.",
+  "id": 3,
+  "env": "city",
+  "accent": "#4F8FE0",
+  "ads": { "boostMult": 1.35, "adCoinsMinutes": 0.8, "halfPriceCapMinutes": 1.5, "eventBreakMinReward": 8000 },
+  "cap": 10,
+  "levelForms": [
+    1,
+    3,
+    6
+  ],
+  "startCoins": 160,
+  "freeBuilding": 0,
+  "buildings": [
+    {
+      "id": "hotel",
+      "baseIncome": 60,
+      "baseCost": 121,
+      "costGrowth": 1.685
+    },
+    {
+      "id": "mall",
+      "baseIncome": 3270,
+      "baseCost": 540000,
+      "costGrowth": 1.6
+    },
+    {
+      "id": "factory",
+      "baseIncome": 178000,
+      "baseCost": 30000000,
+      "costGrowth": 1.58
+    },
+    {
+      "id": "stadium",
+      "baseIncome": 9700000,
+      "baseCost": 4000000000,
+      "costGrowth": 1.56
+    },
+    {
+      "id": "tower",
+      "baseIncome": 530000000,
+      "baseCost": 2020000000000,
+      "costGrowth": 1.76
+    }
+  ],
+  "milestones": [
+    {
+      "level": 2,
+      "mult": 2.0
+    },
+    {
+      "level": 4,
+      "mult": 2.0
+    },
+    {
+      "level": 6,
+      "mult": 2.0
+    },
+    {
+      "level": 8,
+      "mult": 2.0
+    },
+    {
+      "level": 10,
+      "mult": 2.0
+    }
+  ],
+  "quests": [
+    {
+      "type": "upgrade",
+      "lane": 0,
+      "level": 2,
+      "reward": 30
+    },
+    {
+      "type": "build",
+      "building": "house",
+      "count": 2,
+      "reward": 63
+    },
+    {
+      "type": "build",
+      "building": "school",
+      "count": 1,
+      "reward": 132
+    },
+    {
+      "type": "build",
+      "building": "clinic",
+      "count": 1,
+      "reward": 277
+    },
+    {
+      "type": "collect",
+      "count": 30,
+      "reward": 582
+    },
+    {
+      "type": "build",
+      "building": "waste",
+      "count": 1,
+      "reward": 1220
+    },
+    {
+      "type": "gold",
+      "count": 2,
+      "reward": 2560
+    },
+    {
+      "type": "district",
+      "district": "north",
+      "reward": 5380
+    },
+    {
+      "type": "build",
+      "building": "university",
+      "count": 1,
+      "reward": 11300
+    },
+    {
+      "type": "vip",
+      "count": 2,
+      "reward": 23700
+    },
+    {
+      "type": "build",
+      "building": "park",
+      "count": 1,
+      "reward": 49700
+    },
+    {
+      "type": "collect",
+      "count": 40,
+      "reward": 104000
+    },
+    {
+      "type": "build",
+      "building": "power",
+      "count": 1,
+      "reward": 219000
+    },
+    {
+      "type": "coverage",
+      "need": "clean",
+      "min": 75,
+      "reward": 459000
+    },
+    {
+      "type": "build",
+      "building": "house",
+      "count": 4,
+      "reward": 963000
+    },
+    {
+      "type": "district",
+      "district": "east",
+      "reward": 2020000
+    },
+    {
+      "type": "build",
+      "building": "water",
+      "count": 1,
+      "reward": 4240000
+    },
+    {
+      "type": "upgrade",
+      "lane": 3,
+      "level": 3,
+      "reward": 8900000
+    },
+    {
+      "type": "build",
+      "building": "police",
+      "count": 1,
+      "reward": 18700000
+    },
+    {
+      "type": "level",
+      "building": "university",
+      "level": 2,
+      "reward": 39200000
+    },
+    {
+      "type": "population",
+      "count": 100,
+      "reward": 82300000
+    },
+    {
+      "type": "district",
+      "district": "west",
+      "reward": 173000000
+    },
+    {
+      "type": "level",
+      "building": "park",
+      "level": 2,
+      "reward": 362000000
+    },
+    {
+      "type": "build",
+      "building": "firestation",
+      "count": 1,
+      "reward": 760000000
+    },
+    {
+      "type": "population",
+      "count": 170,
+      "reward": 1600000000
+    },
+    {
+      "type": "upgrade",
+      "lane": 4,
+      "level": 3,
+      "reward": 3350000000
+    },
+    {
+      "type": "satisfaction",
+      "min": 62,
+      "seconds": 180,
+      "reward": 7030000000
+    },
+    {
+      "type": "combo",
+      "count": 5,
+      "reward": 14700000000
+    },
+    {
+      "type": "upgrade",
+      "lane": 3,
+      "level": 6,
+      "reward": 30900000000
+    },
+    {
+      "type": "population",
+      "count": 250,
+      "reward": 64900000000
+    },
+    {
+      "type": "satisfaction",
+      "min": 62,
+      "seconds": 240,
+      "reward": 136000000000
+    },
+    {
+      "type": "upgrade",
+      "lane": 4,
+      "level": 7,
+      "reward": 286000000000
+    },
+    {
+      "type": "total",
+      "target": 50000000000000,
+      "reward": 600000000000
+    }
+  ],
+  "levelGates": {
+    "3": 4,
+    "4": 6,
+    "5": 8,
+    "6": 11,
+    "7": 14,
+    "8": 17,
+    "9": 20,
+    "10": 22
+  },
+  "migration": {
+    "oldCap": 100,
+    "gems": 20
+  }
+}

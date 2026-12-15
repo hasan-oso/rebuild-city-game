@@ -1,0 +1,724 @@
+{
+ "sprites": {
+  "lm_botanical_garden_0": {
+   "file": "lm_botanical_garden_0.webp",
+   "w": 878,
+   "h": 495,
+   "anchor": [
+    379,
+    304
+   ]
+  },
+  "lm_botanical_garden_1": {
+   "file": "lm_botanical_garden_1.webp",
+   "w": 878,
+   "h": 528,
+   "anchor": [
+    379,
+    337
+   ]
+  },
+  "lm_botanical_garden_2": {
+   "file": "lm_botanical_garden_2.webp",
+   "w": 878,
+   "h": 600,
+   "anchor": [
+    379,
+    409
+   ]
+  },
+  "lm_botanical_garden_3": {
+   "file": "lm_botanical_garden_3.webp",
+   "w": 878,
+   "h": 599,
+   "anchor": [
+    379,
+    409
+   ]
+  },
+  "lm_botanical_garden_4": {
+   "file": "lm_botanical_garden_4.webp",
+   "w": 815,
+   "h": 524,
+   "anchor": [
+    379,
+    334
+   ]
+  },
+  "lm_central_station_0": {
+   "file": "lm_central_station_0.webp",
+   "w": 878,
+   "h": 491,
+   "anchor": [
+    379,
+    300
+   ]
+  },
+  "lm_central_station_1": {
+   "file": "lm_central_station_1.webp",
+   "w": 878,
+   "h": 525,
+   "anchor": [
+    379,
+    335
+   ]
+  },
+  "lm_central_station_2": {
+   "file": "lm_central_station_2.webp",
+   "w": 878,
+   "h": 526,
+   "anchor": [
+    379,
+    335
+   ]
+  },
+  "lm_central_station_3": {
+   "file": "lm_central_station_3.webp",
+   "w": 878,
+   "h": 694,
+   "anchor": [
+    379,
+    503
+   ]
+  },
+  "lm_central_station_4": {
+   "file": "lm_central_station_4.webp",
+   "w": 840,
+   "h": 593,
+   "anchor": [
+    384,
+    403
+   ]
+  },
+  "lm_eternal_arch_0": {
+   "file": "lm_eternal_arch_0.webp",
+   "w": 878,
+   "h": 495,
+   "anchor": [
+    379,
+    304
+   ]
+  },
+  "lm_eternal_arch_1": {
+   "file": "lm_eternal_arch_1.webp",
+   "w": 878,
+   "h": 526,
+   "anchor": [
+    379,
+    335
+   ]
+  },
+  "lm_eternal_arch_2": {
+   "file": "lm_eternal_arch_2.webp",
+   "w": 878,
+   "h": 600,
+   "anchor": [
+    379,
+    409
+   ]
+  },
+  "lm_eternal_arch_3": {
+   "file": "lm_eternal_arch_3.webp",
+   "w": 878,
+   "h": 709,
+   "anchor": [
+    379,
+    519
+   ]
+  },
+  "lm_eternal_arch_4": {
+   "file": "lm_eternal_arch_4.webp",
+   "w": 878,
+   "h": 709,
+   "anchor": [
+    379,
+    519
+   ]
+  },
+  "lm_eternal_arch_5": {
+   "file": "lm_eternal_arch_5.webp",
+   "w": 804,
+   "h": 621,
+   "anchor": [
+    379,
+    431
+   ]
+  },
+  "lm_grand_fountain_0": {
+   "file": "lm_grand_fountain_0.webp",
+   "w": 878,
+   "h": 479,
+   "anchor": [
+    379,
+    288
+   ]
+  },
+  "lm_grand_fountain_1": {
+   "file": "lm_grand_fountain_1.webp",
+   "w": 878,
+   "h": 495,
+   "anchor": [
+    379,
+    304
+   ]
+  },
+  "lm_grand_fountain_2": {
+   "file": "lm_grand_fountain_2.webp",
+   "w": 878,
+   "h": 495,
+   "anchor": [
+    379,
+    304
+   ]
+  },
+  "lm_grand_fountain_3": {
+   "file": "lm_grand_fountain_3.webp",
+   "w": 825,
+   "h": 528,
+   "anchor": [
+    388,
+    337
+   ]
+  },
+  "lm_grand_market_hall_0": {
+   "file": "lm_grand_market_hall_0.webp",
+   "w": 878,
+   "h": 495,
+   "anchor": [
+    379,
+    304
+   ]
+  },
+  "lm_grand_market_hall_1": {
+   "file": "lm_grand_market_hall_1.webp",
+   "w": 878,
+   "h": 546,
+   "anchor": [
+    379,
+    355
+   ]
+  },
+  "lm_grand_market_hall_2": {
+   "file": "lm_grand_market_hall_2.webp",
+   "w": 878,
+   "h": 633,
+   "anchor": [
+    379,
+    442
+   ]
+  },
+  "lm_grand_market_hall_3": {
+   "file": "lm_grand_market_hall_3.webp",
+   "w": 878,
+   "h": 632,
+   "anchor": [
+    379,
+    442
+   ]
+  },
+  "lm_grand_market_hall_4": {
+   "file": "lm_grand_market_hall_4.webp",
+   "w": 769,
+   "h": 576,
+   "anchor": [
+    387,
+    386
+   ]
+  },
+  "lm_harbor_monument_0": {
+   "file": "lm_harbor_monument_0.webp",
+   "w": 878,
+   "h": 495,
+   "anchor": [
+    379,
+    304
+   ]
+  },
+  "lm_harbor_monument_1": {
+   "file": "lm_harbor_monument_1.webp",
+   "w": 878,
+   "h": 526,
+   "anchor": [
+    379,
+    335
+   ]
+  },
+  "lm_harbor_monument_2": {
+   "file": "lm_harbor_monument_2.webp",
+   "w": 878,
+   "h": 619,
+   "anchor": [
+    379,
+    428
+   ]
+  },
+  "lm_harbor_monument_3": {
+   "file": "lm_harbor_monument_3.webp",
+   "w": 878,
+   "h": 713,
+   "anchor": [
+    379,
+    522
+   ]
+  },
+  "lm_harbor_monument_4": {
+   "file": "lm_harbor_monument_4.webp",
+   "w": 825,
+   "h": 548,
+   "anchor": [
+    387,
+    357
+   ]
+  },
+  "lm_lighthouse_0": {
+   "file": "lm_lighthouse_0.webp",
+   "w": 878,
+   "h": 495,
+   "anchor": [
+    379,
+    304
+   ]
+  },
+  "lm_lighthouse_1": {
+   "file": "lm_lighthouse_1.webp",
+   "w": 878,
+   "h": 512,
+   "anchor": [
+    379,
+    321
+   ]
+  },
+  "lm_lighthouse_2": {
+   "file": "lm_lighthouse_2.webp",
+   "w": 878,
+   "h": 684,
+   "anchor": [
+    379,
+    493
+   ]
+  },
+  "lm_lighthouse_3": {
+   "file": "lm_lighthouse_3.webp",
+   "w": 878,
+   "h": 835,
+   "anchor": [
+    379,
+    644
+   ]
+  },
+  "lm_lighthouse_4": {
+   "file": "lm_lighthouse_4.webp",
+   "w": 804,
+   "h": 817,
+   "anchor": [
+    379,
+    627
+   ]
+  },
+  "lm_mayors_hall_0": {
+   "file": "lm_mayors_hall_0.webp",
+   "w": 878,
+   "h": 495,
+   "anchor": [
+    379,
+    304
+   ]
+  },
+  "lm_mayors_hall_1": {
+   "file": "lm_mayors_hall_1.webp",
+   "w": 878,
+   "h": 526,
+   "anchor": [
+    379,
+    335
+   ]
+  },
+  "lm_mayors_hall_2": {
+   "file": "lm_mayors_hall_2.webp",
+   "w": 878,
+   "h": 565,
+   "anchor": [
+    379,
+    374
+   ]
+  },
+  "lm_mayors_hall_3": {
+   "file": "lm_mayors_hall_3.webp",
+   "w": 878,
+   "h": 644,
+   "anchor": [
+    379,
+    453
+   ]
+  },
+  "lm_mayors_hall_4": {
+   "file": "lm_mayors_hall_4.webp",
+   "w": 878,
+   "h": 643,
+   "anchor": [
+    379,
+    453
+   ]
+  },
+  "lm_mayors_hall_5": {
+   "file": "lm_mayors_hall_5.webp",
+   "w": 761,
+   "h": 741,
+   "anchor": [
+    379,
+    551
+   ]
+  },
+  "lm_observatory_0": {
+   "file": "lm_observatory_0.webp",
+   "w": 878,
+   "h": 495,
+   "anchor": [
+    379,
+    304
+   ]
+  },
+  "lm_observatory_1": {
+   "file": "lm_observatory_1.webp",
+   "w": 878,
+   "h": 510,
+   "anchor": [
+    379,
+    319
+   ]
+  },
+  "lm_observatory_2": {
+   "file": "lm_observatory_2.webp",
+   "w": 878,
+   "h": 577,
+   "anchor": [
+    379,
+    387
+   ]
+  },
+  "lm_observatory_3": {
+   "file": "lm_observatory_3.webp",
+   "w": 878,
+   "h": 677,
+   "anchor": [
+    379,
+    487
+   ]
+  },
+  "lm_observatory_4": {
+   "file": "lm_observatory_4.webp",
+   "w": 770,
+   "h": 589,
+   "anchor": [
+    388,
+    399
+   ]
+  },
+  "lm_old_library_0": {
+   "file": "lm_old_library_0.webp",
+   "w": 878,
+   "h": 494,
+   "anchor": [
+    379,
+    304
+   ]
+  },
+  "lm_old_library_1": {
+   "file": "lm_old_library_1.webp",
+   "w": 878,
+   "h": 525,
+   "anchor": [
+    379,
+    334
+   ]
+  },
+  "lm_old_library_2": {
+   "file": "lm_old_library_2.webp",
+   "w": 878,
+   "h": 525,
+   "anchor": [
+    379,
+    334
+   ]
+  },
+  "lm_old_library_3": {
+   "file": "lm_old_library_3.webp",
+   "w": 878,
+   "h": 658,
+   "anchor": [
+    379,
+    467
+   ]
+  },
+  "lm_old_library_4": {
+   "file": "lm_old_library_4.webp",
+   "w": 839,
+   "h": 651,
+   "anchor": [
+    379,
+    460
+   ]
+  },
+  "lm_science_museum_0": {
+   "file": "lm_science_museum_0.webp",
+   "w": 878,
+   "h": 495,
+   "anchor": [
+    379,
+    304
+   ]
+  },
+  "lm_science_museum_1": {
+   "file": "lm_science_museum_1.webp",
+   "w": 878,
+   "h": 510,
+   "anchor": [
+    379,
+    319
+   ]
+  },
+  "lm_science_museum_2": {
+   "file": "lm_science_museum_2.webp",
+   "w": 878,
+   "h": 518,
+   "anchor": [
+    379,
+    327
+   ]
+  },
+  "lm_science_museum_3": {
+   "file": "lm_science_museum_3.webp",
+   "w": 878,
+   "h": 612,
+   "anchor": [
+    379,
+    421
+   ]
+  },
+  "lm_science_museum_4": {
+   "file": "lm_science_museum_4.webp",
+   "w": 841,
+   "h": 537,
+   "anchor": [
+    379,
+    347
+   ]
+  },
+  "lm_sky_bridge_0": {
+   "file": "lm_sky_bridge_0.webp",
+   "w": 761,
+   "h": 580,
+   "anchor": [
+    379,
+    390
+   ]
+  },
+  "lm_sky_bridge_1": {
+   "file": "lm_sky_bridge_1.webp",
+   "w": 769,
+   "h": 646,
+   "anchor": [
+    379,
+    455
+   ]
+  },
+  "lm_sky_bridge_2": {
+   "file": "lm_sky_bridge_2.webp",
+   "w": 796,
+   "h": 735,
+   "anchor": [
+    379,
+    544
+   ]
+  },
+  "lm_sky_bridge_3": {
+   "file": "lm_sky_bridge_3.webp",
+   "w": 796,
+   "h": 735,
+   "anchor": [
+    379,
+    544
+   ]
+  },
+  "lm_sky_bridge_4": {
+   "file": "lm_sky_bridge_4.webp",
+   "w": 761,
+   "h": 756,
+   "anchor": [
+    379,
+    566
+   ]
+  },
+  "lm_solar_tower_0": {
+   "file": "lm_solar_tower_0.webp",
+   "w": 878,
+   "h": 495,
+   "anchor": [
+    379,
+    304
+   ]
+  },
+  "lm_solar_tower_1": {
+   "file": "lm_solar_tower_1.webp",
+   "w": 878,
+   "h": 523,
+   "anchor": [
+    379,
+    332
+   ]
+  },
+  "lm_solar_tower_2": {
+   "file": "lm_solar_tower_2.webp",
+   "w": 878,
+   "h": 571,
+   "anchor": [
+    379,
+    380
+   ]
+  },
+  "lm_solar_tower_3": {
+   "file": "lm_solar_tower_3.webp",
+   "w": 878,
+   "h": 673,
+   "anchor": [
+    379,
+    482
+   ]
+  },
+  "lm_solar_tower_4": {
+   "file": "lm_solar_tower_4.webp",
+   "w": 878,
+   "h": 854,
+   "anchor": [
+    379,
+    663
+   ]
+  },
+  "lm_solar_tower_5": {
+   "file": "lm_solar_tower_5.webp",
+   "w": 794,
+   "h": 700,
+   "anchor": [
+    391,
+    509
+   ]
+  },
+  "lm_star_plaza_0": {
+   "file": "lm_star_plaza_0.webp",
+   "w": 878,
+   "h": 479,
+   "anchor": [
+    379,
+    288
+   ]
+  },
+  "lm_star_plaza_1": {
+   "file": "lm_star_plaza_1.webp",
+   "w": 878,
+   "h": 525,
+   "anchor": [
+    379,
+    335
+   ]
+  },
+  "lm_star_plaza_2": {
+   "file": "lm_star_plaza_2.webp",
+   "w": 878,
+   "h": 526,
+   "anchor": [
+    379,
+    335
+   ]
+  },
+  "lm_star_plaza_3": {
+   "file": "lm_star_plaza_3.webp",
+   "w": 842,
+   "h": 610,
+   "anchor": [
+    388,
+    419
+   ]
+  },
+  "lm_town_clock_tower_0": {
+   "file": "lm_town_clock_tower_0.webp",
+   "w": 878,
+   "h": 510,
+   "anchor": [
+    379,
+    319
+   ]
+  },
+  "lm_town_clock_tower_1": {
+   "file": "lm_town_clock_tower_1.webp",
+   "w": 878,
+   "h": 553,
+   "anchor": [
+    379,
+    362
+   ]
+  },
+  "lm_town_clock_tower_2": {
+   "file": "lm_town_clock_tower_2.webp",
+   "w": 878,
+   "h": 821,
+   "anchor": [
+    379,
+    630
+   ]
+  },
+  "lm_town_clock_tower_3": {
+   "file": "lm_town_clock_tower_3.webp",
+   "w": 797,
+   "h": 945,
+   "anchor": [
+    379,
+    755
+   ]
+  },
+  "lm_wind_garden_0": {
+   "file": "lm_wind_garden_0.webp",
+   "w": 878,
+   "h": 495,
+   "anchor": [
+    379,
+    304
+   ]
+  },
+  "lm_wind_garden_1": {
+   "file": "lm_wind_garden_1.webp",
+   "w": 878,
+   "h": 559,
+   "anchor": [
+    379,
+    368
+   ]
+  },
+  "lm_wind_garden_2": {
+   "file": "lm_wind_garden_2.webp",
+   "w": 878,
+   "h": 559,
+   "anchor": [
+    379,
+    368
+   ]
+  },
+  "lm_wind_garden_3": {
+   "file": "lm_wind_garden_3.webp",
+   "w": 878,
+   "h": 710,
+   "anchor": [
+    379,
+    519
+   ]
+  },
+  "lm_wind_garden_4": {
+   "file": "lm_wind_garden_4.webp",
+   "w": 825,
+   "h": 594,
+   "anchor": [
+    387,
+    404
+   ]
+  }
+ }
+}

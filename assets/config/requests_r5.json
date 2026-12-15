@@ -1,0 +1,1256 @@
+{
+ "_note": "R5 citizen request cards of cities 4 (ids h_*) and 5 (ids g_*): same schema as requests.json (see its _note), same pacing / values block. Merge: `cards` are appended to requests.json -> cards (ids are unique across both files); the picker shows only cards whose `cond.types` stand in the CURRENT city, so cards of city 4 need a dock / cannery / warehouse / lighthouse and are never eligible in city 5 (and the other way round); cards without types (h_early_ship, g_bike_lane, ...) carry `city` so the picker may filter them (new optional key; today's parser ignores it). Texts: ARB req_<id>_text|_a|_b (l10n_r5.json).",
+ "version": 1,
+ "pacing": {
+  "minSeconds": 90,
+  "maxSeconds": 150,
+  "firstAfterSeconds": 240,
+  "followUpDelaySeconds": 120
+ },
+ "values": {
+  "coinMinute": 1.0,
+  "gem": 6.0,
+  "bumpPoint": 1.2,
+  "maxGap": 0.45
+ },
+ "cards": [
+  {
+   "id": "h_early_ship",
+   "cond": {
+    "min": 300
+   },
+   "choices": [
+    {
+     "id": "a",
+     "effects": [
+      {
+       "k": "m",
+       "pct": 30,
+       "sec": 300
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "effects": [
+      {
+       "k": "b",
+       "pts": 1.25
+      }
+     ]
+    }
+   ],
+   "city": 4
+  },
+  {
+   "id": "h_fish_smell",
+   "cond": {
+    "types": [
+     "cannery"
+    ],
+    "min": 420
+   },
+   "choices": [
+    {
+     "id": "a",
+     "effects": [
+      {
+       "k": "c",
+       "min": -1.2
+      },
+      {
+       "k": "b",
+       "pts": 2.0
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "effects": [
+      {
+       "k": "c",
+       "min": 1.2
+      }
+     ]
+    }
+   ],
+   "city": 4
+  },
+  {
+   "id": "h_gulls",
+   "cond": {
+    "min": 360
+   },
+   "choices": [
+    {
+     "id": "a",
+     "effects": [
+      {
+       "k": "c",
+       "min": -1.0
+      },
+      {
+       "k": "b",
+       "pts": 2.2
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "effects": [
+      {
+       "k": "c",
+       "min": 1.5
+      }
+     ]
+    }
+   ],
+   "city": 4
+  },
+  {
+   "id": "h_lamp_keeper",
+   "cond": {
+    "types": [
+     "lighthouse"
+    ],
+    "min": 600
+   },
+   "choices": [
+    {
+     "id": "a",
+     "effects": [
+      {
+       "k": "c",
+       "min": -1.5
+      },
+      {
+       "k": "b",
+       "pts": 3.0
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "effects": [
+      {
+       "k": "c",
+       "min": 1.0
+      },
+      {
+       "k": "b",
+       "pts": 0.8
+      }
+     ]
+    }
+   ],
+   "city": 4
+  },
+  {
+   "id": "h_ferry_queue",
+   "cond": {
+    "types": [
+     "dock"
+    ],
+    "min": 420
+   },
+   "choices": [
+    {
+     "id": "a",
+     "effects": [
+      {
+       "k": "m",
+       "pct": 35,
+       "sec": 300
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "effects": [
+      {
+       "k": "b",
+       "pts": 1.5
+      }
+     ]
+    }
+   ],
+   "city": 4
+  },
+  {
+   "id": "h_crates",
+   "cond": {
+    "types": [
+     "warehouse"
+    ],
+    "min": 540
+   },
+   "choices": [
+    {
+     "id": "a",
+     "effects": [
+      {
+       "k": "c",
+       "min": -1.5
+      },
+      {
+       "k": "b",
+       "pts": 2.5
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "effects": [
+      {
+       "k": "c",
+       "min": 1.5
+      }
+     ]
+    }
+   ],
+   "city": 4
+  },
+  {
+   "id": "h_fish_festival",
+   "cond": {
+    "types": [
+     "cannery"
+    ],
+    "min": 720
+   },
+   "choices": [
+    {
+     "id": "a",
+     "effects": [
+      {
+       "k": "c",
+       "min": -2.0
+      },
+      {
+       "k": "b",
+       "pts": 3.5
+      }
+     ],
+     "followUp": "h_festival_crowd"
+    },
+    {
+     "id": "b",
+     "effects": [
+      {
+       "k": "b",
+       "pts": 1.5
+      }
+     ]
+    }
+   ],
+   "city": 4
+  },
+  {
+   "id": "h_festival_crowd",
+   "cond": {
+    "after": "h_fish_festival",
+    "min": 0
+   },
+   "choices": [
+    {
+     "id": "a",
+     "effects": [
+      {
+       "k": "m",
+       "pct": 30,
+       "sec": 300
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "effects": [
+      {
+       "k": "c",
+       "min": 1.5
+      }
+     ]
+    }
+   ],
+   "city": 4
+  },
+  {
+   "id": "h_night_shift",
+   "cond": {
+    "types": [
+     "dock"
+    ],
+    "min": 600
+   },
+   "choices": [
+    {
+     "id": "a",
+     "effects": [
+      {
+       "k": "m",
+       "pct": 40,
+       "sec": 300
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "effects": [
+      {
+       "k": "c",
+       "min": 1.0
+      },
+      {
+       "k": "b",
+       "pts": 0.8
+      }
+     ]
+    }
+   ],
+   "city": 4
+  },
+  {
+   "id": "h_dark_clouds",
+   "cond": {
+    "min": 540
+   },
+   "choices": [
+    {
+     "id": "a",
+     "effects": [
+      {
+       "k": "c",
+       "min": -1.5
+      },
+      {
+       "k": "b",
+       "pts": 2.2
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "effects": [
+      {
+       "k": "c",
+       "min": 1.2
+      }
+     ]
+    }
+   ],
+   "city": 4
+  },
+  {
+   "id": "h_old_anchor",
+   "cond": {
+    "min": 900
+   },
+   "choices": [
+    {
+     "id": "a",
+     "effects": [
+      {
+       "k": "c",
+       "min": -2.0
+      },
+      {
+       "k": "b",
+       "pts": 3.2
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "effects": [
+      {
+       "k": "c",
+       "min": 2.0
+      }
+     ]
+    }
+   ],
+   "city": 4
+  },
+  {
+   "id": "h_fish_stall",
+   "cond": {
+    "types": [
+     "shop"
+    ],
+    "min": 480
+   },
+   "choices": [
+    {
+     "id": "a",
+     "effects": [
+      {
+       "k": "m",
+       "pct": 30,
+       "sec": 300
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "effects": [
+      {
+       "k": "b",
+       "pts": 1.2
+      }
+     ]
+    }
+   ],
+   "city": 4
+  },
+  {
+   "id": "h_tourist_boat",
+   "cond": {
+    "types": [
+     "dock",
+     "shop"
+    ],
+    "min": 660
+   },
+   "choices": [
+    {
+     "id": "a",
+     "effects": [
+      {
+       "k": "m",
+       "pct": 35,
+       "sec": 300
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "effects": [
+      {
+       "k": "c",
+       "min": 1.8
+      }
+     ]
+    }
+   ],
+   "city": 4
+  },
+  {
+   "id": "h_tide_clock",
+   "cond": {
+    "min": 480
+   },
+   "choices": [
+    {
+     "id": "a",
+     "effects": [
+      {
+       "k": "c",
+       "min": -1.0
+      },
+      {
+       "k": "b",
+       "pts": 2.0
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "effects": [
+      {
+       "k": "c",
+       "min": 1.5
+      }
+     ]
+    }
+   ],
+   "city": 4
+  },
+  {
+   "id": "h_ship_cat",
+   "cond": {
+    "types": [
+     "warehouse"
+    ],
+    "min": 420
+   },
+   "choices": [
+    {
+     "id": "a",
+     "effects": [
+      {
+       "k": "b",
+       "pts": 1.8
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "effects": [
+      {
+       "k": "c",
+       "min": 2.0
+      }
+     ]
+    }
+   ],
+   "city": 4
+  },
+  {
+   "id": "h_new_lens",
+   "cond": {
+    "types": [
+     "lighthouse"
+    ],
+    "min": 840
+   },
+   "choices": [
+    {
+     "id": "a",
+     "effects": [
+      {
+       "k": "c",
+       "min": -2.5
+      },
+      {
+       "k": "b",
+       "pts": 4.0
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "effects": [
+      {
+       "k": "c",
+       "min": 2.0
+      }
+     ]
+    }
+   ],
+   "city": 4
+  },
+  {
+   "id": "h_night_noise",
+   "cond": {
+    "types": [
+     "warehouse"
+    ],
+    "min": 780
+   },
+   "choices": [
+    {
+     "id": "a",
+     "effects": [
+      {
+       "k": "c",
+       "min": -1.5
+      },
+      {
+       "k": "b",
+       "pts": 3.0
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "effects": [
+      {
+       "k": "m",
+       "pct": -15,
+       "sec": 300
+      },
+      {
+       "k": "b",
+       "pts": 2.5
+      }
+     ]
+    }
+   ],
+   "city": 4
+  },
+  {
+   "id": "h_pier_planks",
+   "cond": {
+    "types": [
+     "dock"
+    ],
+    "min": 960
+   },
+   "choices": [
+    {
+     "id": "a",
+     "effects": [
+      {
+       "k": "c",
+       "min": -2.0
+      },
+      {
+       "k": "b",
+       "pts": 3.0
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "effects": [
+      {
+       "k": "c",
+       "min": 1.5
+      }
+     ]
+    }
+   ],
+   "city": 4
+  },
+  {
+   "id": "h_chowder",
+   "cond": {
+    "types": [
+     "cannery"
+    ],
+    "min": 660
+   },
+   "choices": [
+    {
+     "id": "a",
+     "effects": [
+      {
+       "k": "b",
+       "pts": 2.0
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "effects": [
+      {
+       "k": "c",
+       "min": 2.4
+      }
+     ]
+    }
+   ],
+   "city": 4
+  },
+  {
+   "id": "g_roof_panels",
+   "cond": {
+    "types": [
+     "house"
+    ],
+    "min": 300
+   },
+   "choices": [
+    {
+     "id": "a",
+     "effects": [
+      {
+       "k": "c",
+       "min": -1.5
+      },
+      {
+       "k": "b",
+       "pts": 2.5
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "effects": [
+      {
+       "k": "c",
+       "min": 1.5
+      }
+     ]
+    }
+   ],
+   "city": 5
+  },
+  {
+   "id": "g_bike_lane",
+   "cond": {
+    "min": 360
+   },
+   "choices": [
+    {
+     "id": "a",
+     "effects": [
+      {
+       "k": "c",
+       "min": -1.2
+      },
+      {
+       "k": "b",
+       "pts": 2.2
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "effects": [
+      {
+       "k": "c",
+       "min": 1.4
+      }
+     ]
+    }
+   ],
+   "city": 5
+  },
+  {
+   "id": "g_smoke_day",
+   "cond": {
+    "types": [
+     "gasplant"
+    ],
+    "min": 480
+   },
+   "choices": [
+    {
+     "id": "a",
+     "effects": [
+      {
+       "k": "c",
+       "min": -1.5
+      },
+      {
+       "k": "b",
+       "pts": 2.8
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "effects": [
+      {
+       "k": "c",
+       "min": 1.5
+      }
+     ]
+    }
+   ],
+   "city": 5
+  },
+  {
+   "id": "g_compost",
+   "cond": {
+    "types": [
+     "park"
+    ],
+    "min": 420
+   },
+   "choices": [
+    {
+     "id": "a",
+     "effects": [
+      {
+       "k": "c",
+       "min": -1.0
+      },
+      {
+       "k": "b",
+       "pts": 2.0
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "effects": [
+      {
+       "k": "c",
+       "min": 1.4
+      }
+     ]
+    }
+   ],
+   "city": 5
+  },
+  {
+   "id": "g_sun_day",
+   "cond": {
+    "types": [
+     "solar"
+    ],
+    "min": 600
+   },
+   "choices": [
+    {
+     "id": "a",
+     "effects": [
+      {
+       "k": "m",
+       "pct": 35,
+       "sec": 300
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "effects": [
+      {
+       "k": "b",
+       "pts": 1.5
+      }
+     ]
+    }
+   ],
+   "city": 5
+  },
+  {
+   "id": "g_wind_hum",
+   "cond": {
+    "types": [
+     "wind"
+    ],
+    "min": 660
+   },
+   "choices": [
+    {
+     "id": "a",
+     "effects": [
+      {
+       "k": "c",
+       "min": -1.5
+      },
+      {
+       "k": "b",
+       "pts": 3.0
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "effects": [
+      {
+       "k": "m",
+       "pct": -10,
+       "sec": 300
+      },
+      {
+       "k": "b",
+       "pts": 2.2
+      }
+     ]
+    }
+   ],
+   "city": 5
+  },
+  {
+   "id": "g_battery_tune",
+   "cond": {
+    "types": [
+     "battery"
+    ],
+    "min": 720
+   },
+   "choices": [
+    {
+     "id": "a",
+     "effects": [
+      {
+       "k": "m",
+       "pct": 30,
+       "sec": 300
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "effects": [
+      {
+       "k": "c",
+       "min": 1.5
+      }
+     ]
+    }
+   ],
+   "city": 5
+  },
+  {
+   "id": "g_recycle_day",
+   "cond": {
+    "types": [
+     "recycling"
+    ],
+    "min": 540
+   },
+   "choices": [
+    {
+     "id": "a",
+     "effects": [
+      {
+       "k": "c",
+       "min": -1.5
+      },
+      {
+       "k": "b",
+       "pts": 3.0
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "effects": [
+      {
+       "k": "c",
+       "min": 2.0
+      }
+     ]
+    }
+   ],
+   "city": 5
+  },
+  {
+   "id": "g_dry_gardens",
+   "cond": {
+    "min": 540
+   },
+   "choices": [
+    {
+     "id": "a",
+     "effects": [
+      {
+       "k": "c",
+       "min": -1.5
+      },
+      {
+       "k": "b",
+       "pts": 2.5
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "effects": [
+      {
+       "k": "c",
+       "min": 1.5
+      }
+     ]
+    }
+   ],
+   "city": 5
+  },
+  {
+   "id": "g_shade_trees",
+   "cond": {
+    "min": 780
+   },
+   "choices": [
+    {
+     "id": "a",
+     "effects": [
+      {
+       "k": "c",
+       "min": -2.0
+      },
+      {
+       "k": "b",
+       "pts": 3.5
+      }
+     ],
+     "followUp": "g_shade_thanks"
+    },
+    {
+     "id": "b",
+     "effects": [
+      {
+       "k": "b",
+       "pts": 1.5
+      }
+     ]
+    }
+   ],
+   "city": 5
+  },
+  {
+   "id": "g_shade_thanks",
+   "cond": {
+    "after": "g_shade_trees",
+    "min": 0
+   },
+   "choices": [
+    {
+     "id": "a",
+     "effects": [
+      {
+       "k": "m",
+       "pct": 30,
+       "sec": 300
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "effects": [
+      {
+       "k": "c",
+       "min": 1.5
+      }
+     ]
+    }
+   ],
+   "city": 5
+  },
+  {
+   "id": "g_fountain",
+   "cond": {
+    "types": [
+     "water"
+    ],
+    "min": 780
+   },
+   "choices": [
+    {
+     "id": "a",
+     "effects": [
+      {
+       "k": "c",
+       "min": -1.0
+      },
+      {
+       "k": "b",
+       "pts": 2.0
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "effects": [
+      {
+       "k": "c",
+       "min": 1.4
+      }
+     ]
+    }
+   ],
+   "city": 5
+  },
+  {
+   "id": "g_retire_gas",
+   "cond": {
+    "types": [
+     "gasplant"
+    ],
+    "min": 900
+   },
+   "choices": [
+    {
+     "id": "a",
+     "effects": [
+      {
+       "k": "c",
+       "min": -2.5
+      },
+      {
+       "k": "b",
+       "pts": 3.5
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "effects": [
+      {
+       "k": "c",
+       "min": 1.7
+      }
+     ]
+    }
+   ],
+   "city": 5
+  },
+  {
+   "id": "g_farm_market",
+   "cond": {
+    "types": [
+     "shop"
+    ],
+    "min": 720
+   },
+   "choices": [
+    {
+     "id": "a",
+     "effects": [
+      {
+       "k": "m",
+       "pct": 30,
+       "sec": 300
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "effects": [
+      {
+       "k": "b",
+       "pts": 1.25
+      }
+     ]
+    }
+   ],
+   "city": 5
+  },
+  {
+   "id": "g_seed_library",
+   "cond": {
+    "types": [
+     "school"
+    ],
+    "min": 600
+   },
+   "choices": [
+    {
+     "id": "a",
+     "effects": [
+      {
+       "k": "c",
+       "min": -1.2
+      },
+      {
+       "k": "b",
+       "pts": 2.2
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "effects": [
+      {
+       "k": "c",
+       "min": 1.4
+      }
+     ]
+    }
+   ],
+   "city": 5
+  },
+  {
+   "id": "g_ev_points",
+   "cond": {
+    "min": 840
+   },
+   "choices": [
+    {
+     "id": "a",
+     "effects": [
+      {
+       "k": "c",
+       "min": -2.0
+      },
+      {
+       "k": "b",
+       "pts": 3.2
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "effects": [
+      {
+       "k": "c",
+       "min": 1.8
+      }
+     ]
+    }
+   ],
+   "city": 5
+  },
+  {
+   "id": "g_owl",
+   "cond": {
+    "types": [
+     "park"
+    ],
+    "min": 840
+   },
+   "choices": [
+    {
+     "id": "a",
+     "effects": [
+      {
+       "k": "b",
+       "pts": 1.6
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "effects": [
+      {
+       "k": "c",
+       "min": 2.0
+      }
+     ]
+    }
+   ],
+   "city": 5
+  },
+  {
+   "id": "g_hot_roofs",
+   "cond": {
+    "types": [
+     "house"
+    ],
+    "min": 900
+   },
+   "choices": [
+    {
+     "id": "a",
+     "effects": [
+      {
+       "k": "c",
+       "min": -1.5
+      },
+      {
+       "k": "b",
+       "pts": 3.0
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "effects": [
+      {
+       "k": "b",
+       "pts": 1.7
+      }
+     ]
+    }
+   ],
+   "city": 5
+  },
+  {
+   "id": "g_battery_night",
+   "cond": {
+    "types": [
+     "battery",
+     "solar"
+    ],
+    "min": 960
+   },
+   "choices": [
+    {
+     "id": "a",
+     "effects": [
+      {
+       "k": "m",
+       "pct": 35,
+       "sec": 300
+      }
+     ]
+    },
+    {
+     "id": "b",
+     "effects": [
+      {
+       "k": "c",
+       "min": 1.7
+      }
+     ]
+    }
+   ],
+   "city": 5
+  }
+ ]
+}

@@ -1,0 +1,46 @@
+// ignore_for_file: avoid_print
+import 'dart:io';
+import 'package:flutter_test/flutter_test.dart';
+import 'package:omranha/game/config.dart';
+
+import 'bot.dart';
+import 'sim_support.dart';
+
+BotProfile _p(String n, {required double period, required double watch, bool ads = false, double mult = 1.4, double first = 0}) =>
+    BotProfile(n, period: period, watch: watch, expectedMult: mult, firstSession: first, stageCapHours: 8, onlyStage: true, ads: ads, adGap: ads ? 180 : 60);
+
+void main() {
+  test('probe city 1', () {
+    final cfg = EconomyConfig.loadFile();
+    final profiles = {
+      'ideal': _p('ideal', period: 4, watch: 4),
+      'idealAds': _p('idealAds', period: 4, watch: 4, ads: true),
+      'casual': _p('casual', period: 60, watch: 8, mult: 1.25, first: 20),
+    };
+    final spec = (Platform.environment['PROBE'] ?? 'ideal:1,2,3;idealAds:1,2,3;casual:1,2,3').split(';');
+    final minGap = double.tryParse(Platform.environment['MINGAP'] ?? '') ?? 2.0;
+    for (final part in spec) {
+      final name = part.split(':')[0];
+      for (final seed in part.split(':')[1].split(',').map(int.parse)) {
+        final r = runStage(cfg, profiles[name]!, seed, 0).stages.first;
+        final buys = [for (final a in r.actions) if (a.$2 != 'card') a];
+        var last = 0.0, worst = 0.0;
+        String lastName = 'start';
+        final lines = <String>[];
+        for (final a in [...buys, (r.duration, 'end', '', 0.0)]) {
+          final g = a.$1 - last;
+          if (g > worst) worst = g;
+          if (g > minGap * 60 && lines.length < 14) {
+            lines.add('  gap ${(g / 60).toStringAsFixed(1)} min from ${(last / 60).toStringAsFixed(1)} (after $lastName) -> next ${a.$2}:${a.$3}');
+          }
+          last = a.$1;
+          lastName = '${a.$2}:${a.$3}';
+        }
+        print('== $name seed $seed finished ${r.finished} ${(r.duration / 60).toStringAsFixed(1)} min, purchases ${buys.length}, max purchase gap ${(worst / 60).toStringAsFixed(1)} min');
+        lines.forEach(print);
+        if (seed == 1) print('  quests: ${r.questLog.join(', ')}');
+        if (!r.finished) print('  stall: ${r.stall}');
+      }
+    }
+  }, timeout: const Timeout(Duration(minutes: 20)));
+}

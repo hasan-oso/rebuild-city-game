@@ -1,0 +1,19 @@
+// ignore_for_file: avoid_print, prefer_interpolation_to_compose_strings, unused_import
+
+import 'dart:math' as math;
+import 'package:omranha/game/config.dart';
+import 'package:omranha/game/engine.dart';
+import 'package:omranha/game/state.dart';
+import 'bot.dart';
+
+void main() {
+  final cfg = EconomyConfig.loadFile('assets/config/economy.json');
+  final engine = GameEngine(cfg, GameState(cfg, stage: 1), rng: math.Random(1));
+  final bot = Bot(engine, BotProfile.idealAds);
+  final r = bot.run(1);
+  final st = r.stages[0];
+  print('Stage 2 Duration: ' + (st.duration/60).toStringAsFixed(1) + ' min');
+  for (final q in st.questLog) {
+    print('  ' + q);
+  }
+}

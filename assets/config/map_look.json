@@ -1,0 +1,9 @@
+{
+  "_note": "R9 map look (lib/stage/map_look.dart). Pure presentation, all sizes in frame px (the baked world) unless named dp. Soft shadows under buildings, ground mottling, drifting cloud shadows, level pips on the pad, flowers/bushes that grow with the city's progress, a warm (happy) or dull (unhappy) wash. No particles: every item is a fixed, seeded shape.",
+  "shadow": { "alpha": 0.34, "width": 250, "height": 90, "largeMul": 1.75, "dy": 6 },
+  "pips": { "max": 5, "radiusDp": 3.6, "gapDp": 8.5, "dy": 52, "largeDy": 70 },
+  "ground": { "cell": 340, "alphaLight": 0.22, "alphaDark": 0.17, "minR": 150, "maxR": 330, "squash": 0.62 },
+  "clouds": { "count": 3, "alpha": 0.17, "speed": 14, "radius": 340, "squash": 0.55 },
+  "decor": { "maxPerParcel": 5, "satFrom": 35, "satTo": 95, "builtShare": 0.5, "spreadX": 150, "spreadY": 44 },
+  "mood": { "warmAlpha": 0.08, "dullAlpha": 0.10, "warmFrom": 62, "dullBelow": 42 }
+}

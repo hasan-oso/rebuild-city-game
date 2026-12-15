@@ -1,0 +1,122 @@
+{
+ "stage": 1,
+ "layers": [
+  {
+   "lane": 0,
+   "kind": "rubble",
+   "file": "p0_r.webp",
+   "x": 626,
+   "y": 2485,
+   "w": 513,
+   "h": 280
+  },
+  {
+   "lane": 0,
+   "kind": "building",
+   "form": 1,
+   "file": "p0_f1.webp",
+   "x": 626,
+   "y": 2390,
+   "w": 513,
+   "h": 375
+  },
+  {
+   "lane": 0,
+   "kind": "building",
+   "form": 2,
+   "file": "p0_f2.webp",
+   "x": 626,
+   "y": 2407,
+   "w": 513,
+   "h": 358
+  },
+  {
+   "lane": 0,
+   "kind": "building",
+   "form": 3,
+   "file": "p0_f3.webp",
+   "x": 626,
+   "y": 2380,
+   "w": 513,
+   "h": 385
+  },
+  {
+   "lane": 1,
+   "kind": "rubble",
+   "file": "p1_r.webp",
+   "x": 1266,
+   "y": 2258,
+   "w": 513,
+   "h": 316
+  },
+  {
+   "lane": 1,
+   "kind": "building",
+   "form": 1,
+   "file": "p1_f1.webp",
+   "x": 1266,
+   "y": 2198,
+   "w": 513,
+   "h": 375
+  },
+  {
+   "lane": 1,
+   "kind": "building",
+   "form": 2,
+   "file": "p1_f2.webp",
+   "x": 1266,
+   "y": 2188,
+   "w": 513,
+   "h": 385
+  },
+  {
+   "lane": 1,
+   "kind": "building",
+   "form": 3,
+   "file": "p1_f3.webp",
+   "x": 1266,
+   "y": 2164,
+   "w": 533,
+   "h": 409
+  },
+  {
+   "lane": 2,
+   "kind": "rubble",
+   "file": "p2_r.webp",
+   "x": 626,
+   "y": 2064,
+   "w": 513,
+   "h": 317
+  },
+  {
+   "lane": 2,
+   "kind": "building",
+   "form": 1,
+   "file": "p2_f1.webp",
+   "x": 626,
+   "y": 1924,
+   "w": 513,
+   "h": 457
+  },
+  {
+   "lane": 2,
+   "kind": "building",
+   "form": 2,
+   "file": "p2_f2.webp",
+   "x": 626,
+   "y": 2065,
+   "w": 513,
+   "h": 316
+  },
+  {
+   "lane": 2,
+   "kind": "building",
+   "form": 3,
+   "file": "p2_f3.webp",
+   "x": 626,
+   "y": 1867,
+   "w": 513,
+   "h": 514
+  }
+ ]
+}

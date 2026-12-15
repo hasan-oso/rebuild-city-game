@@ -1,0 +1,101 @@
+{
+ "districtMgrTitle": {
+  "en": "District managers",
+  "ar": "مديرو الأحياء",
+  "tr": "Mahalle yöneticileri"
+ },
+ "districtMgrSeats": {
+  "en": "Seats: {used} of {max}",
+  "ar": "المقاعد: {used} من {max}",
+  "tr": "Koltuk: {used} / {max}"
+ },
+ "@districtMgrSeats": {
+  "placeholders": {
+   "used": {
+    "type": "int"
+   },
+   "max": {
+    "type": "int"
+   }
+  }
+ },
+ "districtMgrEffect": {
+  "en": "A seated manager makes the shops of his district earn {pct}% more and its services reach {pct}% further.",
+  "ar": "المدير الجالس يزيد دخل متاجر حيّه {pct}% ويوسّع مدى خدماته {pct}%.",
+  "tr": "Oturan yönetici mahallesinin dükkanlarını %{pct} daha çok kazandırır, hizmetlerini %{pct} daha uzağa ulaştırır."
+ },
+ "@districtMgrEffect": {
+  "placeholders": {
+   "pct": {
+    "type": "String"
+   }
+  }
+ },
+ "districtMgrEmptySeat": {
+  "en": "Empty. Tap to seat a manager.",
+  "ar": "فارغ. اضغط لتعيين مدير.",
+  "tr": "Boş. Yönetici oturtmak için dokun."
+ },
+ "districtMgrPick": {
+  "en": "Seat a manager in {district}",
+  "ar": "عيّن مديرًا في {district}",
+  "tr": "{district} için yönetici seç"
+ },
+ "@districtMgrPick": {
+  "placeholders": {
+   "district": {
+    "type": "String"
+   }
+  }
+ },
+ "districtMgrRemove": {
+  "en": "Empty the seat",
+  "ar": "أخلِ المقعد",
+  "tr": "Koltuğu boşalt"
+ },
+ "districtMgrFull": {
+  "en": "All seats are used. Empty one first.",
+  "ar": "كل المقاعد مستخدمة. أخلِ أحدها أولًا.",
+  "tr": "Tüm koltuklar dolu. Önce birini boşalt."
+ },
+ "districtMgrElsewhere": {
+  "en": "Sits in {district}",
+  "ar": "يجلس في {district}",
+  "tr": "{district} içinde oturuyor"
+ },
+ "@districtMgrElsewhere": {
+  "placeholders": {
+   "district": {
+    "type": "String"
+   }
+  }
+ },
+ "challengeDecorSpots": {
+  "en": "Decor spots: {used} of {max}. Each shown piece adds {pct}% happiness.",
+  "ar": "أماكن الزينة: {used} من {max}. كل قطعة معروضة تزيد السعادة {pct}%.",
+  "tr": "Süs yeri: {used} / {max}. Gösterilen her parça mutluluğu %{pct} artırır."
+ },
+ "@challengeDecorSpots": {
+  "placeholders": {
+   "used": {
+    "type": "int"
+   },
+   "max": {
+    "type": "int"
+   },
+   "pct": {
+    "type": "String"
+   }
+  }
+ },
+ "challengeDecorHint": {
+  "en": "Tap a piece to show it on a spot, tap again to take it off.",
+  "ar": "اضغط قطعة لعرضها في مكان، واضغطها ثانية لإزالتها.",
+  "tr": "Bir parçaya dokun, yerine koy; tekrar dokun, kaldır."
+ },
+ "challengeDecorFull": {
+  "en": "All spots are used. Take one off first.",
+  "ar": "كل الأماكن مستخدمة. أزل قطعة أولًا.",
+  "tr": "Tüm yerler dolu. Önce birini kaldır."
+ }
+}

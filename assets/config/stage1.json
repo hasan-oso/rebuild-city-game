@@ -1,0 +1,432 @@
+{
+  "_note": "Stage 1 (village). Schema shared by stage1..3.json: id = 1-based stage number; env = village|town|city (scene look); accent = UI colour; cap = level cap of every building of the stage; levelForms = level thresholds of building forms 1..3 (form 0 = rubble); startCoins = wallet at stage start; freeBuilding = lane built at level 1 when the stage starts; buildings = lane order (plot order), each {id (BuildingId name), baseIncome (coins per customer visit at level 1; income = baseIncome * level * milestone mult), baseCost, costGrowth (upgrade from level L costs baseCost * costGrowth^L, constant growth)}; milestones = income multipliers from a level on (they multiply); automation = {mode icons|percent|lanes, collector {nameKey, costMult * building baseCost}, range {nameKey, values per level, costMult per level (index 0 unused)}, speed {nameKey, intervals = seconds per collector cycle per level, costMult per level}, manager {nameKey, cost, interval, amount}, pct (lanes mode only: share of pending taken per served lane)}. Modes: icons = a collector cycle takes `range` customer-incomes of pending money; percent = takes `range` (fraction) of the pending money; lanes = takes `pct` of the pending money of its own lane and of every lane within `range` lanes. Manager (every lane): icons = `amount` customer-incomes per cycle, percent/lanes = `amount` fraction of pending per cycle. quests = the stage scenario in hand-out order (3 slots: quest i appears after max(0, i-2) claims), idle types upgrade{lane,level} collect{count: manual building collections} automation{count: automation purchases} vip{count} gold{count} combo{count} total{target: coins earned in this stage}, city types (Mayor Campaign) build{building,count: finished buildings of that type} level{building,level: one of that type finished at that level} population{count: residents} satisfaction{min,seconds: satisfaction held at min+ that long} coverage{need,min: coverage percent of education|health|clean|parks} district{district: bought}; the city types, their unlocks (claimed quests), scripted events and the final city objectives live in city{N}.json (scenario); the final quest 'every building at the cap + the city objectives' is appended by code.",
+  "id": 1,
+  "env": "village",
+  "accent": "#6BBF59",
+  "ads": {
+    "eventBreakMinReward": 300
+  },
+  "cap": 49,
+  "levelForms": [
+    1,
+    3,
+    6
+  ],
+  "startCoins": 215,
+  "freeBuilding": 0,
+  "buildings": [
+    {
+      "id": "bakery",
+      "baseIncome": 39.00991,
+      "baseCost": 121.26,
+      "costGrowth": 1.6851,
+      "costs": [
+        121.26,
+        204.3352,
+        344.3253,
+        580.2225,
+        977.733,
+        1647.578,
+        2776.334,
+        4678.4,
+        7883.571,
+        13284.61
+      ],
+      "incomes": [
+        0,
+        1,
+        4,
+        6,
+        16,
+        20,
+        48,
+        56,
+        128,
+        144,
+        320
+      ]
+    },
+    {
+      "id": "market",
+      "baseIncome": 273.103205,
+      "baseCost": 515008.74,
+      "costGrowth": 1.5742,
+      "costs": [
+        515008.7,
+        810726.8,
+        1276246,
+        2009067,
+        3162673,
+        2473141,
+        3102979,
+        3893219,
+        4884710,
+        6128705,
+        7689511,
+        9647808,
+        12104830,
+        15187580,
+        19055420
+      ],
+      "incomes": [
+        0,
+        1,
+        4,
+        6,
+        16,
+        20,
+        34,
+        48,
+        52,
+        56,
+        92,
+        128,
+        136,
+        144,
+        232,
+        320
+      ]
+    },
+    {
+      "id": "well",
+      "baseIncome": 1625.59337,
+      "baseCost": 26952096.36,
+      "costGrowth": 1.5386,
+      "costs": [
+        26952100,
+        41468500,
+        63803430,
+        49075140,
+        60872960,
+        35722100,
+        39784910,
+        44309810,
+        49349330,
+        35979730,
+        38658550,
+        41536810,
+        44629370,
+        47952190,
+        51522390,
+        47204610,
+        50201500,
+        53388650,
+        56778140,
+        60382820,
+        64216360,
+        68293270,
+        63304030,
+        66807020,
+        70503850,
+        74405240,
+        78522520,
+        82867640,
+        87453190,
+        92292490,
+        86316550,
+        90549450,
+        94989930,
+        99648170,
+        104534800,
+        109661200,
+        115038900,
+        120680300,
+        126598400,
+        119238000,
+        124488000,
+        129969100,
+        135691500,
+        141665800,
+        147903200,
+        154415300,
+        161214000,
+        168312100,
+        175722800
+      ],
+      "incomes": [
+        0,
+        1,
+        4,
+        6,
+        11,
+        16,
+        17,
+        18,
+        19,
+        20,
+        24.66667,
+        29.33333,
+        34,
+        38.66667,
+        43.33333,
+        48,
+        49.14286,
+        50.28571,
+        51.42857,
+        52.57143,
+        53.71429,
+        54.85714,
+        56,
+        65,
+        74,
+        83,
+        92,
+        101,
+        110,
+        119,
+        128,
+        129.7778,
+        131.5556,
+        133.3333,
+        135.1111,
+        136.8889,
+        138.6667,
+        140.4444,
+        142.2222,
+        144,
+        161.6,
+        179.2,
+        196.8,
+        214.4,
+        232,
+        249.6,
+        267.2,
+        284.8,
+        302.4,
+        320
+      ]
+    }
+  ],
+  "milestones": [
+    {
+      "level": 2,
+      "mult": 2
+    },
+    {
+      "level": 4,
+      "mult": 2
+    },
+    {
+      "level": 6,
+      "mult": 2
+    },
+    {
+      "level": 8,
+      "mult": 2
+    },
+    {
+      "level": 10,
+      "mult": 2
+    }
+  ],
+  "quests": [
+    {
+      "type": "upgrade",
+      "lane": 0,
+      "level": 2,
+      "reward": 30
+    },
+    {
+      "type": "build",
+      "building": "house",
+      "count": 1,
+      "reward": 120
+    },
+    {
+      "type": "collect",
+      "count": 10,
+      "reward": 500
+    },
+    {
+      "type": "build",
+      "building": "clinic",
+      "count": 1,
+      "reward": 2500
+    },
+    {
+      "type": "collect",
+      "count": 15,
+      "reward": 4000
+    },
+    {
+      "type": "upgrade",
+      "lane": 1,
+      "level": 2,
+      "reward": 6000
+    },
+    {
+      "type": "build",
+      "building": "school",
+      "count": 1,
+      "reward": 10000
+    },
+    {
+      "type": "build",
+      "building": "house",
+      "count": 3,
+      "reward": 15000
+    },
+    {
+      "type": "district",
+      "district": "east",
+      "reward": 25000
+    },
+    {
+      "type": "gold",
+      "count": 1,
+      "reward": 35000
+    },
+    {
+      "type": "build",
+      "building": "waste",
+      "count": 1,
+      "reward": 50000
+    },
+    {
+      "type": "vip",
+      "count": 1,
+      "reward": 65000
+    },
+    {
+      "type": "build",
+      "building": "park",
+      "count": 1,
+      "reward": 80000
+    },
+    {
+      "type": "combo",
+      "count": 3,
+      "reward": 120000
+    },
+    {
+      "type": "level",
+      "building": "school",
+      "level": 2,
+      "reward": 180000
+    },
+    {
+      "type": "build",
+      "building": "power",
+      "count": 1,
+      "reward": 220000
+    },
+    {
+      "type": "upgrade",
+      "lane": 2,
+      "level": 5,
+      "reward": 280000
+    },
+    {
+      "type": "build",
+      "building": "house",
+      "count": 5,
+      "reward": 350000
+    },
+    {
+      "type": "district",
+      "district": "west",
+      "reward": 450000
+    },
+    {
+      "type": "build",
+      "building": "water",
+      "count": 1,
+      "reward": 600000
+    },
+    {
+      "type": "level",
+      "building": "clinic",
+      "level": 2,
+      "reward": 800000
+    },
+    {
+      "type": "population",
+      "count": 100,
+      "reward": 1000000
+    },
+    {
+      "type": "satisfaction",
+      "min": 60,
+      "seconds": 60,
+      "reward": 1300000
+    },
+    {
+      "type": "upgrade",
+      "lane": 2,
+      "level": 22,
+      "reward": 1600000
+    },
+    {
+      "type": "satisfaction",
+      "min": 60,
+      "seconds": 180,
+      "reward": 2200000
+    },
+    {
+      "type": "level",
+      "building": "water",
+      "level": 2,
+      "reward": 2800000
+    },
+    {
+      "type": "total",
+      "target": 40000000,
+      "reward": 3500000
+    }
+  ],
+  "levelGates": {
+    "3": 2,
+    "4": 4,
+    "5": 5,
+    "6": 7,
+    "7": 8,
+    "8": 10,
+    "9": 12,
+    "10": 14
+  },
+  "migration": {
+    "oldCap": 50,
+    "gems": 20,
+    "levelMaps": [
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ],
+      [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        7,
+        9,
+        11,
+        13,
+        15
+      ],
+      [
+        0,
+        1,
+        2,
+        3,
+        5,
+        9,
+        15,
+        22,
+        30,
+        39,
+        49
+      ]
+    ]
+  }
+}

@@ -1,0 +1,380 @@
+{
+ "version": 1,
+ "daily": {
+  "count": 3,
+  "streakBonus": {
+   "3": {
+    "kind": "gems",
+    "amount": 10
+   },
+   "7": {
+    "kind": "gems",
+    "amount": 30
+   }
+  },
+  "perTierGrowthCap": 4
+ },
+ "weekly": {
+  "templates": [
+   {
+    "id": "small_village",
+    "plots": 10,
+    "startCoinsFactor": 3,
+    "forbidden": [],
+    "goal": {
+     "metric": "population",
+     "target": 300
+    },
+    "timeLimitSec": 600,
+    "starSeconds": [
+     600,
+     480,
+     360
+    ],
+    "modifier": "none"
+   },
+   {
+    "id": "no_factories",
+    "plots": 12,
+    "startCoinsFactor": 4,
+    "forbidden": [
+     "factory"
+    ],
+    "goal": {
+     "metric": "happiness",
+     "target": 80
+    },
+    "timeLimitSec": 600,
+    "starSeconds": [
+     600,
+     500,
+     400
+    ],
+    "modifier": "clean_air"
+   },
+   {
+    "id": "tight_budget",
+    "plots": 10,
+    "startCoinsFactor": 1.5,
+    "forbidden": [],
+    "goal": {
+     "metric": "income_per_sec",
+     "target": 25
+    },
+    "timeLimitSec": 600,
+    "starSeconds": [
+     600,
+     500,
+     400
+    ],
+    "modifier": "budget_cut"
+   },
+   {
+    "id": "rainy_week",
+    "plots": 12,
+    "startCoinsFactor": 3,
+    "forbidden": [],
+    "goal": {
+     "metric": "population",
+     "target": 350
+    },
+    "timeLimitSec": 600,
+    "starSeconds": [
+     600,
+     480,
+     380
+    ],
+    "modifier": "rainy"
+   },
+   {
+    "id": "services_first",
+    "plots": 14,
+    "startCoinsFactor": 4,
+    "forbidden": [],
+    "goal": {
+     "metric": "service_coverage_pct",
+     "target": 85
+    },
+    "timeLimitSec": 600,
+    "starSeconds": [
+     600,
+     500,
+     420
+    ],
+    "modifier": "none"
+   },
+   {
+    "id": "neighbors_matter",
+    "plots": 12,
+    "startCoinsFactor": 3,
+    "forbidden": [],
+    "goal": {
+     "metric": "good_adjacency_count",
+     "target": 10
+    },
+    "timeLimitSec": 600,
+    "starSeconds": [
+     600,
+     480,
+     360
+    ],
+    "modifier": "adjacency_x2"
+   },
+   {
+    "id": "hill_town",
+    "plots": 8,
+    "startCoinsFactor": 3,
+    "forbidden": [],
+    "goal": {
+     "metric": "population",
+     "target": 260
+    },
+    "timeLimitSec": 600,
+    "starSeconds": [
+     600,
+     480,
+     380
+    ],
+    "modifier": "few_plots"
+   },
+   {
+    "id": "market_town",
+    "plots": 12,
+    "startCoinsFactor": 3,
+    "forbidden": [
+     "park"
+    ],
+    "goal": {
+     "metric": "income_per_sec",
+     "target": 35
+    },
+    "timeLimitSec": 600,
+    "starSeconds": [
+     600,
+     480,
+     380
+    ],
+    "modifier": "none"
+   }
+  ],
+  "decorPool": [
+   "oak_grove",
+   "rose_garden",
+   "lantern_row",
+   "pond",
+   "clock_post",
+   "kite_flags",
+   "bandstand",
+   "bench_set"
+  ],
+  "gemsByStars": {
+   "1": 5,
+   "2": 10,
+   "3": 20
+  },
+  "modifiers": [
+   "none",
+   "clean_air",
+   "budget_cut",
+   "rainy",
+   "adjacency_x2",
+   "few_plots"
+  ],
+  "decorMinStars": 2
+ },
+ "templates": [
+  {
+   "id": "collect_bubbles",
+   "category": "action",
+   "metric": "bubble_collected",
+   "base": 20,
+   "perTier": 0.5,
+   "mode": "sum",
+   "reward": {
+    "kind": "gems",
+    "amount": 4
+   }
+  },
+  {
+   "id": "play_minutes",
+   "category": "action",
+   "metric": "play_minutes",
+   "base": 10,
+   "perTier": 0.3,
+   "mode": "sum",
+   "reward": {
+    "kind": "gems",
+    "amount": 4
+   }
+  },
+  {
+   "id": "finish_quests",
+   "category": "action",
+   "metric": "goal_done",
+   "base": 2,
+   "perTier": 0.4,
+   "mode": "sum",
+   "reward": {
+    "kind": "coin_hours",
+    "amount": 1
+   }
+  },
+  {
+   "id": "upgrade_buildings",
+   "category": "build",
+   "metric": "building_upgraded",
+   "base": 5,
+   "perTier": 0.5,
+   "mode": "sum",
+   "reward": {
+    "kind": "gems",
+    "amount": 5
+   }
+  },
+  {
+   "id": "place_buildings",
+   "category": "build",
+   "metric": "building_placed",
+   "base": 4,
+   "perTier": 0.5,
+   "mode": "sum",
+   "reward": {
+    "kind": "coin_hours",
+    "amount": 1
+   }
+  },
+  {
+   "id": "good_adjacency",
+   "category": "build",
+   "metric": "good_adjacency_made",
+   "base": 3,
+   "perTier": 0.4,
+   "mode": "sum",
+   "reward": {
+    "kind": "gems",
+    "amount": 6
+   }
+  },
+  {
+   "id": "move_buildings",
+   "category": "build",
+   "metric": "building_moved",
+   "base": 2,
+   "perTier": 0.3,
+   "mode": "sum",
+   "reward": {
+    "kind": "gems",
+    "amount": 4
+   }
+  },
+  {
+   "id": "answer_requests",
+   "category": "people",
+   "metric": "request_answered",
+   "base": 3,
+   "perTier": 0.4,
+   "mode": "sum",
+   "reward": {
+    "kind": "gems",
+    "amount": 6
+   }
+  },
+  {
+   "id": "reach_satisfaction",
+   "category": "people",
+   "metric": "satisfaction_reached",
+   "base": 70,
+   "perTier": 0.05,
+   "mode": "max",
+   "reward": {
+    "kind": "gems",
+    "amount": 8
+   }
+  },
+  {
+   "id": "happy_streak",
+   "category": "people",
+   "metric": "request_good_choice",
+   "base": 2,
+   "perTier": 0.4,
+   "mode": "sum",
+   "reward": {
+    "kind": "coin_hours",
+    "amount": 2
+   }
+  },
+  {
+   "id": "fix_incidents",
+   "category": "crisis",
+   "metric": "incident_fixed",
+   "base": 3,
+   "perTier": 0.4,
+   "mode": "sum",
+   "reward": {
+    "kind": "gems",
+    "amount": 6
+   }
+  },
+  {
+   "id": "dispatch_crews",
+   "category": "crisis",
+   "metric": "crew_dispatched",
+   "base": 4,
+   "perTier": 0.4,
+   "mode": "sum",
+   "reward": {
+    "kind": "gems",
+    "amount": 5
+   }
+  },
+  {
+   "id": "clear_alerts",
+   "category": "crisis",
+   "metric": "alert_cleared",
+   "base": 4,
+   "perTier": 0.4,
+   "mode": "sum",
+   "reward": {
+    "kind": "coin_hours",
+    "amount": 1
+   }
+  },
+  {
+   "id": "earn_coin_hours",
+   "category": "economy",
+   "metric": "income_hours_earned",
+   "base": 2,
+   "perTier": 0.5,
+   "mode": "sum",
+   "reward": {
+    "kind": "gems",
+    "amount": 5
+   }
+  },
+  {
+   "id": "build_services",
+   "category": "economy",
+   "metric": "service_built",
+   "base": 1,
+   "perTier": 0.3,
+   "mode": "sum",
+   "reward": {
+    "kind": "coin_hours",
+    "amount": 2
+   }
+  }
+ ],
+  "sprint": {
+    "_note": "Weekly challenge as a 10-minute sprint in the player's own city (R6 decision): goal metric of the week's template, target = gain over the start value. gainPct: start x (1+value/100); gainAbs: start + value (happiness and coverage never above 100).",
+    "population": {"mode": "gainPct", "value": 25},
+    "happiness": {"mode": "gainAbs", "value": 8},
+    "income_per_sec": {"mode": "gainPct", "value": 40},
+    "service_coverage_pct": {"mode": "gainAbs", "value": 12},
+    "good_adjacency_count": {"mode": "gainAbs", "value": 3}
+  },
+  "decor": {
+    "_note": "Decor spots: the collection is shown on spots (baseSlots + council decor_slots); each shown piece adds satisfactionPctEach percent to the city satisfaction (key satisfaction_pct).",
+    "baseSlots": 1,
+    "satisfactionPctEach": 1
+  }
+}

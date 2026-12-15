@@ -1,0 +1,165 @@
+{
+  "_note": "GLOBAL gameplay numbers only. Everything stage specific lives in stage1.json .. stage3.json (see their _note). Tuned with test/sim (flutter test test/sim). customers: visitIntervalMin/Max = seconds between two customers of a building (each customer passing the anchor adds one visit's income to the building's pending pile); walkSeconds = time to cross a lane; anchor = lane position (0..1) where the visit counts; maxPerLane = customers on a lane at once (visual only). pending.capSeconds: a building stops accruing at this many seconds of its own income. combo: collecting bubbles (building / gold / VIP) within window seconds of each other gives mult = min(maxMult, 1 + step * (combo - 1)). gold: at most one gold bubble at a time, rolled each tick with chancePerSec * dt once cooldown seconds passed since the last one, ttl seconds on screen, on one of `spots` fixed spots, worth best building's visit income * mult * combo. vip: walking customer, chance per customer spawn, cooldown seconds, walkSeconds, worth lane visit income * mult * combo. quests: reward = max(minReward, nominal coins/s * rewardSeconds). adCoins (rewarded free-coins ad): reward = max(minReward, minutes x the current nominal income per minute), then cooldownSeconds of play before the next offer (ticks only while playing, saved as the remaining seconds), never in the first firstSessionDelaySeconds of play of the very first session (GameState.sessions <= 1). lowMoney (rewarded low-money ad (the strip: you need X more) shown when a purchase is not affordable): pays max(overshoot x shortfall, minMinutes x nominal income per minute) capped at capMinutes of nominal income (never below minReward), then the refused purchase is carried out once if the coins now suffice. halfPrice (rewarded half-price upgrade of an income building): offered for upgrades costing at least minMinutes of nominal income, the upgrade is then charged factor x its price, once. stageCount = number of stage files.",
+  "stageCount": 3,
+  "customers": {
+    "visitIntervalMin": 4.2,
+    "visitIntervalMax": 5.2,
+    "walkSeconds": 5.0,
+    "anchor": 0.16,
+    "maxPerLane": 3
+  },
+  "pending": {
+    "capSeconds": 180
+  },
+  "combo": {
+    "window": 3.0,
+    "step": 0.25,
+    "maxMult": 2.0
+  },
+  "gold": {
+    "chancePerSec": 0.008,
+    "cooldown": 45,
+    "ttl": 12,
+    "mult": 20,
+    "spots": 4
+  },
+  "vip": {
+    "chance": 0.03,
+    "cooldown": 75,
+    "walkSeconds": 8,
+    "mult": 12
+  },
+  "boost": {
+    "mult": 1.3,
+    "seconds": 300
+  },
+  "offline": {
+    "capHours": 8,
+    "baseFactor": 0.2,
+    "minSeconds": 60
+  },
+  "daily": {
+    "minutes": [
+      3,
+      5,
+      8,
+      12,
+      18,
+      25,
+      40
+    ],
+    "minReward": 25
+  },
+  "quests": {
+    "rewardSeconds": 20,
+    "minReward": 8
+  },
+  "eventBreak": {
+    "minutes": 10,
+    "minReward": 300
+  },
+  "adCoins": {
+    "minutes": 0.6,
+    "minReward": 50
+  },
+  "lowMoney": {
+    "minMinutes": 0.3,
+    "capMinutes": 0.7,
+    "overshoot": 1.05,
+    "minReward": 50
+  },
+  "halfPrice": {
+    "minMinutes": 5,
+    "factor": 0.5, "capMinutes": 1
+  },
+  "migration": {
+    "removedSystemMinutes": 10
+  },
+  "climacticDisaster": {
+    "triggerSeconds": 900,
+    "minWarningSeconds": 180,
+    "repairMinutes": 47,
+    "stage1Claimed": 27
+  },
+  "play": {
+    "_note": "REWORK_PLAN 3.3. crews: one free general crew plus one crew per `levelsPerCrew` levels of a crew building (sources: building type -> crew kind), at most `max`; a crew drives `travelSecondsPerHop` per hop of the parcel graph (at least minTravelSeconds), works handleSeconds (x wrongKindFactor for another kind, x rangeFactor inside rangeHops of its station, the general crew never gets the range bonus), drives back returnFactor of the way. incidents: first after `firstAfterPlaySeconds` of play, then every gapSeconds[0..1], at most maxActive open, needs minBuilt buildings; kinds: crew kind that works at full speed, handleSeconds, deadlineSeconds (unhandled: it costs damageMinutes x weight of the building in minutes of income and is gone), spreadSeconds (a free incident jumps to a neighbour once), rewardMinutes (thanks when handled), targets (building types it may hit). finale: warning, preparation (pick `picks` of `options`), `waves` waves of waveSeconds, waveShare of the threats per wave, each wave threat has deadlineSeconds; stars 3 at saved >= starsThree, 2 at >= starsTwo, else 1; reward rewardMinutesPerStar minutes of income per star.",
+    "crews": {
+      "free": 1,
+      "levelsPerCrew": 1,
+      "max": 4,
+      "sources": { "clinic": "medical", "shelter": "fire", "firestation": "fire", "police": "repair", "workshop": "repair" },
+      "travelSecondsPerHop": 3.0,
+      "minTravelSeconds": 2.0,
+      "returnFactor": 0.5,
+      "rangeHops": 2,
+      "rangeFactor": 0.7,
+      "wrongKindFactor": 1.8
+    },
+    "incidents": {
+      "firstAfterPlaySeconds": 900,
+      "gapSeconds": [150, 240],
+      "maxActive": 3,
+      "minBuilt": 3,
+      "kinds": {
+        "fire": { "crew": "fire", "handleSeconds": 10, "deadlineSeconds": 45, "spreadSeconds": 30, "damageMinutes": 3.0, "rewardMinutes": 0.6, "targets": [] },
+        "leak": { "crew": "repair", "handleSeconds": 8, "deadlineSeconds": 50, "spreadSeconds": 40, "damageMinutes": 2.0, "rewardMinutes": 0.4, "targets": [] },
+        "blackout": { "crew": "repair", "handleSeconds": 9, "deadlineSeconds": 50, "spreadSeconds": 40, "damageMinutes": 2.4, "rewardMinutes": 0.5, "targets": [] },
+        "sickness": { "crew": "medical", "handleSeconds": 9, "deadlineSeconds": 55, "spreadSeconds": 40, "damageMinutes": 2.6, "rewardMinutes": 0.5, "targets": ["house", "school", "shop", "park"] }
+      },
+      "weights": { "house": 1.2, "clinic": 2.0, "school": 1.6, "shop": 1.3, "workshop": 1.3, "park": 0.8, "power": 1.8, "water": 1.8, "waste": 1.0, "shelter": 1.4 }
+    },
+    "live": {
+      "dayCycleSeconds": 360,
+      "dayStart": 0.1,
+      "residentsPerWalker": 12,
+      "maxWalkers": 20,
+      "buildingsPerVehicle": 4,
+      "maxVehicles": 4,
+      "maxMoving": 24,
+      "maxParticles": 120,
+      "hopSeconds": 7,
+      "vehicleHopSeconds": 5,
+      "lingerSeconds": 6,
+      "cheerSeconds": 3,
+      "happyAbove": 75,
+      "sadBelow": 40,
+      "maxBalloons": 8,
+      "maxTrash": 10,
+      "maxSmoke": 30,
+      "smokeTypes": ["workshop", "waste", "power"],
+      "lingerTypes": ["park", "shop"]
+    },
+    "finale": {
+      "warningSeconds": 180,
+      "prepSeconds": 45,
+      "waves": 3,
+      "waveSeconds": 30,
+      "waveShare": [0.25, 0.35, 0.4],
+      "deadlineSeconds": 24,
+      "starsTwo": 0.5,
+      "starsThree": 0.85,
+      "rewardMinutesPerStar": 3.0,
+      "picks": 2,
+      "retryBonusPicks": 1,
+      "options": ["barrier", "generator", "crew", "shelter"],
+      "extraCrewKind": "general"
+    }
+  },
+  "autoCollect": {
+    "ratio": 0.6,
+    "interval": 25.0,
+    "offlineFactor": 0.5,
+    "freeAfterSeconds": 600
+  },
+  "gemEconomy": {
+    "tier1Gems": 40,
+    "tier1Minutes": 3,
+    "tier2Gems": 100,
+    "tier2Minutes": 9,
+    "tier3Gems": 250,
+    "tier3Minutes": 24,
+    "dailyLimit": 2,
+    "cooldownSeconds": 600,
+    "offline4xGemsCost": 40
+  }
+}

@@ -1,0 +1,616 @@
+{
+ "version": 1,
+ "branches": [
+  "economy",
+  "building",
+  "services",
+  "crisis",
+  "people",
+  "legacy"
+ ],
+ "effectCaps": {
+  "income_pct": 40,
+  "build_discount_pct": 25,
+  "adjacency_bonus_pct": 24,
+  "upgrade_discount_pct": 12,
+  "service_range_pct": 24,
+  "upkeep_discount_pct": 15,
+  "disaster_damage_reduction_pct": 24,
+  "district_manager_slots": 3,
+  "charter_slots": 2,
+  "offline_cap_hours": 6,
+  "term_star_bonus_pct": 15,
+  "landmark_discount_pct": 15
+ },
+ "legacy": {
+  "generalUpgrades": {
+   "water_pipes": "svc_range_1",
+   "rain_drains": "cr_damage_1",
+   "emergency_drills": "cr_crews",
+   "patrol_training": "cr_warning",
+   "power_grid": "svc_upkeep",
+   "recycling_program": "eco_income_1",
+   "camera_system": "ppl_satisfaction",
+   "road_improvement": "svc_transport",
+   "metro_frequency": "eco_collect",
+   "metro_capacity": "eco_offline",
+   "metro_comfort": "ppl_requests",
+   "tourism_campaign": "ppl_region",
+   "smart_traffic": "bld_adjacency_1",
+   "smart_utilities": "bld_discount_1",
+   "early_warning": "cr_recovery"
+  },
+  "overflowGemsPerLevel": 8,
+  "gemsPerManagerCard": 2,
+  "gemsPerManagerLevel": 6,
+  "maxCompensationGems": 1500
+ },
+ "nodes": [
+  {
+   "id": "eco_income_1",
+   "branch": "economy",
+   "tier": 1,
+   "costs": [
+    1,
+    2,
+    3
+   ],
+   "effects": {
+    "income_pct": 3
+   },
+   "requires": {},
+   "minTerm": 0,
+   "maxLevel": 3
+  },
+  {
+   "id": "eco_income_2",
+   "branch": "economy",
+   "tier": 2,
+   "costs": [
+    3,
+    4,
+    5
+   ],
+   "effects": {
+    "income_pct": 4
+   },
+   "requires": {
+    "eco_income_1": 3
+   },
+   "minTerm": 0,
+   "maxLevel": 3
+  },
+  {
+   "id": "eco_income_3",
+   "branch": "economy",
+   "tier": 3,
+   "costs": [
+    5,
+    6,
+    8
+   ],
+   "effects": {
+    "income_pct": 5
+   },
+   "requires": {
+    "eco_income_2": 3
+   },
+   "minTerm": 1,
+   "maxLevel": 3
+  },
+  {
+   "id": "eco_offline",
+   "branch": "economy",
+   "tier": 1,
+   "costs": [
+    1,
+    2,
+    3
+   ],
+   "effects": {
+    "offline_cap_hours": 2
+   },
+   "requires": {},
+   "minTerm": 0,
+   "maxLevel": 3
+  },
+  {
+   "id": "eco_collect",
+   "branch": "economy",
+   "tier": 1,
+   "costs": [
+    1,
+    2,
+    3
+   ],
+   "effects": {
+    "collect_bonus_pct": 4
+   },
+   "requires": {},
+   "minTerm": 0,
+   "maxLevel": 3
+  },
+  {
+   "id": "eco_start",
+   "branch": "economy",
+   "tier": 2,
+   "costs": [
+    2,
+    3,
+    4
+   ],
+   "effects": {
+    "start_coins_pct": 25
+   },
+   "requires": {
+    "eco_offline": 1
+   },
+   "minTerm": 0,
+   "maxLevel": 3
+  },
+  {
+   "id": "bld_discount_1",
+   "branch": "building",
+   "tier": 1,
+   "costs": [
+    1,
+    2,
+    3
+   ],
+   "effects": {
+    "build_discount_pct": 3
+   },
+   "requires": {},
+   "minTerm": 0,
+   "maxLevel": 3
+  },
+  {
+   "id": "bld_discount_2",
+   "branch": "building",
+   "tier": 2,
+   "costs": [
+    3,
+    4,
+    5
+   ],
+   "effects": {
+    "build_discount_pct": 3
+   },
+   "requires": {
+    "bld_discount_1": 3
+   },
+   "minTerm": 0,
+   "maxLevel": 3
+  },
+  {
+   "id": "bld_adjacency_1",
+   "branch": "building",
+   "tier": 1,
+   "costs": [
+    1,
+    2,
+    3
+   ],
+   "effects": {
+    "adjacency_bonus_pct": 4
+   },
+   "requires": {},
+   "minTerm": 0,
+   "maxLevel": 3
+  },
+  {
+   "id": "bld_adjacency_2",
+   "branch": "building",
+   "tier": 2,
+   "costs": [
+    3,
+    4,
+    6
+   ],
+   "effects": {
+    "adjacency_bonus_pct": 4
+   },
+   "requires": {
+    "bld_adjacency_1": 3
+   },
+   "minTerm": 0,
+   "maxLevel": 3
+  },
+  {
+   "id": "bld_upgrade",
+   "branch": "building",
+   "tier": 2,
+   "costs": [
+    2,
+    3,
+    4
+   ],
+   "effects": {
+    "upgrade_discount_pct": 3
+   },
+   "requires": {
+    "bld_discount_1": 1
+   },
+   "minTerm": 0,
+   "maxLevel": 3
+  },
+  {
+   "id": "bld_relocate",
+   "branch": "building",
+   "tier": 2,
+   "costs": [
+    2,
+    4
+   ],
+   "effects": {
+    "free_relocations_per_day": 1
+   },
+   "requires": {
+    "bld_adjacency_1": 2
+   },
+   "minTerm": 0,
+   "maxLevel": 2
+  },
+  {
+   "id": "svc_range_1",
+   "branch": "services",
+   "tier": 1,
+   "costs": [
+    1,
+    2,
+    3
+   ],
+   "effects": {
+    "service_range_pct": 4
+   },
+   "requires": {},
+   "minTerm": 0,
+   "maxLevel": 3
+  },
+  {
+   "id": "svc_range_2",
+   "branch": "services",
+   "tier": 2,
+   "costs": [
+    3,
+    4,
+    5
+   ],
+   "effects": {
+    "service_range_pct": 4
+   },
+   "requires": {
+    "svc_range_1": 3
+   },
+   "minTerm": 0,
+   "maxLevel": 3
+  },
+  {
+   "id": "svc_upkeep",
+   "branch": "services",
+   "tier": 2,
+   "costs": [
+    2,
+    3,
+    4
+   ],
+   "effects": {
+    "upkeep_discount_pct": 5
+   },
+   "requires": {
+    "svc_range_1": 1
+   },
+   "minTerm": 0,
+   "maxLevel": 3
+  },
+  {
+   "id": "svc_transport",
+   "branch": "services",
+   "tier": 2,
+   "costs": [
+    3,
+    5
+   ],
+   "effects": {
+    "transport_speed_pct": 10
+   },
+   "requires": {
+    "svc_range_1": 2
+   },
+   "minTerm": 0,
+   "maxLevel": 2
+  },
+  {
+   "id": "svc_districts",
+   "branch": "services",
+   "tier": 2,
+   "costs": [
+    2,
+    4,
+    6
+   ],
+   "effects": {
+    "district_manager_slots": 1
+   },
+   "requires": {
+    "svc_range_1": 1
+   },
+   "minTerm": 0,
+   "maxLevel": 3
+  },
+  {
+   "id": "svc_managers",
+   "branch": "services",
+   "tier": 3,
+   "costs": [
+    4,
+    6,
+    8
+   ],
+   "effects": {
+    "manager_effect_pct": 8
+   },
+   "requires": {
+    "svc_districts": 2
+   },
+   "minTerm": 1,
+   "maxLevel": 3
+  },
+  {
+   "id": "cr_warning",
+   "branch": "crisis",
+   "tier": 1,
+   "costs": [
+    1,
+    2,
+    3
+   ],
+   "effects": {
+    "warning_extra_sec": 5
+   },
+   "requires": {},
+   "minTerm": 0,
+   "maxLevel": 3
+  },
+  {
+   "id": "cr_damage_1",
+   "branch": "crisis",
+   "tier": 1,
+   "costs": [
+    1,
+    2,
+    3
+   ],
+   "effects": {
+    "disaster_damage_reduction_pct": 4
+   },
+   "requires": {},
+   "minTerm": 0,
+   "maxLevel": 3
+  },
+  {
+   "id": "cr_damage_2",
+   "branch": "crisis",
+   "tier": 2,
+   "costs": [
+    3,
+    4,
+    5
+   ],
+   "effects": {
+    "disaster_damage_reduction_pct": 4
+   },
+   "requires": {
+    "cr_damage_1": 3
+   },
+   "minTerm": 0,
+   "maxLevel": 3
+  },
+  {
+   "id": "cr_crews",
+   "branch": "crisis",
+   "tier": 1,
+   "costs": [
+    1,
+    2,
+    3
+   ],
+   "effects": {
+    "crew_speed_pct": 6
+   },
+   "requires": {},
+   "minTerm": 0,
+   "maxLevel": 3
+  },
+  {
+   "id": "cr_free_fix",
+   "branch": "crisis",
+   "tier": 2,
+   "costs": [
+    3,
+    5
+   ],
+   "effects": {
+    "free_incident_fix_per_day": 1
+   },
+   "requires": {
+    "cr_crews": 2
+   },
+   "minTerm": 0,
+   "maxLevel": 2
+  },
+  {
+   "id": "cr_recovery",
+   "branch": "crisis",
+   "tier": 2,
+   "costs": [
+    2,
+    3,
+    4
+   ],
+   "effects": {
+    "recovery_speed_pct": 8
+   },
+   "requires": {
+    "cr_damage_1": 1
+   },
+   "minTerm": 0,
+   "maxLevel": 3
+  },
+  {
+   "id": "ppl_requests",
+   "branch": "people",
+   "tier": 1,
+   "costs": [
+    1,
+    2,
+    3
+   ],
+   "effects": {
+    "request_reward_pct": 6
+   },
+   "requires": {},
+   "minTerm": 0,
+   "maxLevel": 3
+  },
+  {
+   "id": "ppl_patience",
+   "branch": "people",
+   "tier": 1,
+   "costs": [
+    1,
+    2
+   ],
+   "effects": {
+    "request_time_pct": 10
+   },
+   "requires": {},
+   "minTerm": 0,
+   "maxLevel": 2
+  },
+  {
+   "id": "ppl_satisfaction",
+   "branch": "people",
+   "tier": 2,
+   "costs": [
+    2,
+    3,
+    4
+   ],
+   "effects": {
+    "satisfaction_pct": 3
+   },
+   "requires": {
+    "ppl_requests": 1
+   },
+   "minTerm": 0,
+   "maxLevel": 3
+  },
+  {
+   "id": "ppl_decor",
+   "branch": "people",
+   "tier": 2,
+   "costs": [
+    3,
+    5
+   ],
+   "effects": {
+    "decor_slots": 2
+   },
+   "requires": {
+    "ppl_requests": 2
+   },
+   "minTerm": 0,
+   "maxLevel": 2
+  },
+  {
+   "id": "ppl_region",
+   "branch": "people",
+   "tier": 2,
+   "costs": [
+    3,
+    4,
+    5
+   ],
+   "effects": {
+    "region_income_pct": 5
+   },
+   "requires": {
+    "ppl_requests": 2
+   },
+   "minTerm": 0,
+   "maxLevel": 3
+  },
+  {
+   "id": "ppl_challenge",
+   "branch": "people",
+   "tier": 2,
+   "costs": [
+    2,
+    3,
+    4
+   ],
+   "effects": {
+    "challenge_reward_pct": 10
+   },
+   "requires": {
+    "ppl_patience": 1
+   },
+   "minTerm": 0,
+   "maxLevel": 3
+  },
+  {
+   "id": "leg_stars",
+   "branch": "legacy",
+   "tier": 3,
+   "costs": [
+    6,
+    8,
+    10
+   ],
+   "effects": {
+    "term_star_bonus_pct": 5
+   },
+   "requires": {
+    "eco_income_1": 3
+   },
+   "minTerm": 1,
+   "maxLevel": 3
+  },
+  {
+   "id": "leg_charter",
+   "branch": "legacy",
+   "tier": 3,
+   "costs": [
+    6,
+    9
+   ],
+   "effects": {
+    "charter_slots": 1
+   },
+   "requires": {
+    "leg_stars": 1
+   },
+   "minTerm": 2,
+   "maxLevel": 2
+  },
+  {
+   "id": "leg_landmark",
+   "branch": "legacy",
+   "tier": 3,
+   "costs": [
+    5,
+    7,
+    9
+   ],
+   "effects": {
+    "landmark_discount_pct": 5
+   },
+   "requires": {
+    "ppl_region": 1
+   },
+   "minTerm": 1,
+   "maxLevel": 3
+  }
+ ]
+}

@@ -1,0 +1,2934 @@
+{
+  "@@locale": "ar",
+  "appName": "Rebuild City",
+  "hapticsLabel": "الاهتزاز",
+  "adBreakHeadline": "استراحة مكافأة: {amount} عملة",
+  "@adBreakHeadline": {"placeholders": {"amount": {"type": "String"}}},
+  "adBreakStarts": "يبدأ إعلان قصير بعد {n} ث",
+  "@adBreakStarts": {"placeholders": {"n": {"type": "int"}}},
+  "adBreakSkip": "تخطَّ",
+  "adBreakCelebrate": "{amount}",
+  "@adBreakCelebrate": {"placeholders": {"amount": {"type": "String"}}},
+  "durHours": "{n, plural, =1{ساعة} =2{ساعتان} few{{n} ساعات} other{{n} ساعة}}",
+  "@durHours": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "durMinutes": "{n, plural, =1{دقيقة} =2{دقيقتان} few{{n} دقائق} other{{n} دقيقة}}",
+  "@durMinutes": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "durSeconds": "{n, plural, =1{ثانية} =2{ثانيتان} few{{n} ثوان} other{{n} ثانية}}",
+  "@durSeconds": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "durJoin": "{a} و{b}",
+  "@durJoin": {
+    "placeholders": {
+      "a": {
+        "type": "String"
+      },
+      "b": {
+        "type": "String"
+      }
+    }
+  },
+  "adCoinsLabel": "مال مجاني",
+  "adCoinsAmount": "+{amount}",
+  "@adCoinsAmount": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "adCoinsTooltip": "شاهد إعلانًا قصيرًا واحصل على {amount} عملة مجانًا",
+  "@adCoinsTooltip": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "adCoinsLoading": "جارٍ تحميل الإعلان…",
+  "cameraHint": "اسحب لتتجول في الخريطة وقرّب بإصبعين",
+  "buildingBakery": "مخبز",
+  "buildingMarket": "سوق",
+  "buildingWell": "بئر",
+  "buildingSchool": "مدرسة",
+  "buildingHospital": "مستشفى",
+  "stageLabel": "المرحلة {n}/{total}",
+  "@stageLabel": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "levelLabel": "مستوى {level}/{cap}",
+  "@levelLabel": {
+    "placeholders": {
+      "level": {
+        "type": "int"
+      },
+      "cap": {
+        "type": "int"
+      }
+    }
+  },
+  "levelShort": "مستوى {level}",
+  "@levelShort": {
+    "placeholders": {
+      "level": {
+        "type": "int"
+      }
+    }
+  },
+  "lockedStage": "المرحلة {n}",
+  "@lockedStage": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "buildButton": "بناء",
+  "upgradeButton": "ترقية",
+  "maxLevel": "المستوى الأقصى",
+  "buyOne": "×1",
+  "buyTen": "×10",
+  "buyMax": "الأقصى",
+  "incomePerCoin": "+{amount} لكل عملة",
+  "@incomePerCoin": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "tapToBuild": "اضغط «بناء» لإعادة بناء أول مبنى!",
+  "guideBuild": "ابنِ منزلاً: اضغط على قطعة فارغة",
+  "guidePark": "ضع حديقة بجوار منزلك مباشرة",
+  "guideRequest": "جارٌ يحتاجك: اضغط على علامة !",
+  "guideFire": "حريق! اضغط على اللهب لإرسال فريقك",
+  "guideGoal": "استلم هدفك الأول من الأعلى",
+  "guideSkip": "تخطّي",
+  "tapToCollect": "اضغط على فقاعة المال فوق المبنى لجمعها",
+  "lockedHint": "تُفتح في المرحلة {n}",
+  "@lockedHint": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "lowMoneyNeed": "ينقصك {amount}",
+  "@lowMoneyNeed": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "lowMoneyWatch": "شاهد إعلانًا لتحصل على {amount}",
+  "@lowMoneyWatch": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "halfPriceUpgrade": "طوّر بنصف السعر - شاهد إعلانًا",
+  "halfPriceTooltip": "شاهد إعلانًا لتصبح تكلفة هذه الترقية النصف",
+  "manager": "مدير المدينة",
+  "managerHired": "تم التوظيف",
+  "maxed": "الأقصى",
+  "questUpgrade": "رقِّ {building} إلى المستوى {level}",
+  "@questUpgrade": {
+    "placeholders": {
+      "building": {
+        "type": "String"
+      },
+      "level": {
+        "type": "int"
+      }
+    }
+  },
+  "questBuild": "ابنِ {building}",
+  "@questBuild": {
+    "placeholders": {
+      "building": {
+        "type": "String"
+      }
+    }
+  },
+  "questCollect": "اجمع العملات: {count}",
+  "@questCollect": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "questVip": "اخدم عملاء VIP: {count}",
+  "@questVip": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "questTotal": "اربح {amount} عملة إجمالاً",
+  "@questTotal": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "questFinal": "رقِّ كل المباني إلى المستوى {cap}",
+  "@questFinal": {
+    "placeholders": {
+      "cap": {
+        "type": "int"
+      }
+    }
+  },
+  "questFinalTop": "رقِّ كل المباني إلى أعلى مستوى",
+  "questFinalLocked": "المهمة الأخيرة: أنجز المهام الأخرى أولاً",
+  "questsAllDone": "اكتملت كل المهام",
+  "claim": "استلم",
+  "claimAmount": "استلم {amount}",
+  "@claimAmount": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "adBadge": "إعلان",
+  "adDouble": "×{mult}",
+  "@adDouble": {
+    "placeholders": {
+      "mult": {
+        "type": "String"
+      }
+    }
+  },
+  "adTriple": "×3",
+  "boostTooltip": "شاهد إعلانًا لدخل ×{mult} لمدة {minutes} دقائق",
+  "@boostTooltip": {
+    "placeholders": {
+      "mult": {
+        "type": "String"
+      },
+      "minutes": {
+        "type": "String"
+      }
+    }
+  },
+  "questAdTooltip": "شاهد إعلانًا لمضاعفة هذه المكافأة",
+  "goldAdTooltip": "شاهد إعلانًا لمضاعفة قطعة الذهب ثلاث مرات",
+  "goldBonus": "قطعة ذهبية! +{amount}",
+  "@goldBonus": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "vipBonus": "تمت خدمة VIP! +{amount}",
+  "@vipBonus": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "vipHint": "عميل VIP! اضغط لخدمته",
+  "comboLabel": "كومبو ×{n}",
+  "@comboLabel": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "dailyTitle": "المكافأة اليومية",
+  "dailyDay": "اليوم {n}",
+  "@dailyDay": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "dailyClaim": "استلم",
+  "dailyTomorrow": "عُد غدًا لمكافأة أكبر!",
+  "dailyClaimedToday": "استلمتَ مكافأة اليوم بالفعل. عُد غدًا لمكافأة أكبر!",
+  "dailyFirstTomorrow": "هديتك اليومية الأولى تصلك غدًا. عُد حينها!",
+  "dailyButtonTooltip": "المكافأة اليومية",
+  "offlineTitle": "أهلاً بعودتك!",
+  "offlineBody": "ربحت مدينتك {amount} أثناء غيابك ({duration}).",
+  "@offlineBody": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      },
+      "duration": {
+        "type": "String"
+      }
+    }
+  },
+  "offlineCollect": "رائع!",
+  "offlineDouble": "ضاعفها",
+  "promptTitle": "مكافأة سريعة؟",
+  "promptBody": "شاهد إعلانًا قصيرًا لتحصل على ضعف الدخل لمدة 5 دقائق.",
+  "promptWatch": "شاهد الإعلان",
+  "promptNo": "لا، شكرًا",
+  "stageCompleteTitle": "اكتملت المرحلة {n}!",
+  "@stageCompleteTitle": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "stageCompleteBody": "مدينتك تنمو! يمكن للمباني الآن بلوغ المستوى {cap}.",
+  "@stageCompleteBody": {
+    "placeholders": {
+      "cap": {
+        "type": "int"
+      }
+    }
+  },
+  "stageNewBuilding": "تم فتح مبنى جديد: {building}",
+  "@stageNewBuilding": {
+    "placeholders": {
+      "building": {
+        "type": "String"
+      }
+    }
+  },
+  "stageContinue": "متابعة",
+  "gameCompleteTitle": "أُعيد بناء المدينة!",
+  "gameCompleteBody": "أعدت بناء المدينة بأكملها. مراحل جديدة قادمة قريبًا!",
+  "settingsTitle": "الإعدادات",
+  "language": "اللغة",
+  "languageAuto": "تلقائي",
+  "languageNameEn": "English",
+  "languageNameAr": "العربية",
+  "languageNameTr": "Türkçe",
+  "sound": "الصوت",
+  "music": "الموسيقى",
+  "privacyOptions": "خيارات الخصوصية",
+  "shareButtonTooltip": "شارك مدينتك",
+  "shareText": "انظر إلى المدينة التي أعدت بناءها في {appName}!",
+  "@shareText": {
+    "placeholders": {
+      "appName": {
+        "type": "String"
+      }
+    }
+  },
+  "settingsTooltip": "الإعدادات",
+  "close": "إغلاق",
+  "ok": "حسنًا",
+  "loading": "جارٍ التحميل…",
+  "automationTooltip": "المحاسبون والمدراء",
+  "boostWord": "الدخل",
+  "buildingLibrary": "مكتبة",
+  "buildingBank": "بنك",
+  "buildingHotel": "فندق",
+  "buildingMall": "مركز تسوق",
+  "buildingFactory": "مصنع",
+  "buildingStadium": "ملعب",
+  "buildingTower": "برج مكاتب",
+  "stageName1": "قرية",
+  "stageName2": "بلدة",
+  "stageName3": "مدينة",
+  "nextStage": "المرحلة التالية",
+  "stageCompleteNext": "الخريطة التالية: {name}",
+  "@stageCompleteNext": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "upgradeLevelLabel": "{name} {level}/{max}",
+  "@upgradeLevelLabel": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "level": {
+        "type": "int"
+      },
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "questGold": "اجمع عملات ذهبية: {count}",
+  "@questGold": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "questCombo": "بلوغ كومبو ×{count}",
+  "@questCombo": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "incomePerSec": "{amount}/ث",
+  "@incomePerSec": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "storyT_intro": "بعد الفيضان",
+  "story_intro_1": "اجتاح فيضان عظيم وادي الشروق. وحين انحسر الماء، أخذ معه كل شيء تقريبًا.",
+  "story_intro_2": "هذا أنت! المختار سالم ينتظرك عند البوابة الموحلة، بقبعته القشية وإبريق الشاي الجاهز وكثير من النصائح المجانية.",
+  "storyT_intro_later": "قبل أن تصل",
+  "story_intro_later_1": "حين انحسر الماء لم يبقَ سوى الطين وبعض الطوب ومزارع عجوز عنيد. ذلك المزارع هو أنا.",
+  "story_intro_later_2": "أزرع هذا الوادي منذ ستين عامًا. واليوم تبدأ له صفحة جديدة، وتبدأ أنت معه أيها العمدة.",
+  "storySkip": "تخطَّ",
+  "sheetGives": "+{amount}/ث",
+  "@sheetGives": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "sheetAffordableIn": "متاح بعد {time}",
+  "@sheetAffordableIn": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "storyT_s1_start": "أهلًا بك أيها العمدة",
+  "story_s1_start_1": "المخبز هدية مني. اضغط على فقاعته لجمع العملات، ثم أنفقها لتطويره. الناس الجائعون يدفعون بسخاء!",
+  "storyT_s1_market": "سوق حقيقي",
+  "story_s1_market_1": "سوق! الآن نتاجر ونتسامر ونشكو من الطقس. هذا كل ما تحتاجه قرية حقيقية.",
+  "storyT_first_gold": "شيء لامع",
+  "story_first_gold_1": "فقاعة ذهبية! خجولة وتختفي بسرعة، فاضغط عليها فورًا. القطع الذهبية تساوي أكثر بكثير من العادية.",
+  "storyT_first_auto": "يد العون",
+  "story_first_auto_1": "أخيرًا، بعض المساعدة! المساعدون يجمعون عملاتك وحدهم، لكن العادية فقط.",
+  "story_first_auto_2": "الكومبو والذهب وضيوف VIP ما زالوا ينتظرون إصبعك. اعتبرها تمرينًا صغيرًا ومجزيًا جدًا.",
+  "storyT_s1_oven": "فرن دافئ",
+  "story_s1_oven_1": "انظر إلى المخبز! فرن جديد وسقف جديد ورائحة جديدة. حتى العصافير تقف في الطابور عند الباب.",
+  "storyT_s1_q3": "بداية طيبة أيها العمدة",
+  "story_s1_q3_1": "ثلاث مهام انتهت ولم يهرب أحد بعد. هذا أفضل من عمدتنا السابق، فقد كان تيسًا.",
+  "story_s1_q3_2": "واصل. أهل الوادي لا ينسون المعروف، والبطن الشبعانة تصنع صديقًا وفيًا.",
+  "storyT_first_vip": "ضيف مهم جدًا",
+  "story_first_vip_1": "ضيف VIP يتمشى بحذاء أنيق جدًا! اضغط عليه لتنال إكرامية كبيرة قبل أن يبتعد.",
+  "storyT_combo_4": "انطلاقة رائعة",
+  "story_combo_4_1": "كومبو ×4! اضغط على الفقاعات بسرعة واحدة تلو الأخرى فتواصل المكافأة النمو. ما أسرع أصابعك!",
+  "storyT_s1_well": "ماء نظيف",
+  "story_s1_well_1": "البئر تعمل! ماء بارد وصافٍ. لا شيء يفرح القرية مثل ألا نشرب من البرك.",
+  "story_s1_well_2": "خبز وماء أيها العمدة. عدنا قرية رسميًا. هيا نواصل البناء.",
+  "storyT_s1_ready": "النهر ينادي",
+  "story_s1_ready_1": "انظر إلى وادي الشروق الآن! دخان من المداخن وضحكات في الأزقة. هذا من صنعك أيها العمدة.",
+  "story_s1_ready_2": "النهر يهمس منذ أيام. في أسفل مجراه، بلدة منعطف النهر بلا من يقودها.",
+  "story_s1_ready_3": "أنا أكبر من أن أرحل، أما أنت فلا. اذهب حين تكون مستعدًا، وسنُبقي مكانك دافئًا.",
+  "storyT_s2_start": "أهلًا بك في منعطف النهر",
+  "story_s2_start_1": "أهلًا أيها العمدة! أنا لينا، المعلمة. بل المعلمة الوحيدة، وعاملة النظافة والجرس أيضًا.",
+  "story_s2_start_2": "فقد منعطف النهر مدرسته أولًا، لذا نبدأ منها. طوّرها وستتعلم البلدة بسرعة.",
+  "storyT_s2_hospital": "العيادة مفتوحة",
+  "story_s2_hospital_1": "مستشفى! الآن الركبة المخدوشة تنال لاصق جروح لا محاضرة. حسنًا، محاضرة قصيرة، فأنا معلمة في النهاية.",
+  "storyT_s2_school": "مدرسة أعلى",
+  "story_s2_school_1": "صار للمدرسة طابق ثانٍ! الأطفال يركضون على الدرج والمعلمون يركضون خلفهم. جميل جدًا.",
+  "storyT_s2_library": "المكتبة",
+  "story_s2_library_1": "كتب! مئات منها، وكلها جافة. أرجوك لا تخبر النهر أنني قلت ذلك.",
+  "story_s2_library_2": "المعرفة أضمن ادخار في الدنيا أيها العمدة. لا تفقد قيمتها أبدًا، وثمنها قليل من الصمت فقط.",
+  "storyT_s2_q6": "الدرجة الكاملة",
+  "story_s2_q6_1": "ست مهام انتهت! الصف كله يمنحك الدرجة الكاملة. فقط لا تدع الغرور يصعد إلى رأسك.",
+  "story_s2_q6_2": "منعطف النهر يؤمن بك أيها العمدة. حتى الصامتون في الصف الأخير.",
+  "storyT_s2_bank": "البنك",
+  "story_s2_bank_1": "البنك مفتوح! اترك جانبًا قليلًا من المال كل يوم. العملات الصغيرة تكبر بهدوء مثل الأشجار الصبورة.",
+  "storyT_s2_ready": "إشاعة عن سكة حديد",
+  "story_s2_ready_1": "أيها العمدة، جاء مسافر بخبر: المهندسون يمدون سكة حديد حتى الساحل كله.",
+  "story_s2_ready_2": "حيث تنتهي القضبان، تنتظر مدينة كبيرة من يبنيها. هواء البحر وأبراج عالية وعمل لا ينتهي.",
+  "story_s2_ready_3": "سيبقى منعطف النهر بيتنا دائمًا، لكن أظن أن المدينة تحتاجك الآن. اذهب، واكتب لي!",
+  "storyT_s3_start": "أهلًا بك في عمّرها",
+  "story_s3_start_1": "أيها العمدة! أنا عمر، كبير المهندسين. انتبه للخوذة، وانتبه للغبار، وأرجوك انتبه للرافعات.",
+  "story_s3_start_2": "السكة جاءت بنا إلى هنا. الآن نبني مدينة من الصفر. ابدأ بفندق، فالزوار يحتاجون إلى أسرّة!",
+  "storyT_s3_mall": "متاجر وأضواء",
+  "story_s3_mall_1": "مركز تسوق! متاجر وأضواء ونافورة لم يطلبها أحد. والجميع يحب النافورة.",
+  "storyT_s3_factory": "المصنع",
+  "story_s3_factory_1": "المصنع يدندن! عمل شريف وأجر شريف، وصافرة تخبر الجميع متى موعد الغداء.",
+  "storyT_s3_stadium": "يوم المباراة",
+  "story_s3_stadium_1": "ملعب! التشجيع لفريق واحد هو أسرع طريق لتحويل الغرباء إلى جيران.",
+  "storyT_s3_tower": "ملامسة السماء",
+  "story_s3_tower_1": "البرج يطاول الغيوم! من القمة ترى أفق المدينة كله أيها العمدة. أفقك أنت.",
+  "story_s3_tower_2": "قستُه مرتين. إنه عالٍ. عالٍ جدًا. أرجوك لا تجعلني أصعده مرة أخرى.",
+  "storyT_s3_q9": "اقتربنا",
+  "story_s3_q9_1": "تسع مهام انتهت وكادت المخططات تفرغ. لم أر عمدة يعمل بهذه السرعة.",
+  "story_s3_q9_2": "قريبًا يقف كل مبنى شامخًا وتتوهج هذه المدينة. أراهن بخوذتي على ذلك.",
+  "storyT_s3_ready": "الليلة الكبرى",
+  "story_s3_ready_1": "كل برج وكل شارع وكل مصباح... أيها العمدة، مدينة عمّرها جاهزة لليلتها الكبرى.",
+  "story_s3_ready_2": "اضغط الزر حين تكون مستعدًا، وسأمسك أنا الشريط. المقص موجود في مكان ما. على الأرجح.",
+  "storyT_finale": "عمدة عمّرها",
+  "story_finale_1": "غمر الفيضان الوادي ذات يوم. والآن تتوهج الأضواء من القرية حتى البحر.",
+  "story_finale_2": "وادي الشروق يخبز، ومنعطف النهر يتعلم، ومدينة عمّرها تلمع. ثلاثة بيوت وعمدة واحد.",
+  "story_finale_3": "سالم ولينا وعمر يرفعون قبعاتهم لك. الجميع يعرف اسمك. شكرًا لأنك أعدت بناء كل شيء.",
+  "achName_collect50": "أول خمسين",
+  "achDesc_collect50": "اجمع 50 فقاعة مال.",
+  "achName_collect500": "جامع الفقاعات",
+  "achDesc_collect500": "اجمع 500 فقاعة مال.",
+  "achName_collect5000": "قطب الفقاعات",
+  "achDesc_collect5000": "اجمع 5000 فقاعة مال.",
+  "achName_vip3": "مضيف ودود",
+  "achDesc_vip3": "اخدم 3 عملاء VIP.",
+  "achName_vip25": "السجادة الحمراء",
+  "achDesc_vip25": "اخدم 25 عميلًا من فئة VIP.",
+  "achName_gold5": "صائد الذهب",
+  "achDesc_gold5": "اجمع 5 قطع ذهبية.",
+  "achName_gold30": "حمى الذهب",
+  "achDesc_gold30": "اجمع 30 قطعة ذهبية.",
+  "achName_combo4": "أصابع سريعة",
+  "achDesc_combo4": "حقق كومبو ×4.",
+  "achName_combo8": "سيد الكومبو",
+  "achDesc_combo8": "حقق كومبو ×8.",
+  "achName_stage1": "تعمير القرية",
+  "achDesc_stage1": "أعد بناء وادي الشروق وانتقل إلى منعطف النهر.",
+  "achName_stage2": "تعمير البلدة",
+  "achDesc_stage2": "أعد بناء منعطف النهر وانتقل إلى مدينة عمّرها.",
+  "achName_stage3": "تعمير المدينة",
+  "achDesc_stage3": "أكمل بناء مدينة عمّرها لتختم القصة.",
+  "achName_build12": "معلم البناء",
+  "achDesc_build12": "ابنِ جميع المباني الـ12 في المراحل الثلاث.",
+  "achName_upgrade100": "العمدة الماهر",
+  "achDesc_upgrade100": "اشترِ 100 مستوى من ترقيات المباني.",
+  "achName_upgrade1000": "لا يتوقف عن البناء",
+  "achDesc_upgrade1000": "اشترِ 1000 مستوى من ترقيات المباني.",
+  "achName_days3": "زائر منتظم",
+  "achDesc_days3": "العب في 3 أيام مختلفة.",
+  "achName_days7": "عمدة وفي",
+  "achDesc_days7": "العب في 7 أيام مختلفة.",
+  "speakerElder": "المختار سالم",
+  "speakerTeacher": "المعلمة لينا",
+  "speakerEngineer": "المهندس عمر",
+  "storyNext": "التالي",
+  "storyContinue": "متابعة",
+  "chronicleTitle": "سجل القصة",
+  "chronicleTooltip": "سجل القصة",
+  "chronicleCount": "{n}/{total} فصل",
+  "@chronicleCount": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "chronicleLocked": "???",
+  "chronicleHint": "اضغط على فصل لقراءته مجددًا",
+  "trophiesTitle": "الكؤوس",
+  "trophiesTooltip": "الكؤوس",
+  "trophiesCount": "تم فتح {n}/{total}",
+  "@trophiesCount": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "trophyClaim": "استلم",
+  "trophyUnlockedToast": "كأس جديد: {name}",
+  "@trophyUnlockedToast": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "milestoneBanner": "{building} المستوى {level}: الدخل ×{mult}!",
+  "@milestoneBanner": {
+    "placeholders": {
+      "building": {
+        "type": "String"
+      },
+      "level": {
+        "type": "int"
+      },
+      "mult": {
+        "type": "String"
+      }
+    }
+  },
+  "guideTip1_1": "اضغط على الفقاعات واحدة تلو الأخرى فيكبر الكومبو. الأصابع السريعة تربح عملات إضافية!",
+  "guideTip1_2": "رأيت قطعة ذهبية؟ التقطها بسرعة، فهي تبقى ثوانيَ قليلة فقط.",
+  "guideTip1_3": "ضيف VIP يمرّ من هنا! اضغط عليه لتنال إكرامية كبيرة.",
+  "guideTip1_4": "المساعدون يجمعون العملات العادية عنك. زر الآلة الحاسبة يوظّفهم.",
+  "guideTip1_5": "عُد كل يوم لتنال المكافأة اليومية. سبعة أيام متتالية هي الأفضل.",
+  "guideTip1_6": "كل مستوى يزيد دخل المبنى، وبعض المستويات تضاعفه!",
+  "guideTip2_1": "الكومبو هو الضغط بإيقاع منتظم. أبقِ السلسلة مستمرة وستواصل المكافأة النمو.",
+  "guideTip2_2": "القطع الذهبية نادرة وسريعة. إذا رأيت واحدة فاضغط عليها قبل أن تختفي.",
+  "guideTip2_3": "زوار VIP يدفعون بسخاء. لا تدعهم يغادرون دون ضغطة.",
+  "guideTip2_4": "المدراء يعملون حتى وأنت مرتاح. تفقّد الترقيات في زر الآلة الحاسبة.",
+  "guideTip2_5": "مكافأتك اليومية تنتظرك في صندوق الهدية. قليل من العملات كل يوم يتجمع ليصير كثيرًا!",
+  "guideTip2_6": "المستويات الخاصة تمنح دفعة كبيرة للدخل. واصل الترقية وستراها.",
+  "guideTip3_1": "سلسل عمليات الجمع لتبني كومبو. المهندس الجيد يحب الكفاءة.",
+  "guideTip3_2": "قطعة ذهبية على الخريطة! اضغط عليها قبل أن تنتهي حلقة المؤقت.",
+  "guideTip3_3": "ضيوف VIP يجلبون مالًا وفيرًا. انتبه للتاج واضغط.",
+  "guideTip3_4": "الأتمتة تتولى العملات العادية. أما الكومبو والذهب وضيوف VIP فما زالوا يحتاجونك.",
+  "guideTip3_5": "لا تنسَ المكافأة اليومية. عملات مجانية بلا حاجة إلى هندسة.",
+  "guideTip3_6": "المستويات المميزة تضاعف دخل المبنى. اطمح إلى التالي!",
+  "storyT_s1_house": "سقف فوق رؤوسنا",
+  "story_s1_house_1": "بيت جديد! ظلّت العائلات تنام في الخيام منذ الفيضان. الليلة ستنام تحت سقف حقيقي.",
+  "story_s1_house_2": "بيوت أكثر تعني جيرانًا أكثر، والجيران يدفعون إيجارًا صغيرًا. ابنِ حيث تقول اللافتات «للإيجار».",
+  "storyT_s1_worry": "أول قلق",
+  "story_s1_worry_1": "أيها العمدة، الناس قلقون! أترى اللافتة الحمراء على الخريطة؟ هذه مشكلة تنتظرك.",
+  "story_s1_worry_2": "اضغط عليها لتعرف ما الخطب. ادفع الآن للإصلاح، أو ابنِ المشروع المناسب ليدوم الحل.",
+  "storyT_s1_project": "شيء للجميع",
+  "story_s1_project_1": "أول مشروع خدمي لنا! لا يربح عملات، لكن الناس يشعرون به. والناس السعداء يعملون بجدّ أكبر، كما تعلم.",
+  "story_s1_project_2": "راقب الأشرطة في لوحة العمدة: التعليم والصحة ونظافة الشوارع والبيوت. والعملات تأتي بعدها.",
+  "storyT_s1_people": "قرية تكبر",
+  "story_s1_people_1": "ستون نسمة يعيشون هنا الآن! أذكر حين كنا أنا وتيس وقبعة مبللة جدًا فقط.",
+  "storyT_s2_blackout": "انطفأت الأنوار",
+  "story_s2_blackout_1": "انطفأت الأنوار! انقطاع الكهرباء يخفض دخل المبنى إلى النصف. ادفع للكهربائيين أو انتظر.",
+  "story_s2_blackout_2": "سأواصل التدريس على ضوء الشموع. رومانسي جدًا، لكن قراءة السبورة صعبة جدًا.",
+  "storyT_s2_night": "المدرسة الليلية",
+  "story_s2_night_1": "المدرسة الليلية مفتوحة! الخبازون والحراس والجدّات يتعلمون القراءة. منعطف النهر لا ينام الآن.",
+  "storyT_s2_stars": "أربعة نجوم",
+  "story_s2_stars_1": "أربعة نجوم لمنعطف النهر! تقدير جيد جدًا أيها العمدة. لا أمنح الدرجة الكاملة من أول محاولة.",
+  "storyT_s3_university": "الجامعة",
+  "story_s3_university_1": "جامعة! مهندسون شبان مثلي، لكن أذكى. أرجوك لا تخبرهم أنني قلت ذلك.",
+  "story_s3_university_2": "الأذكياء يجدون حلولًا ذكية. يبقى التعليم مرتفعًا ويعود المتسربون إلى الصف.",
+  "storyT_s3_people": "ثلاثمئة نسمة",
+  "story_s3_people_1": "ثلاثمئة نسمة يعدّون عمّرها بيتهم! القطارات ممتلئة والشوارع مزدحمة. انتبه للزحام.",
+  "storyT_s3_stars": "خمسة نجوم",
+  "story_s3_stars_1": "خمسة نجوم! شوارع نظيفة وناس أصحاء وبيوت للجميع. مخططاتي لم تبدُ بهذا الجمال قط.",
+  "story_s3_stars_2": "هكذا يجب أن تكون المدينة أيها العمدة. سأعلّق صورتك في غرفة التحكم.",
+  "achName_houses5": "صاحب العقار",
+  "achDesc_houses5": "ابنِ أو طوّر 5 بيوت.",
+  "achName_houses30": "قطب العقارات",
+  "achDesc_houses30": "ابنِ أو طوّر 30 بيتًا.",
+  "achName_solve5": "حلّال المشكلات",
+  "achDesc_solve5": "عالج 5 مشكلات في المدينة.",
+  "achName_solve40": "عمدة موثوق",
+  "achDesc_solve40": "عالج 40 مشكلة في المدينة.",
+  "achName_projects10": "باني الخدمات",
+  "achDesc_projects10": "ابنِ 10 مستويات من المشاريع الخدمية.",
+  "achName_pop300": "مدينة كبيرة",
+  "achDesc_pop300": "اجعل عدد السكان 300 نسمة.",
+  "achName_stars5": "مدينة الخمس نجوم",
+  "achDesc_stars5": "احصل على تقييم خمس نجوم لمدينتك.",
+  "proj_well_pipes_name": "أنابيب المياه",
+  "proj_well_pipes_desc": "ماء نظيف عند كل باب. صحة أفضل وشوارع أنظف.",
+  "proj_compost_name": "ساحة السماد",
+  "proj_compost_desc": "تحوّل بقايا المطبخ إلى تربة. تُبقي القرية نظيفة.",
+  "proj_schoolhouse_name": "مدرسة صغيرة",
+  "proj_schoolhouse_desc": "غرفة واحدة ومعلمة واحدة وأطفال فضوليون كثر. ترفع التعليم.",
+  "proj_clinic_name": "عيادة القرية",
+  "proj_clinic_desc": "ممرضة وسرير دافئ وكثير من الشاي. ترفع الصحة.",
+  "proj_park_name": "حديقة",
+  "proj_park_desc": "أشجار ومقاعد وهواء نقي. هواء أنظف وناس أسعد.",
+  "proj_recycling_name": "مركز التدوير",
+  "proj_recycling_desc": "يفرز النفايات لتبقى الشوارع نظيفة.",
+  "proj_vaccination_name": "حملة التطعيم",
+  "proj_vaccination_desc": "لقاح للجميع. يمنع تفشّي الأمراض ويرفع الصحة.",
+  "proj_night_school_name": "المدرسة الليلية",
+  "proj_night_school_desc": "دروس مسائية للكبار. ترفع التعليم.",
+  "proj_university_name": "الجامعة",
+  "proj_university_desc": "قاعات محاضرات ومختبرات. دفعة كبيرة للتعليم.",
+  "proj_metro_name": "خط المترو",
+  "proj_metro_desc": "قطارات سريعة تحت المدينة. ازدحام أقل وناس أسعد.",
+  "proj_clinics_name": "عيادات الأحياء",
+  "proj_clinics_desc": "عيادة في كل حي. ترفع الصحة.",
+  "prob_housing_name": "نقص الإسكان",
+  "prob_housing_desc": "لا يجد الناس مكانًا يسكنون فيه. ابنِ بيوتًا أو طوّرها.",
+  "prob_garbage_name": "تراكم القمامة",
+  "prob_garbage_desc": "القمامة تتكدس والشوارع تتسخ.",
+  "prob_outbreak_name": "تفشّي مرض",
+  "prob_outbreak_desc": "الناس يمرضون والصحة في تراجع مستمر.",
+  "prob_dropout_name": "التسرب من المدرسة",
+  "prob_dropout_desc": "الأطفال يتغيبون عن المدرسة والتعليم في تراجع مستمر.",
+  "prob_blackout_name": "انقطاع الكهرباء",
+  "prob_blackout_desc": "الكهرباء مقطوعة. يربح هذا المبنى نصف دخله حتى يُصلَح.",
+  "cityEducation": "التعليم",
+  "cityHealth": "الصحة",
+  "cityClean": "النظافة",
+  "cityHappiness": "السعادة: {val}%",
+  "cityHousing": "الإسكان",
+  "cityPopulation": "السكان",
+  "rentCheap": "إيجار رخيص",
+  "rentFair": "إيجار عادل",
+  "rentHigh": "إيجار مرتفع",
+  "cityLockLane": "يتطلب {building} بمستوى {level}",
+  "@cityLockLane": {
+    "description": "Why a civic project level is locked: a building of the stage must reach a level first.",
+    "placeholders": {
+      "building": {
+        "type": "String"
+      },
+      "level": {
+        "type": "int"
+      }
+    }
+  },
+  "cityLockIndicator": "يتطلب {indicator} {value} فأكثر",
+  "@cityLockIndicator": {
+    "description": "Why a civic project level is locked: a city indicator (e.g. Education) must reach a value first.",
+    "placeholders": {
+      "indicator": {
+        "type": "String"
+      },
+      "value": {
+        "type": "int"
+      }
+    }
+  },
+  "mayorTitle": "لوحة العمدة",
+  "mayorTabCity": "المدينة",
+  "mayorTabProjects": "المشاريع",
+  "cityStarsLabel": "{stars} من 5 نجوم",
+  "@cityStarsLabel": {
+    "description": "City rating read out for the star row (accessibility) and the HUD badge.",
+    "placeholders": {
+      "stars": {
+        "type": "int"
+      }
+    }
+  },
+  "cityIncomeMult": "الدخل ×{mult}",
+  "@cityIncomeMult": {
+    "description": "Income multiplier the city's happiness gives, e.g. Income ×1.12.",
+    "placeholders": {
+      "mult": {
+        "type": "String"
+      }
+    }
+  },
+  "cityCapacity": "تتّسع لـ",
+  "@cityCapacity": {
+    "description": "Label over the number of people the homes can hold."
+  },
+  "cityDemand": "يريدون السكن هنا",
+  "@cityDemand": {
+    "description": "Label over the number of people who would like to move into the city."
+  },
+  "cityProblemsTitle": "المشكلات",
+  "cityNoProblems": "كل شيء على ما يرام أيها العمدة!",
+  "citySolve": "حلّ",
+  "cityFixedBy": "أو ابنِ: {project}",
+  "@cityFixedBy": {
+    "description": "Hint on a problem card: this civic project solves it for free.",
+    "placeholders": {
+      "project": {
+        "type": "String"
+      }
+    }
+  },
+  "cityShortage": "ينتظرون بيتًا: {n}",
+  "@cityShortage": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "cityVacancy": "بيوت فارغة: {n}",
+  "@cityVacancy": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "cityBalanced": "البيوت تكفي السكان",
+  "cityRentPerSec": "الإيجار {amount}/ث",
+  "@cityRentPerSec": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "cityRentPolicy": "سياسة الإيجار",
+  "cityPolicyEffect": "الإيجار ×{mult}، الرضا ‎{happy}",
+  "@cityPolicyEffect": {
+    "description": "What the chosen rent policy does, e.g. Rent ×0.6, happiness +8.",
+    "placeholders": {
+      "mult": {
+        "type": "String"
+      },
+      "happy": {
+        "type": "String"
+      }
+    }
+  },
+  "cityLotTitle": "القطعة {n}",
+  "@cityLotTitle": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "cityLotEmpty": "قطعة فارغة: ابنِ بيتًا!",
+  "cityLotRoom": "يتّسع لـ {n}",
+  "@cityLotRoom": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "cityLotNext": "المستوى التالي: يتّسع لـ {n}",
+  "@cityLotNext": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "cityGainLine": "في كل مستوى: {gains}",
+  "@cityGainLine": {
+    "placeholders": {
+      "gains": {
+        "type": "String"
+      }
+    }
+  },
+  "cityGainItem": "+{value} {indicator}",
+  "@cityGainItem": {
+    "placeholders": {
+      "value": {
+        "type": "String"
+      },
+      "indicator": {
+        "type": "String"
+      }
+    }
+  },
+  "cityOnMap": "يظهر على الخريطة",
+  "cityThanks": "شكرًا أيها العمدة!",
+  "cityToastHouse": "بُني البيت! سعة إضافية: {n}",
+  "@cityToastHouse": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "cityToastProject": "تم بناء {name} (المستوى {level})",
+  "@cityToastProject": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "level": {
+        "type": "int"
+      }
+    }
+  },
+  "cityBannerProblem": "مشكلة: {name}",
+  "@cityBannerProblem": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "cityBannerPopulation": "بلغ عدد السكان {population}!",
+  "@cityBannerPopulation": {
+    "placeholders": {
+      "population": {
+        "type": "int"
+      }
+    }
+  },
+  "cityBannerStars": "تقييم المدينة: {stars} من 5 نجوم!",
+  "@cityBannerStars": {
+    "placeholders": {
+      "stars": {
+        "type": "int"
+      }
+    }
+  },
+  "bld_house_name": "بيت",
+  "bld_house_desc": "بيوت للسكان الجدد. كلما ارتفع المستوى سكنت عائلات أكثر وزاد الإيجار.",
+  "bld_school_name": "مدرسة",
+  "bld_school_desc": "صفوف دراسية للأطفال. ترفع التعليم لأكبر عدد من السكان تستطيع خدمتهم.",
+  "bld_clinic_name": "عيادة",
+  "bld_clinic_desc": "أطباء وممرضون يحفظون صحة الناس ويوقفون تفشّي الأمراض.",
+  "bld_waste_name": "محطة النفايات",
+  "bld_waste_desc": "شاحنات القمامة والتدوير تُبقي الشوارع نظيفة.",
+  "bld_park_name": "حديقة",
+  "bld_park_desc": "أشجار ومقاعد ونوافير: المساحات الخضراء تُسعد الناس.",
+  "bld_university_name": "جامعة",
+  "bld_university_desc": "خطوة كبيرة للتعليم. تحتاج إلى قطعة أرض واسعة.",
+  "bld_power_name": "محطة الكهرباء",
+  "bld_power_desc": "ألواح شمسية وتوربينات تُبقي الأنوار مضاءة والآلات تعمل.",
+  "bld_water_name": "محطة المياه",
+  "bld_water_desc": "آبار وخزانات وأنابيب توصل الماء النظيف إلى كل شارع.",
+  "bld_police_name": "مركز الشرطة",
+  "bld_police_desc": "الدوريات تحفظ أمن الشوارع وتُطمئن السكان.",
+  "bld_firestation_name": "مركز الإطفاء",
+  "bld_firestation_desc": "سيارات إطفاء وفريق سريع جاهز لأي حريق.",
+  "need_housing": "الإسكان",
+  "need_education": "التعليم",
+  "need_health": "الصحة",
+  "need_clean": "النظافة",
+  "need_parks": "الحدائق",
+  "need_power": "الكهرباء",
+  "need_water": "المياه",
+  "need_safety": "الأمن",
+  "need_fire": "الحماية من الحريق",
+  "zone_housing": "السكن",
+  "zone_care": "التعليم والصحة",
+  "zone_utility": "الخدمات والمرافق",
+  "mood_0": "غاضبون: الناس يحزمون حقائبهم!",
+  "mood_1": "غير راضين: السكان يتذمرون.",
+  "mood_2": "عادي: الناس يتدبرون أمورهم لا أكثر.",
+  "mood_3": "راضون: الأهالي يحبون عمدتهم.",
+  "mood_4": "سعداء جدًا: الناس يثنون عليك!",
+  "district_core": "المركز",
+  "district_north": "الشمال",
+  "district_south": "الجنوب",
+  "district_east": "الشرق",
+  "district_west": "الغرب",
+  "advice_build_1": "{count} من الناس يريدون السكن هنا ولا يجدون بيتًا. ابنِ بيوتًا أو طوّرها.",
+  "@advice_build_1": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "advice_build_2": "{pct}% فقط من الأطفال لديهم صف دراسي. ابنِ أو طوّر {building}.",
+  "@advice_build_2": {
+    "placeholders": {
+      "pct": {
+        "type": "int"
+      },
+      "building": {
+        "type": "String"
+      }
+    }
+  },
+  "advice_build_3": "يستطيع الأطباء علاج {pct}% فقط من السكان. ابنِ أو طوّر {building}.",
+  "@advice_build_3": {
+    "placeholders": {
+      "pct": {
+        "type": "int"
+      },
+      "building": {
+        "type": "String"
+      }
+    }
+  },
+  "advice_build_4": "يُجمع {pct}% فقط من القمامة. ابنِ أو طوّر {building}.",
+  "@advice_build_4": {
+    "placeholders": {
+      "pct": {
+        "type": "int"
+      },
+      "building": {
+        "type": "String"
+      }
+    }
+  },
+  "advice_build_5": "المساحات الخضراء تكفي {pct}% فقط من السكان. ابنِ أو طوّر {building}.",
+  "@advice_build_5": {
+    "placeholders": {
+      "pct": {
+        "type": "int"
+      },
+      "building": {
+        "type": "String"
+      }
+    }
+  },
+  "advice_need_power": "الكهرباء تغطي {pct}% فقط من البلدة فتنخفض أرباح المباني. ابنِ أو طوّر {building}.",
+  "@advice_need_power": {
+    "placeholders": {
+      "pct": {
+        "type": "int"
+      },
+      "building": {
+        "type": "String"
+      }
+    }
+  },
+  "advice_need_water": "المياه تصل إلى {pct}% فقط من البلدة فتنخفض أرباح المباني. ابنِ أو طوّر {building}.",
+  "@advice_need_water": {
+    "placeholders": {
+      "pct": {
+        "type": "int"
+      },
+      "building": {
+        "type": "String"
+      }
+    }
+  },
+  "advice_need_safety": "تستطيع الشرطة حماية {pct}% فقط من السكان. ابنِ أو طوّر {building}.",
+  "@advice_need_safety": {
+    "placeholders": {
+      "pct": {
+        "type": "int"
+      },
+      "building": {
+        "type": "String"
+      }
+    }
+  },
+  "advice_need_fire": "يستطيع رجال الإطفاء تغطية {pct}% فقط من البلدة. ابنِ أو طوّر {building}.",
+  "@advice_need_fire": {
+    "placeholders": {
+      "pct": {
+        "type": "int"
+      },
+      "building": {
+        "type": "String"
+      }
+    }
+  },
+  "advice_build_6": "تتطلب الخطة {building}. اختر قطعة أرض وابدأ البناء.",
+  "@advice_build_6": {
+    "placeholders": {
+      "building": {
+        "type": "String"
+      }
+    }
+  },
+  "advice_upgrade_1": "لا توجد قطعة أرض فارغة: طوّر {building} لخدمة المزيد من الناس.",
+  "@advice_upgrade_1": {
+    "placeholders": {
+      "building": {
+        "type": "String"
+      }
+    }
+  },
+  "advice_upgrade_2": "تتطلب الخطة {building} بمستوى {level}. طوّر المبنى.",
+  "@advice_upgrade_2": {
+    "placeholders": {
+      "building": {
+        "type": "String"
+      },
+      "level": {
+        "type": "int"
+      }
+    }
+  },
+  "advice_district_1": "لا توجد مساحة لإضافة {building}. اشترِ حي {district}.",
+  "@advice_district_1": {
+    "placeholders": {
+      "building": {
+        "type": "String"
+      },
+      "district": {
+        "type": "String"
+      }
+    }
+  },
+  "advice_district_2": "تتطلب الخطة حي {district}. اشتره لتحصل على قطع أرض جديدة.",
+  "@advice_district_2": {
+    "placeholders": {
+      "district": {
+        "type": "String"
+      }
+    }
+  },
+  "advice_problem_1": "الناس ينامون في الخيام! ابنِ بيوتًا أو ادفع ثمن مأوى الآن.",
+  "advice_problem_2": "القمامة تتكدس في الشوارع! ادفع ثمن حملة تنظيف أو ابنِ محطة نفايات.",
+  "advice_problem_3": "الناس مرضى! ادفع أجر الأطباء الآن أو ابنِ عيادة.",
+  "advice_problem_4": "الأطفال يتغيبون عن المدرسة! ادفع أجر معلمين خصوصيين أو ابنِ المزيد من الصفوف.",
+  "advice_problem_5": "الكهرباء مقطوعة! ادفع أجر الكهربائيين أو انتظر الإصلاح.",
+  "advice_policy_1": "الإيجارات المرتفعة تُنقص رضا الناس. جرّب الإيجار العادل.",
+  "advice_policy_2": "تكاليف الصيانة أعلى مما تجلبه الإيجارات: الميزانية في عجز.",
+  "advice_policy_3": "الخدمات بلا تمويل كافٍ وتعمل بنصف قوتها! احتفظ ببعض العملات وخفّض التكاليف.",
+  "quest_build": "ابنِ {building}: {count}",
+  "@quest_build": {
+    "placeholders": {
+      "building": {
+        "type": "String"
+      },
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "quest_level": "طوّر {building} إلى المستوى {level}",
+  "@quest_level": {
+    "placeholders": {
+      "building": {
+        "type": "String"
+      },
+      "level": {
+        "type": "int"
+      }
+    }
+  },
+  "quest_population": "ارفع عدد السكان إلى {count}",
+  "@quest_population": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "quest_disasterDamage": "أنهِ الكارثة الكبرى بضرر {max} أو أقل",
+  "@quest_disasterDamage": {
+    "placeholders": {
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "finaleReplay": "أعد الكارثة الختامية",
+  "finaleReplayHint": "نجوم أكثر تعني مكافأة، وأفضل نتيجة هي المحسوبة",
+  "quest_satisfaction": "حافظ على الرضا عند {min}% فأكثر لمدة {seconds} ث",
+  "@quest_satisfaction": {
+    "placeholders": {
+      "min": {
+        "type": "int"
+      },
+      "seconds": {
+        "type": "int"
+      }
+    }
+  },
+  "quest_coverage": "{need}: اخدم {min}% من السكان",
+  "@quest_coverage": {
+    "placeholders": {
+      "need": {
+        "type": "String"
+      },
+      "min": {
+        "type": "int"
+      }
+    }
+  },
+  "quest_district": "اشترِ حي {district}",
+  "@quest_district": {
+    "placeholders": {
+      "district": {
+        "type": "String"
+      }
+    }
+  },
+  "lock_quests": "يُفتح بعد إنجاز مهام أخرى: {count}",
+  "@lock_quests": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "storyT_s1_hub": "كيف يشعر الناس",
+  "story_s1_hub_1": "هل ترى الزر المستدير ذا الوجه؟ هذا ما يشعر به أهلك. اضغط عليه لترى ما يحتاجون إليه أيها العمدة.",
+  "story_s1_hub_2": "السعداء يكسبون أكثر. وغير الراضين يحزمون عرباتهم ويرحلون. رأيت ذلك بنفسي. غالبًا مع الماعز.",
+  "storyT_s1_homes": "سقف حقيقي",
+  "story_s1_homes_1": "ارتفع أول بيت! البنّاؤون سريعون هنا، والبيوت الجديدة تمتلئ بالجيران فورًا.",
+  "story_s1_homes_2": "البيوت تجلب الجيران، والجيران يدفعون إيجارًا صغيرًا. بيوت أكثر، ناس أكثر، حاجات أكثر.",
+  "storyT_s1_sick": "حمّى في القرية",
+  "story_s1_sick_1": "أيها العمدة، الناس مرضى! المعالج العجوز لا يلحق بهم. ادفع لطبيب الآن، والأفضل أن تبني عيادة.",
+  "storyT_s1_clinic": "افتتاح العيادة",
+  "story_s1_clinic_1": "عيادة! كل مبنى يخدم عددًا محدودًا من الناس. راقب شريط الصحة مع نمو القرية.",
+  "story_s1_clinic_2": "حين تزدحم، ارفع مستوى العيادة أو ابنِ أخرى. الأصحاء يعملون بجد أكبر.",
+  "storyT_s1_school": "طباشير ومقاعد",
+  "story_s1_school_1": "مدرستنا الخاصة! لا دروس تحت شجرة الزيتون بعد اليوم. الأطفال يتعلمون في الصفوف لا من زر.",
+  "storyT_s1_land": "الحقول الشرقية",
+  "story_s1_land_1": "الحقول الشرقية صارت لنا! قطع أرض أكثر للبيوت والخدمات. القرية تتمدد خارج أسوارها.",
+  "storyT_s1_happy": "جيران راضون",
+  "story_s1_happy_1": "اسمع أيها العمدة: الناس يدندنون في الشوارع. الراضون يبقون، ويخبرون أبناء عمومتهم.",
+  "storyT_s2_classes": "بدء الدروس",
+  "story_s2_classes_1": "المدرسة مفتوحة والجرس يعمل! كل عائلة جديدة تحتاج إلى مقاعد، فراقب التعليم.",
+  "storyT_s2_land": "مساحة للنمو",
+  "story_s2_land_1": "أرض جديدة لمنعطف النهر! خطط لها جيدًا: بيوت قرب المدارس وحدائق قرب البيوت. كأنها خريطة جلوس الصف.",
+  "storyT_s2_waste": "شوارع نظيفة",
+  "story_s2_waste_1": "محطة النفايات تعمل. شاحنات عند الفجر وشوارع نظيفة قبل الفطور. حتى القطط راضية.",
+  "storyT_s2_budget": "درس: الميزانية",
+  "story_s2_budget_1": "درس صغير أيها العمدة. لكل خدمة تكلفة صيانة في كل ثانية، وإيجار البيوت يغطيها أولًا.",
+  "story_s2_budget_2": "إن أنفقت أكثر مما تجلبه الإيجارات خُصم الباقي من دخلك. ابنِ ما يحتاجه الناس لا أكثر.",
+  "storyT_s3_land": "حيّان جديدان",
+  "story_s3_land_1": "تم شراء حيّين! الأفق يمتد في كل اتجاه. أحتاج إلى خريطة أكبر. والمزيد من القهوة.",
+  "storyT_s3_parks": "رئات خضراء",
+  "story_s3_parks_1": "ثلاث حدائق! أشجار بين الأبراج ومقاعد عند النوافير. حتى عمال المصنع يبتسمون الآن.",
+  "storyT_s3_goal": "المدينة تدندن",
+  "story_s3_goal_1": "الرضا مرتفع والقطارات في موعدها. حافظ على ذلك أيها العمدة: المدينة السعيدة مدينة غنية.",
+  "achName_city10": "بنّاء",
+  "achDesc_city10": "أتمّ بناء أو ترقية 10 مبانٍ في المدينة.",
+  "achName_city60": "معلم البناء",
+  "achDesc_city60": "أتمّ بناء أو ترقية 60 مبنى في المدينة.",
+  "achName_land1": "آفاق جديدة",
+  "achDesc_land1": "اشترِ أول حي لك.",
+  "achName_land8": "قطب الأراضي",
+  "achDesc_land8": "اشترِ 8 أحياء.",
+  "achName_happy80": "مدينة راضية",
+  "achDesc_happy80": "ارفع الرضا إلى 80% فأكثر.",
+  "achName_happy95": "عمدة محبوب",
+  "achDesc_happy95": "ارفع الرضا إلى 95% فأكثر.",
+  "hubTabStatus": "الحالة",
+  "hubTabBuildings": "المباني",
+  "hubTabLand": "الأراضي",
+  "hubTabPolicy": "السياسة",
+  "hubTabGoals": "الأهداف",
+  "hubSatisfaction": "الرضا",
+  "hubSatisfactionPct": "الرضا {pct}%",
+  "@hubSatisfactionPct": {
+    "placeholders": {
+      "pct": {
+        "type": "int"
+      }
+    }
+  },
+  "hubResidents": "السكان {pop}، والبيوت تتّسع لـ {cap}",
+  "@hubResidents": {
+    "placeholders": {
+      "pop": {
+        "type": "int"
+      },
+      "cap": {
+        "type": "int"
+      }
+    }
+  },
+  "hubDevelopTitle": "ماذا نطوّر؟",
+  "hubShowMe": "أرني",
+  "hubNothingToDo": "لا شيء عاجل. الناس بخير!",
+  "hubNeedsTitle": "الاحتياجات",
+  "hubServed": "تمت خدمة {served} من {total}",
+  "@hubServed": {
+    "placeholders": {
+      "served": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "hubNoFreeParcel": "لا توجد قطعة أرض فارغة. اشترِ أرضًا أولًا.",
+  "hubBuilt": "تم بناء: {count}",
+  "@hubBuilt": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "hubFreeParcels": "قطع الأرض الفارغة: {count}",
+  "@hubFreeParcels": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "bldServes": "يخدم {n}",
+  "@bldServes": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "bldUpkeepPerSec": "الصيانة {amount}/ث",
+  "@bldUpkeepPerSec": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "bldCapacityLabel": "السعة",
+  "bldBudgetPerSec": "الميزانية ‎{amount}/ث",
+  "@bldBudgetPerSec": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "buildHereTitle": "ابنِ هنا",
+  "buildSizeS": "قطعة صغيرة",
+  "buildSizeL": "قطعة كبيرة",
+  "buildNoTypes": "لا يمكن بناء شيء على هذه القطعة بعد.",
+  "upgradeToLevel": "طوّر إلى المستوى {level}",
+  "@upgradeToLevel": {
+    "placeholders": {
+      "level": {
+        "type": "int"
+      }
+    }
+  },
+  "parcelBuilding": "قيد الإنشاء",
+  "parcelUpgrading": "يُطوَّر إلى المستوى {level}",
+  "@parcelUpgrading": {
+    "placeholders": {
+      "level": {
+        "type": "int"
+      }
+    }
+  },
+  "landIntro": "اشترِ أرضًا لتحصل على قطع جديدة للبناء.",
+  "landParcels": "قطع الأرض: {count}",
+  "@landParcels": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "landBuy": "اشترِ",
+  "landOwned": "ملكك",
+  "budgetTitle": "ميزانية المدينة",
+  "budgetBalance": "الرصيد ‎{amount}/ث",
+  "@budgetBalance": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "budgetDeficitNote": "تكاليف الصيانة أعلى من الإيجار: يُخصم الباقي من دخلك.",
+  "budgetSurplusNote": "الإيجار يغطي كل تكاليف الصيانة. والباقي يذهب إلى محفظتك.",
+  "budgetUnderfunded": "التمويل ناقص! تعمل الخدمات بنصف قوتها حتى تتعافى الميزانية.",
+  "goalsStepsTitle": "الخطة",
+  "goalsFinalTitle": "الأهداف النهائية",
+  "goalsCurrent": "الآن",
+  "toastBuildStarted": "بدأ بناء {name}",
+  "@toastBuildStarted": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "toastUpgradeStarted": "جارٍ تطوير {name} إلى المستوى {level}",
+  "@toastUpgradeStarted": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "level": {
+        "type": "int"
+      }
+    }
+  },
+  "bannerBuilt": "اكتمل بناء {name}!",
+  "@bannerBuilt": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "bannerUpgraded": "{name} الآن في المستوى {level}!",
+  "@bannerUpgraded": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "level": {
+        "type": "int"
+      }
+    }
+  },
+  "bannerDistrict": "حي {district} صار لك!",
+  "@bannerDistrict": {
+    "placeholders": {
+      "district": {
+        "type": "String"
+      }
+    }
+  },
+  "bannerUnderfunded": "الميزانية فارغة! الخدمات بنصف قوتها",
+  "bannerFunded": "تعافت الميزانية. عادت الخدمات",
+  "guideTipCity1": "الزر المستدير ذو الوجه يعرض شعور الناس. اضغط عليه لترى ما تبنيه تاليًا.",
+  "guideTipCity2": "تعمل المباني فور شرائها. اضغط على قطعة فارغة لترى أثر كل مبنى قبل أن تدفع.",
+  "guideTipCity3": "كل خدمة تصل إلى عدد محدود من الناس. طوّرها أو ابنِ أخرى حين ينخفض شريطها.",
+  "achName_ads10": "عمدة برعاية الإعلانات",
+  "achDesc_ads10": "شاهد 10 إعلانات للعملات المجانية.",
+  "bld_shelter_name": "ملجأ طوارئ",
+  "bld_shelter_desc": "يحمي السكان ويوفر الإغاثة أثناء الكوارث الطبيعية وحالات الطوارئ.",
+  "disaster_flood_name": "فيضان",
+  "disaster_storm_name": "عاصفة",
+  "disaster_fire_name": "حريق",
+  "disaster_incident_name": "حادث",
+  "disaster_warning_flood": "تحذير من الفيضان: رصد ارتفاع منسوب المياه!",
+  "disaster_warning_storm": "تحذير من العاصفة: رياح عاتية تقترب!",
+  "disaster_warning_fire": "تحذير من الحريق: النيران تنتشر بسرعة!",
+  "disaster_warning_incident": "تحذير من حادث: تم الإبلاغ عن حالة طوارئ!",
+  "disaster_phase_warning": "تحذير",
+  "disaster_phase_preparation": "استعداد",
+  "disaster_phase_impact": "الذروة",
+  "disaster_phase_incident": "حادث",
+  "disaster_phase_recovery": "تعافي",
+  "disaster_help_ad": "مساعدة الطوارئ",
+  "barCity": "المدينة",
+  "barShop": "المتجر",
+  "barBuild": "البناء",
+  "barUpgrades": "الترقيات",
+  "hubTabOverview": "نظرة عامة",
+  "hubTabIndicators": "المؤشرات",
+  "hubTabNeeds": "الاحتياجات",
+  "hubSecCity": "المدينة",
+  "hubSecGoals": "الأهداف",
+  "hubSecCollection": "المجموعة",
+  "hubSubIndicators": "مدى رضا كل جزء من المدينة.",
+  "hubSubNeeds": "ما يطلبه الناس وأي مبنى يلبّيه.",
+  "hubSubChallenges": "مهام صغيرة بهدايا. أنهِها لتطيل سلسلتك.",
+  "hubSubCalendar": "افتح اللعبة كل يوم لهدية أكبر.",
+  "hubSubLandmarks": "ابنِ معالم عظيمة للإقليم كله.",
+  "hubSubRank": "الأوسمة ترفع رتبتك وتفتح المزايا.",
+  "hubSubRegion": "خمس مدن ونجومها ومكافآتها.",
+  "cityPopCap": "السكان: {pop} / {cap}",
+  "cityNetIncomeSec": "صافي الدخل: {val}/ث",
+  "cityStageProgress": "تقدم المرحلة: {val}%",
+  "cityDisasterState": "الكارثة: {status}",
+  "cityDisasterCalm": "مستقرة وجاهزة",
+  "cityDisasterActive": "نشطة: {name} (خصم {pct}%)",
+  "needStatusCovered": "مغطى",
+  "needStatusDeficit": "النقص: {amount}",
+  "needFixedBy": "يغطيه: {name}",
+  "needActionBuild": "ابنِ",
+  "needActionUpgrade": "رقِّ",
+  "boostMaxed": "مضاعف الدخل مكتمل (30 د)!",
+  "autoCollect": "الجمع التلقائي",
+  "autoCollectActive": "مفعَّل",
+  "autoCollectInactive": "غير مفعَّل",
+  "autoCollectAlwaysManual": "يدوي دائماً",
+  "autoCollectActivate": "فعّل الجمع التلقائي",
+  "autoCollectNeedsManager": "عيّن مديراً أولاً",
+  "shopTitle": "المتجر",
+  "shopTabShop": "المتجر",
+  "shopDailyGift": "الهدية اليومية",
+  "shopDailyStreak": "أيام متتالية: {n}",
+  "shopDailyClaim": "استلم الهدية",
+  "shopDailyClaimed": "تم الاستلام",
+  "shopDailyComeBack": "عد غداً",
+  "shopDailyForgive": "سلسلتك تبقى إن فاتك يوم واحد",
+  "shopWheelTitle": "عجلة الحظ",
+  "shopWheelSpin": "أدِر العجلة",
+  "shopWheelPrizeWon": "حصلت على: {prize}",
+  "shopSectionFree": "عروض مجانية وإعلانات",
+  "shopSectionGems": "سوق الجواهر",
+  "shopAdGems": "+2 جوهرة",
+  "shopAdCoins": "10 دقائق دخل",
+  "shopCoinsTier1": "3 دقائق دخل",
+  "shopCoinsTier2": "9 دقائق دخل",
+  "shopCoinsTier3": "24 دقيقة دخل",
+  "offline4x": "مضاعفة 4× بالجواهر",
+  "shopRemainingDaily": "المتبقي اليوم: {n}",
+  "shopCooldown": "تبريد: {time}",
+  "shopNotEnoughGems": "لا تملك جواهر كافية",
+  "shopGems": "جواهر",
+  "mgrIncomeBoost": "دخل المبنى +{pct}%",
+  "assignManager": "تعيين مدير",
+  "changeManager": "تغيير",
+  "unassignManager": "إلغاء التعيين",
+  "managerAssignedHere": "معيّن هنا",
+  "managerAssignedTo": "معيّن في {building}",
+  "managerFree": "حر",
+  "managerPickerTitle": "اختيار مدير",
+  "swapManager": "تبديل",
+  "noManagerAssigned": "لا يوجد مدير",
+  "managerAssignedToast": "تم تعيين المدير بنجاح",
+  "managerUnassignedToast": "تم إلغاء تعيين المدير",
+  "buildFreeUpgradeTitle": "ترقية مجانية للجميع",
+  "buildFreeUpgradeSubtitle": "شاهد 3 إعلانات لترقية جميع المباني مستوى واحداً",
+  "buildFreeUpgradeWatch": "شاهد إعلان ({cur}/3)",
+  "buildFreeUpgradeMaxCap": "جميع المباني في الحد الأقصى",
+  "buildDialogTitle": "البناء والتطوير",
+  "buildTabBuildings": "المباني",
+  "buildTabParcels": "القطع الفارغة",
+  "buildUpgradeBtn": "ترقية",
+  "buildMaxLevel": "الحد الأقصى",
+  "buildEmptyParcelReady": "قطعة فارغة - جاهزة للبناء",
+  "buildParcelLocked": "مقفل - يتطلب مستوى أعلى",
+  "buildZoneHousing": "حي سكني",
+  "buildZoneCare": "حي خدمات",
+  "buildZoneUtility": "حي مرافق",
+  "buildNoEmptyParcels": "لا توجد قطع فارغة حالياً",
+  "bld_shop_name": "متجر",
+  "bld_shop_desc": "يبيع للجيران: يحب البيوت والحدائق المجاورة ويكره متجراً منافساً بجانبه.",
+  "bld_workshop_name": "ورشة",
+  "bld_workshop_desc": "دخل كبير، لكن الضجيج والدخان يزعجان البيوت المجاورة. تحب المتاجر والورش الأخرى.",
+  "need_trade": "الدخل",
+  "zone_commerce": "التجارة",
+  "placeCancel": "إلغاء",
+  "placePickLot": "اختر قطعة: الرقم هو أثرها على جيرانها",
+  "placeBuildHere": "ابنِ هنا · {cost}",
+  "placeMoveHere": "انقل إلى هنا · {cost}",
+  "placeNoLot": "لا توجد قطعة فارغة لهذا المبنى",
+  "placeReserve": "اترك مكاناً للمباني التي تحتاجها أهدافك أولاً",
+  "placeMove": "نقل",
+  "placeMoveHint": "اختر القطعة الجديدة لهذا المبنى",
+  "palTitle": "ماذا تريد أن تبني؟",
+  "palLocked": "مقفل",
+  "palFree": "{n} متاحة",
+  "faceTooltip": "مزاج المدينة",
+  "barCouncil": "المجلس",
+  "goalDoneTitle": "اكتمل الهدف!",
+  "goalDoubleAd": "ضاعفها",
+  "goalDoubleHint": "شاهد إعلاناً قصيراً لتنال ضعف المكافأة",
+  "req_night_market_text": "صاحب المتجر يريد أن يبقى مفتوحاً في الليل.",
+  "req_night_market_a": "افتح متأخراً",
+  "req_night_market_b": "حافظ على الهدوء",
+  "req_bakery_queue_text": "طابور طويل أمام المخبز.",
+  "req_bakery_queue_a": "وزّع خبزاً مجانياً",
+  "req_bakery_queue_b": "دعهم ينتظرون",
+  "req_park_bench_text": "الجيران يطلبون مقاعد أكثر في الحديقة.",
+  "req_park_bench_a": "اشترِ مقاعد",
+  "req_park_bench_b": "وفّر المال",
+  "req_school_trip_text": "المدرسة تخطط لرحلة إلى الحقول.",
+  "req_school_trip_a": "ادفع ثمن الحافلة",
+  "req_school_trip_b": "ابقَ في الصف",
+  "req_school_trip_thanks_text": "الأطفال يشكرونك بأغنية.",
+  "req_school_trip_thanks_a": "صفّق معهم",
+  "req_school_trip_thanks_b": "لوّح من النافذة",
+  "req_clinic_night_text": "العيادة تحتاج ممرضة ليلية.",
+  "req_clinic_night_a": "وظّف واحدة",
+  "req_clinic_night_b": "وزّع المناوبات",
+  "req_garbage_smell_text": "رائحة تنتشر في الشارع.",
+  "req_garbage_smell_a": "نظّف اليوم",
+  "req_garbage_smell_b": "افتح النوافذ",
+  "req_market_day_text": "المزارعون يريدون يوم سوق في الساحة.",
+  "req_market_day_a": "اسمح به",
+  "req_market_day_b": "اعتذر بلطف",
+  "req_lost_cat_text": "طفل أضاع قطته قرب البيوت.",
+  "req_lost_cat_a": "ساعد في البحث",
+  "req_lost_cat_b": "علّق إعلاناً",
+  "req_power_flicker_text": "الأضواء ترتجف في المساء.",
+  "req_power_flicker_a": "أصلح الخط",
+  "req_power_flicker_b": "استخدم الشموع الليلة",
+  "req_water_leak_text": "أنبوب يتسرب تحت الطريق.",
+  "req_water_leak_a": "احفر الآن",
+  "req_water_leak_b": "رقّعه لاحقاً",
+  "req_new_neighbour_text": "عائلة تريد السكن في الجوار.",
+  "req_new_neighbour_a": "رحّب بهم",
+  "req_new_neighbour_b": "اطلب عربوناً",
+  "req_street_music_text": "عازف يعزف عند الزاوية.",
+  "req_street_music_a": "دعه يعزف",
+  "req_street_music_b": "اطلب منه المغادرة",
+  "req_tool_shed_text": "الورشة تعرض بناء مخزن أدوات.",
+  "req_tool_shed_a": "اقبل",
+  "req_tool_shed_b": "اترك الساحة مفتوحة",
+  "req_festival_lights_text": "القرية تريد فوانيس لليلة الحصاد.",
+  "req_festival_lights_a": "اشترِ فوانيس",
+  "req_festival_lights_b": "استخدم القديمة",
+  "req_festival_crowd_text": "حشد يتجمع تحت الفوانيس.",
+  "req_festival_crowd_a": "بع الوجبات الخفيفة",
+  "req_festival_crowd_b": "استمتع بالليل",
+  "req_shelter_drill_text": "الملجأ يطلب تدريباً على السلامة.",
+  "req_shelter_drill_a": "نفّذ التدريب",
+  "req_shelter_drill_b": "علّق إرشادات",
+  "req_crow_fields_text": "الغربان تأكل البذور في الحقول الشرقية.",
+  "req_crow_fields_a": "اصنع فزاعة",
+  "req_crow_fields_b": "تقاسم الخسارة",
+  "req_too_noisy_text": "الجيران يشتكون من ضجيج الورشة.",
+  "req_too_noisy_a": "ابنِ جداراً",
+  "req_too_noisy_b": "ساعات أقل",
+  "req_dry_well_text": "البئر القديم يشحّ هذا الأسبوع.",
+  "req_dry_well_a": "احفر أعمق",
+  "req_dry_well_b": "قنّن الماء",
+  "req_bridge_toll_text": "تاجر يقترح رسماً صغيراً على الجسر.",
+  "req_bridge_toll_a": "وافق",
+  "req_bridge_toll_b": "أبقِه مجانياً",
+  "req_garden_club_text": "نادي البستنة يريد حوض زهور.",
+  "req_garden_club_a": "ازرع زهوراً",
+  "req_garden_club_b": "ازرع خضاراً",
+  "req_stray_dogs_text": "كلاب ضالة تتبع الأطفال إلى البيت.",
+  "req_stray_dogs_a": "ابنِ مأوى",
+  "req_stray_dogs_b": "أطعمهم",
+  "req_old_clock_text": "برج الساعة القديم توقف.",
+  "req_old_clock_a": "أصلحه",
+  "req_old_clock_b": "اتركه",
+  "req_rainy_roofs_text": "المطر قادم والأسقف تحتاج ترقيعاً.",
+  "req_rainy_roofs_a": "رقّع الأسقف",
+  "req_rainy_roofs_b": "وزّع دلاءً",
+  "req_trade_fair_text": "قرى مجاورة تدعوك إلى معرض تجاري.",
+  "req_trade_fair_a": "اذهب وتاجر",
+  "req_trade_fair_b": "أرسل سلة هدايا",
+  "req_library_corner_text": "المدرسة تطلب ركن قراءة.",
+  "req_library_corner_a": "موّله",
+  "req_library_corner_b": "اجمع كتباً قديمة",
+  "req_fire_safety_text": "شخص ترك نار موقد مشتعلة ليلاً.",
+  "req_fire_safety_a": "أقم حديث سلامة",
+  "req_fire_safety_b": "علّق لافتة تحذير",
+  "req_c2_power_lines_text": "خطوط الكهرباء القديمة تطنّ فوق شارع المدرسة.",
+  "req_c2_power_lines_a": "ادفن الكابلات",
+  "req_c2_power_lines_b": "رقّعها مؤقتاً",
+  "req_c2_spare_generator_text": "محطة الكهرباء تعرض مولداً احتياطياً ليوم واحد.",
+  "req_c2_spare_generator_a": "شغّل المحلات",
+  "req_c2_spare_generator_b": "أضئ البيوت",
+  "req_c2_storm_shutters_text": "غيوم داكنة تقترب، والمصاريع معروضة للبيع.",
+  "req_c2_storm_shutters_a": "مصاريع للجميع",
+  "req_c2_storm_shutters_b": "وفّر نقودك",
+  "req_c2_night_crew_text": "الأضواء ظلّت ترتعش طوال المساء.",
+  "req_c2_night_crew_a": "أجر طاقماً ليلياً",
+  "req_c2_night_crew_b": "وزّع الشموع",
+  "req_c2_reading_hour_text": "المكتبة تريد ساعة قراءة للأطفال.",
+  "req_c2_reading_hour_a": "ابدأ ساعة القراءة",
+  "req_c2_reading_hour_b": "بِع الكتب القديمة",
+  "req_c2_bank_line_text": "طابور طويل يمتدّ خارج البنك.",
+  "req_c2_bank_line_a": "افتح شباكاً ثانياً",
+  "req_c2_bank_line_b": "قدّم الشاي في الخارج",
+  "req_c2_school_bus_text": "بعض التلاميذ يمشون طويلاً إلى المدرسة.",
+  "req_c2_school_bus_a": "شغّل حافلة مدرسية",
+  "req_c2_school_bus_b": "دعهم يمشون",
+  "req_c2_quiet_ward_text": "المستشفى يريد جناحاً جديداً هادئاً.",
+  "req_c2_quiet_ward_a": "ابنِ الجناح",
+  "req_c2_quiet_ward_b": "أجّر الغرفة",
+  "req_c2_flu_week_text": "موسم الإنفلونزا يقترب والعيادة تطلب العون.",
+  "req_c2_flu_week_a": "موّل أسبوع التطعيم",
+  "req_c2_flu_week_b": "تجاوزه هذا العام",
+  "req_c2_police_scooter_text": "الشرطة تطلب دراجة نارية لدوريات السوق.",
+  "req_c2_police_scooter_a": "اشترِ الدراجة",
+  "req_c2_police_scooter_b": "أبقِ الدراجات القديمة",
+  "req_c2_two_squares_text": "حيّان يريدان النافورة الجديدة.",
+  "req_c2_two_squares_a": "ساحة في الشرق",
+  "req_c2_two_squares_b": "زقاق محلات في الغرب",
+  "req_c2_clogged_gutters_text": "المطر قادم والمزاريب مسدودة.",
+  "req_c2_clogged_gutters_a": "استأجر طاقماً",
+  "req_c2_clogged_gutters_b": "الجيران ينظّفون",
+  "req_c2_water_tower_text": "خزّان المياه يحتاج إلى طلاء جديد.",
+  "req_c2_water_tower_a": "اطلِه بلون زاهٍ",
+  "req_c2_water_tower_b": "اتركه صدئاً",
+  "req_c2_storm_closing_text": "عاصفة قادمة، والمحلات تطلب الإغلاق مبكراً.",
+  "req_c2_storm_closing_a": "ابقَ مفتوحاً",
+  "req_c2_storm_closing_b": "أغلق وأمّن",
+  "req_c2_siren_order_text": "الورشة تعرض صنع صفّارات إنذار للعواصف.",
+  "req_c2_siren_order_a": "اطلب الصفّارات",
+  "req_c2_siren_order_b": "احتفظ بالنقود",
+  "req_c2_park_lanterns_text": "الأهالي يريدون فوانيس للتنزّه مساءً.",
+  "req_c2_park_lanterns_a": "علّق الفوانيس",
+  "req_c2_park_lanterns_b": "اسمح بأكشاك الليل",
+  "req_c2_school_leak_text": "سقف المدرسة يتسرّب بعد كل مطر.",
+  "req_c2_school_leak_a": "أصلح السقف",
+  "req_c2_school_leak_b": "درّس في المكتبة",
+  "req_c2_sorting_bins_text": "مكبّ النفايات يقترح حاويات للفرز.",
+  "req_c2_sorting_bins_a": "اشترِ حاويات الفرز",
+  "req_c2_sorting_bins_b": "بِع الخردة",
+  "req_c2_harvest_stage_text": "البلدة تريد منصة للحصاد في الساحة.",
+  "req_c2_harvest_stage_a": "ابنِ المنصة",
+  "req_c2_harvest_stage_b": "نزهة بسيطة فقط",
+  "req_c2_storm_watch_text": "متطوعون يريدون التدرّب على مراقبة العاصفة.",
+  "req_c2_storm_watch_a": "نفّذ التدريب",
+  "req_c2_storm_watch_b": "علّق إعلاناً",
+  "req_c3_filter_chimney_text": "دخان يتصاعد من مدخنة المصنع.",
+  "req_c3_filter_chimney_a": "ركّب مرشحات جديدة",
+  "req_c3_filter_chimney_b": "أضف ورديات إضافية",
+  "req_c3_night_match_text": "المشجعون يملؤون الملعب لمباراة ليلية.",
+  "req_c3_night_match_a": "بِع تذاكر أكثر",
+  "req_c3_night_match_b": "مقاعد مجانية للأطفال",
+  "req_c3_weekend_sale_text": "المجمّع التجاري يخطط لتخفيضات نهاية الأسبوع.",
+  "req_c3_weekend_sale_a": "شارك في التخفيضات",
+  "req_c3_weekend_sale_b": "أبقِ الأسعار",
+  "req_c3_tour_group_text": "فوج سياحي كبير يحتاج غرفاً في الفندق.",
+  "req_c3_tour_group_a": "افتح كل الغرف",
+  "req_c3_tour_group_b": "حافظ على هدوء الليل",
+  "req_c3_tower_lift_text": "مصعد البرج يتوقف عند الظهر.",
+  "req_c3_tower_lift_a": "استدعِ فريق الصيانة",
+  "req_c3_tower_lift_b": "استخدموا الدرج",
+  "req_c3_new_lab_text": "الجامعة تطلب مختبراً جديداً.",
+  "req_c3_new_lab_a": "موّل المختبر",
+  "req_c3_new_lab_b": "ليس هذا العام",
+  "req_c3_student_beds_text": "الطلاب يحتاجون سكناً قرب الحرم الجامعي.",
+  "req_c3_student_beds_a": "حوّل البيوت القديمة",
+  "req_c3_student_beds_b": "دعهم يتنقّلون",
+  "req_c3_campus_fair_text": "الطلاب يخططون لمعرض شارع قرب الجامعة.",
+  "req_c3_campus_fair_a": "أغلق الشارع",
+  "req_c3_campus_fair_b": "بِع أماكن البسطات",
+  "req_c3_hydrants_text": "رجال الإطفاء وجدوا صنابير حريق صدئة في الشوارع القديمة.",
+  "req_c3_hydrants_a": "استبدل الصنابير",
+  "req_c3_hydrants_b": "افحصها لاحقاً",
+  "req_c3_school_drill_text": "المدرسة تريد تدريب إخلاء مع شاحنة إطفاء حقيقية.",
+  "req_c3_school_drill_a": "ادعُ شاحنة الإطفاء",
+  "req_c3_school_drill_b": "تدرّب بالصفّارات",
+  "req_c3_old_wiring_text": "أسلاك قديمة تطقطق في أقدم شارع.",
+  "req_c3_old_wiring_a": "أعد تمديد الأسلاك",
+  "req_c3_old_wiring_b": "علّق تحذيراً",
+  "req_c3_dry_lawn_text": "عشب الحديقة جاف كالقشّ.",
+  "req_c3_dry_lawn_a": "اسقِ المروج",
+  "req_c3_dry_lawn_b": "قصّه وبِع التبن",
+  "req_c3_grill_spots_text": "العائلات تريد الشواء في الحديقة.",
+  "req_c3_grill_spots_a": "اسمح بمواقد الشواء",
+  "req_c3_grill_spots_b": "لا نار مكشوفة",
+  "req_c3_brass_band_text": "فرقة الشرطة الموسيقية تريد المسير في الشارع الكبير.",
+  "req_c3_brass_band_a": "أغلق الشارع",
+  "req_c3_brass_band_b": "اعزف في الساحة",
+  "req_c3_rush_hour_text": "ازدحام ساعة الذروة يخنق الشارع كل مساء.",
+  "req_c3_rush_hour_a": "ركّب إشارات مرور",
+  "req_c3_rush_hour_b": "وظّف شرطي مرور",
+  "req_c3_peak_power_text": "استهلاك الكهرباء في المدينة يبلغ ذروة جديدة.",
+  "req_c3_peak_power_a": "خفّف إنارة الشوارع",
+  "req_c3_peak_power_b": "اشترِ كهرباء إضافية",
+  "req_c3_water_pumps_text": "ضغط المياه ينخفض في الطوابق العليا.",
+  "req_c3_water_pumps_a": "ركّب مضخّات",
+  "req_c3_water_pumps_b": "قنّن الماء ليلاً",
+  "req_c3_shelter_shelves_text": "ملجأ الطوارئ ينقصه الأغطية والمصابيح.",
+  "req_c3_shelter_shelves_a": "املأ الرفوف",
+  "req_c3_shelter_shelves_b": "اطلب التبرعات",
+  "req_c3_roof_gardens_text": "السكان يحلمون بحدائق على الأسطح.",
+  "req_c3_roof_gardens_a": "موّل حدائق الأسطح",
+  "req_c3_roof_gardens_b": "أجّر الأسطح للمحلات",
+  "req_c3_extra_truck_text": "قائد الإطفاء يريد شاحنة إضافية قبل موسم الجفاف.",
+  "req_c3_extra_truck_a": "اشترِ الشاحنة",
+  "req_c3_extra_truck_b": "انتظر موسماً",
+  "req_c3_old_quarter_text": "الحيّ القديم والأبراج الجديدة يطلبان المال.",
+  "req_c3_old_quarter_a": "رمّم الحيّ القديم",
+  "req_c3_old_quarter_b": "وسّع الأبراج",
+  "reqTitle": "جار يطلب منك",
+  "reqEffectCoins": "+{n} عملة",
+  "reqEffectGems": "+{n} جوهرة",
+  "reqEffectMood": "الرضا +{n}",
+  "reqEffectBoost": "الدخل {pct} لمدة {min} دقيقة",
+  "reqCostCoins": "يكلّف {n} عملة",
+  "reqMarker": "جار يريد التحدث",
+  "levelGateNeeds": "ابنِ {n} أخرى في القرية",
+  "incident_fire": "حريق",
+  "incident_leak": "تسرّب ماء",
+  "incident_blackout": "انقطاع كهرباء",
+  "incident_sickness": "مرضى في الحي",
+  "crew_general": "فريق",
+  "crew_fire": "فريق إطفاء",
+  "crew_repair": "فريق صيانة",
+  "crew_medical": "فريق طبي",
+  "emgIncident": "{kind}: أرسل فريقاً",
+  "emgCrewsBusy": "كل الفرق مشغولة",
+  "emgSendCrew": "أرسل فريقاً",
+  "emgIncidentLost": "لم يُوقَف: {kind} ‎-{coins}",
+  "emgIncidentSaved": "تمت المعالجة: {kind} ‎+{coins}",
+  "finaleWave": "الموجة {n}/{total}",
+  "finalePrep": "استعدّ: اختر {n} من 4 ({picked}/{n})",
+  "finalePickParcel": "المس مبنى",
+  "finaleOptBarrier": "حواجز",
+  "finaleOptGenerator": "مولّد",
+  "finaleOptCrew": "فريق",
+  "finaleOptShelter": "ملجأ",
+  "finaleDescBarrier": "مبنى وجيرانه: الضربات هناك تسبّب ضرراً خفيفاً فقط.",
+  "finaleDescGenerator": "مبنى واحد آمن: لا شيء يصيبه.",
+  "finaleDescCrew": "فريق إضافي طوال الموجات.",
+  "finaleDescShelter": "السكان في أمان: نصف خسارة الرضا وإصلاح أسرع.",
+  "finaleDescDefault": "اختر استعدادين ثم اضغط جاهز.",
+  "finaleReady": "جاهز",
+  "finaleResultTitle": "انتهت الكارثة",
+  "finaleResultSaved": "تم إيقاف {saved} من {total} ضربة",
+  "finaleResultReward": "المكافأة: {coins}",
+  "finaleResultOk": "متابعة",
+  "finaleStars": "{n} نجوم",
+  "councilBranch_economy": "الاقتصاد",
+  "councilBranch_building": "البناء",
+  "councilBranch_services": "الخدمات",
+  "councilBranch_crisis": "الطوارئ",
+  "councilBranch_people": "الناس",
+  "councilBranch_legacy": "الإرث",
+  "councilNode_eco_income_1_name": "أيام السوق",
+  "councilNode_eco_income_1_desc": "الدخل +{v}% مع كل مستوى.",
+  "@councilNode_eco_income_1_desc": {
+    "placeholders": {
+      "v": {
+        "type": "String"
+      }
+    }
+  },
+  "councilNode_eco_income_2_name": "معرض التجارة",
+  "councilNode_eco_income_2_desc": "الدخل +{v}% مع كل مستوى.",
+  "@councilNode_eco_income_2_desc": {
+    "placeholders": {
+      "v": {
+        "type": "String"
+      }
+    }
+  },
+  "councilNode_eco_income_3_name": "الدفتر الذهبي",
+  "councilNode_eco_income_3_desc": "الدخل +{v}% مع كل مستوى.",
+  "@councilNode_eco_income_3_desc": {
+    "placeholders": {
+      "v": {
+        "type": "String"
+      }
+    }
+  },
+  "councilNode_eco_offline_name": "المناوبة الليلية",
+  "councilNode_eco_offline_desc": "تستمر أرباح غيابك {v} ساعة إضافية مع كل مستوى.",
+  "@councilNode_eco_offline_desc": {
+    "placeholders": {
+      "v": {
+        "type": "String"
+      }
+    }
+  },
+  "councilNode_eco_collect_name": "حصّالة البقشيش",
+  "councilNode_eco_collect_desc": "كل فقاعة تجمعها تدفع +{v}% مع كل مستوى.",
+  "@councilNode_eco_collect_desc": {
+    "placeholders": {
+      "v": {
+        "type": "String"
+      }
+    }
+  },
+  "councilNode_eco_start_name": "رأس المال الأول",
+  "councilNode_eco_start_desc": "كل مدينة جديدة تبدأ بعملات أكثر بنسبة {v}% مع كل مستوى.",
+  "@councilNode_eco_start_desc": {
+    "placeholders": {
+      "v": {
+        "type": "String"
+      }
+    }
+  },
+  "councilNode_bld_discount_1_name": "طوب بالجملة",
+  "councilNode_bld_discount_1_desc": "تكلفة المباني الجديدة أقل بنسبة {v}% مع كل مستوى.",
+  "@councilNode_bld_discount_1_desc": {
+    "placeholders": {
+      "v": {
+        "type": "String"
+      }
+    }
+  },
+  "councilNode_bld_discount_2_name": "بنّاؤون ودودون",
+  "councilNode_bld_discount_2_desc": "تكلفة المباني الجديدة أقل بنسبة {v}% مع كل مستوى.",
+  "@councilNode_bld_discount_2_desc": {
+    "placeholders": {
+      "v": {
+        "type": "String"
+      }
+    }
+  },
+  "councilNode_bld_adjacency_1_name": "جيران طيبون",
+  "councilNode_bld_adjacency_1_desc": "فائدة الجيران الجيدين أكبر بنسبة {v}% مع كل مستوى.",
+  "@councilNode_bld_adjacency_1_desc": {
+    "placeholders": {
+      "v": {
+        "type": "String"
+      }
+    }
+  },
+  "councilNode_bld_adjacency_2_name": "شوارع الحدائق",
+  "councilNode_bld_adjacency_2_desc": "فائدة الجيران الجيدين أكبر بنسبة {v}% مع كل مستوى.",
+  "@councilNode_bld_adjacency_2_desc": {
+    "placeholders": {
+      "v": {
+        "type": "String"
+      }
+    }
+  },
+  "councilNode_bld_upgrade_name": "قروض التجديد",
+  "councilNode_bld_upgrade_desc": "تكلفة الترقيات أقل بنسبة {v}% مع كل مستوى.",
+  "@councilNode_bld_upgrade_desc": {
+    "placeholders": {
+      "v": {
+        "type": "String"
+      }
+    }
+  },
+  "councilNode_bld_relocate_name": "يوم الانتقال",
+  "councilNode_bld_relocate_desc": "نقل مبنى مجانًا {v} مرة يوميًا مع كل مستوى.",
+  "@councilNode_bld_relocate_desc": {
+    "placeholders": {
+      "v": {
+        "type": "String"
+      }
+    }
+  },
+  "councilNode_svc_range_1_name": "أنابيب أطول",
+  "councilNode_svc_range_1_desc": "كل خدمة تغطي {v}% أكثر مع كل مستوى.",
+  "@councilNode_svc_range_1_desc": {
+    "placeholders": {
+      "v": {
+        "type": "String"
+      }
+    }
+  },
+  "councilNode_svc_range_2_name": "شبكة واسعة",
+  "councilNode_svc_range_2_desc": "كل خدمة تغطي {v}% أكثر مع كل مستوى.",
+  "@councilNode_svc_range_2_desc": {
+    "placeholders": {
+      "v": {
+        "type": "String"
+      }
+    }
+  },
+  "councilNode_svc_upkeep_name": "صيانة مقتصدة",
+  "councilNode_svc_upkeep_desc": "صيانة الخدمات أرخص بنسبة {v}% مع كل مستوى.",
+  "@councilNode_svc_upkeep_desc": {
+    "placeholders": {
+      "v": {
+        "type": "String"
+      }
+    }
+  },
+  "councilNode_svc_transport_name": "مسارات سريعة",
+  "councilNode_svc_transport_desc": "تخفّ الازدحامات المرورية بنسبة {v}% مع كل مستوى.",
+  "@councilNode_svc_transport_desc": {
+    "placeholders": {
+      "v": {
+        "type": "String"
+      }
+    }
+  },
+  "councilNode_svc_districts_name": "مكاتب الأحياء",
+  "councilNode_svc_districts_desc": "مقعد إضافي لمدير حيّ مع كل مستوى.",
+  "@councilNode_svc_districts_desc": {
+    "placeholders": {
+      "v": {
+        "type": "String"
+      }
+    }
+  },
+  "councilNode_svc_managers_name": "مديرون محنّكون",
+  "councilNode_svc_managers_desc": "يمنح المديرون {v}% أكثر مع كل مستوى.",
+  "@councilNode_svc_managers_desc": {
+    "placeholders": {
+      "v": {
+        "type": "String"
+      }
+    }
+  },
+  "councilNode_cr_warning_name": "صافرات مبكرة",
+  "councilNode_cr_warning_desc": "يطول إنذار الكوارث {v} ثوانٍ مع كل مستوى.",
+  "@councilNode_cr_warning_desc": {
+    "placeholders": {
+      "v": {
+        "type": "String"
+      }
+    }
+  },
+  "councilNode_cr_damage_1_name": "مصاريع العواصف",
+  "councilNode_cr_damage_1_desc": "تقلّ أضرار الكوارث بنسبة {v}% مع كل مستوى.",
+  "@councilNode_cr_damage_1_desc": {
+    "placeholders": {
+      "v": {
+        "type": "String"
+      }
+    }
+  },
+  "councilNode_cr_damage_2_name": "أسقف مقوّاة",
+  "councilNode_cr_damage_2_desc": "تقلّ أضرار الكوارث بنسبة {v}% مع كل مستوى.",
+  "@councilNode_cr_damage_2_desc": {
+    "placeholders": {
+      "v": {
+        "type": "String"
+      }
+    }
+  },
+  "councilNode_cr_crews_name": "فِرق سريعة",
+  "councilNode_cr_crews_desc": "تتحرك الفرق وتعمل أسرع بنسبة {v}% مع كل مستوى.",
+  "@councilNode_cr_crews_desc": {
+    "placeholders": {
+      "v": {
+        "type": "String"
+      }
+    }
+  },
+  "councilNode_cr_free_fix_name": "استجابة فورية",
+  "councilNode_cr_free_fix_desc": "إصلاح {v} حادث فورًا كل يوم مع كل مستوى.",
+  "@councilNode_cr_free_fix_desc": {
+    "placeholders": {
+      "v": {
+        "type": "String"
+      }
+    }
+  },
+  "councilNode_cr_recovery_name": "تعافٍ سريع",
+  "councilNode_cr_recovery_desc": "تتعافى المباني المتضررة أسرع بنسبة {v}% مع كل مستوى.",
+  "@councilNode_cr_recovery_desc": {
+    "placeholders": {
+      "v": {
+        "type": "String"
+      }
+    }
+  },
+  "councilNode_ppl_requests_name": "الباب المفتوح",
+  "councilNode_ppl_requests_desc": "هدايا شكر الجيران أكبر بنسبة {v}% مع كل مستوى.",
+  "@councilNode_ppl_requests_desc": {
+    "placeholders": {
+      "v": {
+        "type": "String"
+      }
+    }
+  },
+  "councilNode_ppl_patience_name": "آذان صاغية",
+  "councilNode_ppl_patience_desc": "يزورك الجيران أبكر بنسبة {v}% مع كل مستوى.",
+  "@councilNode_ppl_patience_desc": {
+    "placeholders": {
+      "v": {
+        "type": "String"
+      }
+    }
+  },
+  "councilNode_ppl_satisfaction_name": "روح المهرجان",
+  "councilNode_ppl_satisfaction_desc": "رضا السكان +{v}% مع كل مستوى.",
+  "@councilNode_ppl_satisfaction_desc": {
+    "placeholders": {
+      "v": {
+        "type": "String"
+      }
+    }
+  },
+  "councilNode_ppl_decor_name": "أحواض الزهور",
+  "councilNode_ppl_decor_desc": "{v} مكانان إضافيان للزينة مع كل مستوى.",
+  "@councilNode_ppl_decor_desc": {
+    "placeholders": {
+      "v": {
+        "type": "String"
+      }
+    }
+  },
+  "councilNode_ppl_region_name": "مدن شقيقة",
+  "councilNode_ppl_region_desc": "مكافأة دخل الإقليم أكبر بنسبة {v}% مع كل مستوى.",
+  "@councilNode_ppl_region_desc": {
+    "placeholders": {
+      "v": {
+        "type": "String"
+      }
+    }
+  },
+  "councilNode_ppl_challenge_name": "حماس يومي",
+  "councilNode_ppl_challenge_desc": "مكافآت التحديات +{v}% مع كل مستوى.",
+  "@councilNode_ppl_challenge_desc": {
+    "placeholders": {
+      "v": {
+        "type": "String"
+      }
+    }
+  },
+  "councilNode_leg_stars_name": "سجل المدينة",
+  "councilNode_leg_stars_desc": "نجوم الولاية المنتهية +{v}% مع كل مستوى.",
+  "@councilNode_leg_stars_desc": {
+    "placeholders": {
+      "v": {
+        "type": "String"
+      }
+    }
+  },
+  "councilNode_leg_charter_name": "ميثاق التأسيس",
+  "councilNode_leg_charter_desc": "خانة ميثاق إضافية مع كل مستوى.",
+  "@councilNode_leg_charter_desc": {
+    "placeholders": {
+      "v": {
+        "type": "String"
+      }
+    }
+  },
+  "councilNode_leg_landmark_name": "كبير البنّائين",
+  "councilNode_leg_landmark_desc": "المعالم أرخص بنسبة {v}% مع كل مستوى.",
+  "@councilNode_leg_landmark_desc": {
+    "placeholders": {
+      "v": {
+        "type": "String"
+      }
+    }
+  },
+  "councilTitle": "مجلس المدينة",
+  "councilStarsAvailable": "{n} نجمة للإنفاق",
+  "@councilStarsAvailable": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "councilStarsHint": "اكسب النجوم بإنهاء المدن وتحقيق أهدافها.",
+  "councilLevel": "المستوى {n} من {max}",
+  "@councilLevel": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      },
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "councilBuy": "اشترِ",
+  "councilMaxed": "اكتمل",
+  "councilGift": "هدية من ترقياتك القديمة",
+  "councilLockedPrereq": "يتطلب {name} بالمستوى {n}",
+  "@councilLockedPrereq": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "councilLockedTerm": "يتطلب {n} ولايات منتهية",
+  "@councilLockedTerm": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "councilLockedLater": "يُفتح في تحديث لاحق",
+  "councilNeedStars": "ينقصك {n} نجمة",
+  "@councilNeedStars": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "councilBoughtToast": "أصبح «{name}» بالمستوى {n}",
+  "@councilBoughtToast": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "councilRespec": "استرجاع نجومي",
+  "councilRespecAsk": "استرجاع {n} نجمة وإعادة مشترياتك؟ المستويات المجانية من حفظك القديم تبقى.",
+  "@councilRespecAsk": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "councilRespecYes": "استرجاع",
+  "councilRespecNo": "إبقاء",
+  "councilRespecDone": "تم استرجاع {n} نجمة",
+  "@councilRespecDone": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "councilNothingToRefund": "لا شيء لاسترجاعه بعد",
+  "hubTabRegion": "الإقليم",
+  "regionTitle": "الإقليم",
+  "regionStarsTotal": "{n} من {max} نجمة",
+  "@regionStarsTotal": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      },
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "regionIncomeBonus": "زيادة الدخل {pct}% في كل مدينة",
+  "@regionIncomeBonus": {
+    "placeholders": {
+      "pct": {
+        "type": "String"
+      }
+    }
+  },
+  "regionCity_village_name": "القرية",
+  "regionCity_town_name": "البلدة",
+  "regionCity_city_name": "المدينة",
+  "regionCity_harbor_name": "الميناء",
+  "regionCity_green_city_name": "الوادي الأخضر",
+  "regionMastery_village_finale_3": "احصل على 3 نجوم في الفيضان",
+  "regionMastery_town_finale_3": "احصل على 3 نجوم في العاصفة",
+  "regionMastery_city_no_factory_beside_home": "لا مصنع بجوار منزل",
+  "regionMastery_harbor_contracts_on_time": "سلّم كل عقد في موعده",
+  "regionMastery_green_city_carbon_neutral": "أنهِ برصيد كربون نظيف",
+  "regionStarFinish": "أنهِ المدينة",
+  "regionStarGoals": "حقّق كل أهداف المدينة",
+  "regionStarMastery": "الإتقان",
+  "regionUnlockNeeds": "ينقصك {n} نجمة",
+  "@regionUnlockNeeds": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "regionNeedsPrev": "أنهِ المدينة التي قبلها أولًا",
+  "regionComingSoon": "قريبًا",
+  "regionHere": "أنت هنا",
+  "regionFinished": "منجزة",
+  "regionLocked": "مقفلة",
+  "regionMilestonesTitle": "مكافآت الإقليم",
+  "regionMilestoneStars": "{n} نجمة",
+  "@regionMilestoneStars": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "regionMilestoneGems": "{n} جوهرة",
+  "@regionMilestoneGems": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "regionClaim": "استلم",
+  "regionClaimed": "تم الاستلام",
+  "regionClaimToast": "حصلت على {n} جوهرة",
+  "@regionClaimToast": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "regionStarsToast": "حصلت مدينتك على {n} نجمة جديدة",
+  "@regionStarsToast": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "decor_tree_pack_name": "حزمة أشجار",
+  "decor_fountain_name": "نافورة",
+  "decor_flag_pack_name": "حزمة أعلام",
+  "decor_garden_arch_name": "قوس الحديقة",
+  "decor_golden_statue_name": "تمثال ذهبي",
+  "cityDisasterSurvived": "{state} (نجت المدينة من {n})",
+  "@cityDisasterSurvived": {
+    "placeholders": {
+      "state": {
+        "type": "String"
+      },
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "councilRowSemantics": "ترقية المجلس {name}، المستوى {n} من {max}",
+  "@councilRowSemantics": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "n": {
+        "type": "int"
+      },
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "autoCollectActivateShort": "افتح",
+  "offlineGateText": "لا يوجد اتصال بالإنترنت. اتصل لتكمل بناء مدينتك.",
+  "offlineGateRetry": "إعادة المحاولة",
+  "hubTabChallenges": "التحديات",
+  "hubTabLandmarks": "المعالم",
+  "challengeTitle": "تحديات اليوم",
+  "challengeStreak": "السلسلة: {n} أيام",
+  "@challengeStreak": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "challengeStreakHint": "أنجز الثلاثة كل يوم. مكافأة عند 3 و7 أيام متتالية.",
+  "challengeClaim": "استلم",
+  "challengeClaimed": "تم الاستلام",
+  "challengeDoubleAd": "ضاعفها: {reward}",
+  "@challengeDoubleAd": {
+    "placeholders": {
+      "reward": {
+        "type": "String"
+      }
+    }
+  },
+  "challengeRewardGems": "{n, plural, =1{جوهرة} =2{جوهرتان} few{{n} جواهر} other{{n} جوهرة}}",
+  "@challengeRewardGems": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "challengeRewardCoinHours": "{n, plural, =1{دخل ساعة} =2{دخل ساعتين} few{دخل {n} ساعات} other{دخل {n} ساعة}}",
+  "@challengeRewardCoinHours": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "challengeRewardDecor": "زينة: {name}",
+  "@challengeRewardDecor": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "challengeStreakBonus": "مكافأة السلسلة: {reward}",
+  "@challengeStreakBonus": {
+    "placeholders": {
+      "reward": {
+        "type": "String"
+      }
+    }
+  },
+  "challengeProgress": "{a} / {b}",
+  "@challengeProgress": {
+    "placeholders": {
+      "a": {
+        "type": "String"
+      },
+      "b": {
+        "type": "String"
+      }
+    }
+  },
+  "challengeChip": "يومي: {text}",
+  "@challengeChip": {
+    "placeholders": {
+      "text": {
+        "type": "String"
+      }
+    }
+  },
+  "challengeNone": "تصل تحديات جديدة غدًا.",
+  "challengeDaily_collect_bubbles": "اجمع {n} فقاعة",
+  "@challengeDaily_collect_bubbles": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "challengeDaily_play_minutes": "العب {n} دقيقة",
+  "@challengeDaily_play_minutes": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "challengeDaily_finish_quests": "أنجز {n} أهداف",
+  "@challengeDaily_finish_quests": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "challengeDaily_upgrade_buildings": "رقِّ المباني {n} مرات",
+  "@challengeDaily_upgrade_buildings": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "challengeDaily_place_buildings": "ابنِ {n} مباني جديدة",
+  "@challengeDaily_place_buildings": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "challengeDaily_good_adjacency": "ضع {n} مباني بجوار جيران مناسبين",
+  "@challengeDaily_good_adjacency": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "challengeDaily_move_buildings": "انقل {n} مباني إلى مكان أفضل",
+  "@challengeDaily_move_buildings": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "challengeDaily_answer_requests": "أجب عن {n} طلبات من السكان",
+  "@challengeDaily_answer_requests": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "challengeDaily_reach_satisfaction": "بلّغ الرضا {n}",
+  "@challengeDaily_reach_satisfaction": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "challengeDaily_happy_streak": "اتخذ {n} قرارات حكيمة في طلبات السكان",
+  "@challengeDaily_happy_streak": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "challengeDaily_fix_incidents": "عالج {n} حوادث بفرقك",
+  "@challengeDaily_fix_incidents": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "challengeDaily_dispatch_crews": "أرسل الفرق {n} مرات",
+  "@challengeDaily_dispatch_crews": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "challengeDaily_clear_alerts": "أزل {n} تنبيهات من المدينة",
+  "@challengeDaily_clear_alerts": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "challengeDaily_earn_coin_hours": "اكسب دخل {n} ساعات",
+  "@challengeDaily_earn_coin_hours": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "challengeDaily_build_services": "ابنِ {n} مباني خدمات",
+  "@challengeDaily_build_services": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "challengeWeeklyTitle": "سباق الأسبوع",
+  "challengeWeekly_small_village": "أسبوع القرية الصغيرة",
+  "challengeWeekly_no_factories": "أسبوع الهواء النقي",
+  "challengeWeekly_tight_budget": "أسبوع الميزانية الضيقة",
+  "challengeWeekly_rainy_week": "أسبوع المطر",
+  "challengeWeekly_services_first": "الخدمات أولاً",
+  "challengeWeekly_neighbors_matter": "أسبوع الجيران الطيبين",
+  "challengeWeekly_hill_town": "أسبوع مدينة التلال",
+  "challengeWeekly_market_town": "أسبوع مدينة السوق",
+  "challengeSprintGoal_population": "انمُ إلى {n} ساكنًا",
+  "@challengeSprintGoal_population": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      }
+    }
+  },
+  "challengeSprintGoal_happiness": "ارفع الرضا إلى {n}",
+  "@challengeSprintGoal_happiness": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      }
+    }
+  },
+  "challengeSprintGoal_income_per_sec": "بلّغ الدخل {n} عملة في الثانية",
+  "@challengeSprintGoal_income_per_sec": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      }
+    }
+  },
+  "challengeSprintGoal_service_coverage_pct": "ارفع تغطية الخدمات إلى {n}%",
+  "@challengeSprintGoal_service_coverage_pct": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      }
+    }
+  },
+  "challengeSprintGoal_good_adjacency_count": "اجعل {n} مباني بجيران مناسبين",
+  "@challengeSprintGoal_good_adjacency_count": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      }
+    }
+  },
+  "challengeSprintIdle": "حقق هدف الأسبوع خلال {m} دقائق من اللعب. يُحدَّد الهدف عند البدء.",
+  "@challengeSprintIdle": {
+    "placeholders": {
+      "m": {
+        "type": "int"
+      }
+    }
+  },
+  "challengeSprintStart": "ابدأ السباق",
+  "challengeSprintTimeLeft": "الوقت المتبقي {t}",
+  "@challengeSprintTimeLeft": {
+    "placeholders": {
+      "t": {
+        "type": "String"
+      }
+    }
+  },
+  "challengeSprintWon": "فزت بالسباق: {n} من 3 نجوم!",
+  "@challengeSprintWon": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "challengeSprintLost": "انتهى الوقت. حاول مجددًا.",
+  "challengeSprintBest": "الأفضل هذا الأسبوع: {n} من 3 نجوم",
+  "@challengeSprintBest": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "challengeSprintOk": "حسنًا",
+  "challengeDecorTitle": "مجموعة الزينة",
+  "challengeDecorEmpty": "افز بسباقات الأسبوع لتجمع الزينة.",
+  "decor_oak_grove_name": "بستان السنديان",
+  "decor_rose_garden_name": "حديقة الورود",
+  "decor_lantern_row_name": "صف الفوانيس",
+  "decor_pond_name": "بركة",
+  "decor_clock_post_name": "عمود الساعة",
+  "decor_kite_flags_name": "أعلام الطائرات الورقية",
+  "decor_bandstand_name": "منصة الموسيقى",
+  "decor_bench_set_name": "مقاعد الحديقة",
+  "landmark_town_clock_tower_name": "برج الساعة",
+  "landmark_town_clock_tower_aura": "السكان في كل مكان أسعد قليلًا.",
+  "landmark_grand_fountain_name": "النافورة الكبرى",
+  "landmark_grand_fountain_aura": "الإجابات الجيدة عن الطلبات تدفع أكثر.",
+  "landmark_lighthouse_name": "المنارة",
+  "landmark_lighthouse_aura": "كل تحذير من كارثة يصل أبكر.",
+  "landmark_old_library_name": "المكتبة القديمة",
+  "landmark_old_library_aura": "ترقيات أرخص ومكافآت تحديات أكبر.",
+  "landmark_botanical_garden_name": "الحديقة النباتية",
+  "landmark_botanical_garden_aura": "سكان أسعد وتعافٍ أسرع بعد الكارثة.",
+  "landmark_observatory_name": "المرصد",
+  "landmark_observatory_aura": "تحصيل أكبر وأرباح أطول أثناء غيابك.",
+  "landmark_central_station_name": "المحطة المركزية",
+  "landmark_central_station_aura": "حركة مرور أسلس ودخل أكبر.",
+  "landmark_science_museum_name": "متحف العلوم",
+  "landmark_science_museum_aura": "المباني الجديدة أرخص.",
+  "landmark_sky_bridge_name": "الجسر المعلّق",
+  "landmark_sky_bridge_aura": "الخدمات تصل أبعد.",
+  "landmark_solar_tower_name": "البرج الشمسي",
+  "landmark_solar_tower_aura": "صيانة أقل ودخل أكبر.",
+  "landmark_harbor_monument_name": "نصب الميناء",
+  "landmark_harbor_monument_aura": "دخل أكبر في كل مدينة.",
+  "landmark_wind_garden_name": "حديقة الرياح",
+  "landmark_wind_garden_aura": "الكوارث تسبب ضررًا أقل.",
+  "landmark_grand_market_hall_name": "قاعة السوق الكبرى",
+  "landmark_grand_market_hall_aura": "المدن المكتملة تدفع للإقليم أكثر.",
+  "landmark_mayors_hall_name": "قاعة العمدة",
+  "landmark_mayors_hall_aura": "الفرق تعمل أسرع والطلبات تدفع أكثر.",
+  "landmark_star_plaza_name": "ساحة النجوم",
+  "landmark_star_plaza_aura": "كل ولاية جديدة تكسب نجومًا إضافية.",
+  "landmark_eternal_arch_name": "القوس الخالد",
+  "landmark_eternal_arch_aura": "الجيران الجيدون يُحسبون أكثر والمعالم أرخص.",
+  "landmarksTitle": "المعالم",
+  "landmarksIntro": "مبانٍ عظيمة للإقليم كله. تعمل مكافأتها في كل مدينة وتبقى عبر الولايات الجديدة.",
+  "landmarkStage": "المرحلة {n} من {m}",
+  "@landmarkStage": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      },
+      "m": {
+        "type": "int"
+      }
+    }
+  },
+  "landmarkBuilding": "قيد البناء، المتبقي {t}",
+  "@landmarkBuilding": {
+    "placeholders": {
+      "t": {
+        "type": "String"
+      }
+    }
+  },
+  "landmarkLockedStars": "يحتاج {n} نجوم",
+  "@landmarkLockedStars": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "landmarkStart": "ابنِ المرحلة {n}",
+  "@landmarkStart": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "landmarkCostCoins": "{coins} عملة",
+  "@landmarkCostCoins": {
+    "placeholders": {
+      "coins": {
+        "type": "String"
+      }
+    }
+  },
+  "landmarkCostBoth": "{coins} عملة + {gems} جوهرة",
+  "@landmarkCostBoth": {
+    "placeholders": {
+      "coins": {
+        "type": "String"
+      },
+      "gems": {
+        "type": "int"
+      }
+    }
+  },
+  "landmarkBuildTime": "يستغرق {t} من اللعب",
+  "@landmarkBuildTime": {
+    "placeholders": {
+      "t": {
+        "type": "String"
+      }
+    }
+  },
+  "landmarkComplete": "مكتمل",
+  "landmarkSpeedGems": "أنهِ الآن: {n} جوهرة",
+  "@landmarkSpeedGems": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "landmarkSpeedAd": "اختصر {m} دقائق",
+  "@landmarkSpeedAd": {
+    "placeholders": {
+      "m": {
+        "type": "int"
+      }
+    }
+  },
+  "landmarkNeedGems": "الجواهر غير كافية",
+  "landmarkBusy": "مشروعان في وقت واحد. أنهِ أحدهما أولًا.",
+  "landmarkStageToast": "{name}: انتهت المرحلة {n}!",
+  "@landmarkStageToast": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "landmarkCompleteToast": "{name} اكتمل!",
+  "@landmarkCompleteToast": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "landmarkRegionStrip": "معالم الإقليم",
+  "landmarkRegionNone": "لا يوجد معلم بعد. ابنِ واحدًا من تبويب المعالم.",
+  "newTermCardTitle": "فترة جديدة",
+  "newTermCardLocked": "أنهِ كل المدن لتفتح فترة جديدة.",
+  "newTermCardReady": "أنهيت كل المدن. ابدأ فترة جديدة واحتفظ بما كسبته.",
+  "newTermCardTerms": "الفترات المنجزة: {n}، دخل دائم {pct}",
+  "newTermOpen": "خطّط للفترة الجديدة",
+  "newTermTitle": "فترة جديدة",
+  "newTermKeepsTitle": "تحتفظ بـ",
+  "newTermKeepsBody": "مستويات المجلس والنجوم والجواهر والزينة والمعالم والإنجازات وسجلّك.",
+  "newTermResetsTitle": "يبدأ من جديد",
+  "newTermResetsBody": "العملات والمدن ومبانيها والمهام والسجلات.",
+  "newTermStars": "هذه الفترة تُضيف {stars} نجمة ({region} من المدن و{bonus} لإتمامها).",
+  "newTermPermanent": "الدخل الدائم: {before} الآن، و{after} بعد هذه الفترة.",
+  "newTermCharterTitle": "اختر شروطًا (اختياري)",
+  "newTermCharterHint": "الشروط الأصعب تمنح نجومًا أكثر في نهاية الفترة.",
+  "newTermCharterSlots": "الشروط: {used} من {max}",
+  "newTermCharterReward": "نجوم إضافية: {pct}",
+  "newTermCharterRewardChip": "{pct}",
+  "newTermConflict": "لا يمكن جمعه مع شرط آخر مختار.",
+  "newTermFull": "كل خانات الشروط مستخدمة.",
+  "newTermStart": "ابدأ الفترة الجديدة",
+  "newTermCancel": "ليس الآن",
+  "newTermConfirmTitle": "أنبدأ من جديد؟",
+  "newTermConfirmBody": "ستُعاد مدنك وعملاتك. ما تحتفظ به يبقى. لا يمكن التراجع.",
+  "newTermStartedToast": "بدأت فترة جديدة. أُضيفت {stars} نجمة.",
+  "charter_scarce_water_name": "ندرة المياه",
+  "charter_scarce_water_desc": "محطات المياه تعطي أقل بـ {pct}%.",
+  "charter_fewer_plots_name": "أراضٍ أقل",
+  "charter_fewer_plots_desc": "الأرض أغلى بـ {pct}%.",
+  "charter_more_incidents_name": "حوادث أكثر",
+  "charter_more_incidents_desc": "الحوادث تظهر أسرع بـ {pct}%.",
+  "charter_stormy_season_name": "موسم عواصف",
+  "charter_stormy_season_desc": "الكوارث أشد بـ {pct}%.",
+  "charter_pricey_materials_name": "مواد غالية",
+  "charter_pricey_materials_desc": "البناء أغلى بـ {pct}%.",
+  "charter_slow_economy_name": "اقتصاد بطيء",
+  "charter_slow_economy_desc": "الدخل أقل بـ {pct}%.",
+  "charter_picky_residents_name": "سكان متطلبون",
+  "charter_picky_residents_desc": "مكافأة الطلبات أقل بـ {pct}%.",
+  "charter_power_shortage_name": "نقص الكهرباء",
+  "charter_power_shortage_desc": "محطات الكهرباء تعطي أقل بـ {pct}%.",
+  "charter_tight_budget_name": "ميزانية ضيقة",
+  "charter_tight_budget_desc": "كل مدينة تبدأ بعملات أقل بـ {pct}%.",
+  "charter_slow_crews_name": "فرق بطيئة",
+  "charter_slow_crews_desc": "الفرق أبطأ بـ {pct}%.",
+  "charter_grumpy_city_name": "مدينة متذمرة",
+  "charter_grumpy_city_desc": "كل مدينة تبدأ أقل سعادة بـ {pct}%.",
+  "charter_no_helpers_name": "بلا مساعدين",
+  "charter_no_helpers_desc": "المديرون لا يزيدون الدخل.",
+  "charter_short_warning_name": "إنذار قصير",
+  "charter_short_warning_desc": "إنذار الكوارث أقصر بـ {pct}%.",
+  "charter_costly_upkeep_name": "صيانة مكلفة",
+  "charter_costly_upkeep_desc": "صيانة الخدمات أغلى بـ {pct}%.",
+  "districtMgrTitle": "مديرو الأحياء",
+  "districtMgrSeats": "المقاعد: {used} من {max}",
+  "districtMgrEffect": "المدير الجالس يزيد دخل متاجر حيّه {pct}% ويوسّع مدى خدماته {pct}%.",
+  "districtMgrEmptySeat": "فارغ. اضغط لتعيين مدير.",
+  "districtMgrPick": "عيّن مديرًا في {district}",
+  "districtMgrRemove": "أخلِ المقعد",
+  "districtMgrFull": "كل المقاعد مستخدمة. أخلِ أحدها أولًا.",
+  "districtMgrElsewhere": "يجلس في {district}",
+  "challengeDecorSpots": "أماكن الزينة: {used} من {max}. كل قطعة معروضة تزيد السعادة {pct}%.",
+  "challengeDecorHint": "اضغط قطعة لعرضها في مكان، واضغطها ثانية لإزالتها.",
+  "challengeDecorFull": "كل الأماكن مستخدمة. أزل قطعة أولًا.",
+  "finaleRetryBonusAd": "شاهد إعلانًا: أعد المحاولة بخيار تحضير إضافي {n}",
+  "finaleRetryBonusReady": "مكافأة الإعادة جاهزة: خيار تحضير إضافي {n} في المحاولة القادمة.",
+  "offlineDoubleReward": "شاهد إعلانًا: احصل على {amount} إضافية",
+  "mayorAch_builder_name": "البنّاء الماهر",
+  "mayorAch_builder_desc": "ابنِ {target} مبنى.",
+  "mayorAch_upgrader_name": "المطوّر",
+  "mayorAch_upgrader_desc": "طوّر المباني {target} مرة.",
+  "mayorAch_bubbles_name": "صائد الفقاعات",
+  "mayorAch_bubbles_desc": "المس {target} فقاعة نقود.",
+  "mayorAch_flawless_name": "إنقاذ بلا خدش",
+  "mayorAch_flawless_desc": "أنهِ {target} كارثة بثلاث نجوم.",
+  "mayorAch_survivor_name": "محارب العواصف",
+  "mayorAch_survivor_desc": "اجتز {target} كارثة.",
+  "mayorAch_founder_name": "مؤسس المدن",
+  "mayorAch_founder_desc": "أنهِ {target} مدن.",
+  "mayorAch_landmarks_name": "محب المعالم",
+  "mayorAch_landmarks_desc": "أكمل {target} معلماً.",
+  "mayorAch_habit_name": "عادة يومية",
+  "mayorAch_habit_desc": "حقق سلسلة تحديات {target} يوماً.",
+  "mayorAch_challenger_name": "المتحدّي",
+  "mayorAch_challenger_desc": "أنجز {target} تحدياً يومياً.",
+  "mayorAch_weekly_name": "بطل الأسبوع",
+  "mayorAch_weekly_desc": "أنجز {target} تحدياً أسبوعياً.",
+  "mayorAch_neighbours_name": "جيران طيبون",
+  "mayorAch_neighbours_desc": "اصنع {target} مكافأة جوار.",
+  "mayorAch_reelected_name": "أُعيد انتخابك",
+  "mayorAch_reelected_desc": "أتمم {target} ولايات.",
+  "mayorAch_happytown_name": "مدينة سعيدة",
+  "mayorAch_happytown_desc": "أبقِ الرضا مرتفعاً {target} دقيقة.",
+  "mayorAch_crowd_name": "حشد متنامٍ",
+  "mayorAch_crowd_desc": "بلغ عدد سكان {target}.",
+  "mayorAch_stars_name": "جامع النجوم",
+  "mayorAch_stars_desc": "اكسب {target} نجمة.",
+  "mayorAch_council_name": "صوت المجلس",
+  "mayorAch_council_desc": "اشترِ {target} مستوى من المجلس.",
+  "mayorAch_host_name": "مضيف أنيق",
+  "mayorAch_host_desc": "استقبل {target} ضيفاً مميزاً.",
+  "mayorAch_goldrush_name": "حمّى الذهب",
+  "mayorAch_goldrush_desc": "اجمع {target} فقاعة ذهبية.",
+  "mayorAch_combo_name": "سيد التتابع",
+  "mayorAch_combo_desc": "حقق تتابعاً قدره {target}.",
+  "mayorAch_dedicated_name": "عمدة مخلص",
+  "mayorAch_dedicated_desc": "العب {target} دقيقة.",
+  "mayorAch_regular_name": "زائر دائم",
+  "mayorAch_regular_desc": "العب في {target} يوماً مختلفاً.",
+  "mayorAch_neverMiss_name": "لا يفوتك يوم",
+  "mayorAch_neverMiss_desc": "بلغ سلسلة تقويم {target} يوماً.",
+  "mayorAch_keeper_name": "حارس التقويم",
+  "mayorAch_keeper_desc": "استلم {target} يوماً من التقويم.",
+  "mayorAch_welcome_name": "لجنة الاستقبال",
+  "mayorAch_welcome_desc": "رحّب بـ{target} زائراً للمدينة.",
+  "mayorAch_solver_name": "حلّال المشاكل",
+  "mayorAch_solver_desc": "احلل {target} مشكلة في المدينة.",
+  "mayorAch_districts_name": "رئيس الأحياء",
+  "mayorAch_districts_desc": "افتح {target} أحياء.",
+  "mayorAch_decorator_name": "المزخرِف",
+  "mayorAch_decorator_desc": "اعرض {target} قطعة ديكور.",
+  "mayorAch_beloved_name": "عمدة محبوب",
+  "mayorAch_beloved_desc": "بلغ {target} نقطة من الرضا.",
+  "mayorAch_homes_name": "البيت الحبيب",
+  "mayorAch_homes_desc": "أنهِ {target} مستوى بيوت.",
+  "mayorAch_money_name": "آلة النقود",
+  "mayorAch_money_desc": "بلغ دخلاً من {target} خانات في الثانية.",
+  "mayorAch_stone_name": "حجراً حجراً",
+  "mayorAch_stone_desc": "أنهِ {target} مرحلة من المعالم.",
+  "mayorAch_responder_name": "المستجيب الأول",
+  "mayorAch_responder_desc": "استدعِ مساعدة الطوارئ {target} مرة.",
+  "mayorRank_newcomer": "وافد جديد",
+  "mayorRank_volunteer": "متطوّع",
+  "mayorRank_clerk": "كاتب البلدية",
+  "mayorRank_councillor": "عضو مجلس",
+  "mayorRank_planner": "مخطّط المدينة",
+  "mayorRank_builder": "كبير البنّائين",
+  "mayorRank_steward": "أمين المدينة",
+  "mayorRank_treasurer": "أمين الخزينة",
+  "mayorRank_deputy": "نائب العمدة",
+  "mayorRank_mayor": "عمدة",
+  "mayorRank_seniormayor": "عمدة أول",
+  "mayorRank_governor": "محافظ",
+  "mayorRank_grandmayor": "العمدة الأكبر",
+  "mayorRank_legend": "أسطورة حيّة",
+  "visitor_inspector_name": "المفتّش",
+  "visitor_inspector_text": "مفتّش المدينة معجب بشوارعك ويعرض مكافأة.",
+  "visitor_tourists_name": "مجموعة سياح",
+  "visitor_tourists_text": "حافلة سياح تريد إنفاق المال في مدينتك.",
+  "visitor_foodtruck_name": "شاحنة طعام",
+  "visitor_foodtruck_text": "شاحنة طعام تركن قرب الساحة والرائحة تملأ الأجواء.",
+  "visitor_schooltrip_name": "رحلة مدرسية",
+  "visitor_schooltrip_text": "صف من الأطفال المرحين يزور مبنى البلدية.",
+  "visitor_band_name": "فرقة الشارع",
+  "visitor_band_text": "فرقة شارع تبدأ العزف والمدينة كلها تدندن معها.",
+  "visitor_filmcrew_name": "طاقم تصوير",
+  "visitor_filmcrew_text": "طاقم تصوير يريد مدينتك موقعاً للتصوير.",
+  "visitor_gardenclub_name": "نادي الحدائق",
+  "visitor_gardenclub_text": "نادي الحدائق يعرض زراعة الزهور على الطريق.",
+  "visitor_cyclists_name": "جولة دراجات",
+  "visitor_cyclists_text": "جولة دراجات تصل وتحتاج مكاناً للراحة.",
+  "visitor_balloons_name": "بائع البالونات",
+  "visitor_balloons_text": "بائع بالونات يملأ الساحة بالألوان.",
+  "mayorTierBronze": "برونزي",
+  "mayorTierSilver": "فضي",
+  "mayorTierGold": "ذهبي",
+  "mayorAchTitle": "الإنجازات",
+  "mayorRankTitle": "رتبة العمدة",
+  "mayorRankUp": "رتبة جديدة: {rank}",
+  "mayorRankPoints": "{points} نقطة رتبة",
+  "mayorPerkIncome": "مكافأة دخل دائمة: {mult}",
+  "mayorPerkSlot": "خانة تحدٍّ يومي إضافية",
+  "mayorPerkOffline": "غياب أطول يكسب دخلاً: +{hours} ساعة",
+  "mayorAchClaim": "استلم",
+  "mayorAchDouble": "ضاعف بإعلان",
+  "calendarTitle": "تقويم العمدة",
+  "calendarDay": "اليوم {day}",
+  "calendarClaim": "استلم هدية اليوم",
+  "calendarClaimed": "عُد غداً",
+  "calendarStreak": "السلسلة: {streak} يوماً",
+  "calendarFreeze": "تجميد محفوظ: {count}",
+  "calendarFreezeUsed": "حمى التجميد سلسلتك.",
+  "calendarDropped": "نزلت سلسلتك درجة واحدة.",
+  "calendarRepairAd": "أنقذ سلسلتي بإعلان",
+  "calendarDouble": "ضاعف هدية اليوم بإعلان",
+  "calendarChest": "صندوق المسار: اليوم {day}",
+  "calendarTrackTitle": "مسار 28 يوماً",
+  "visitorChoose": "اختر مكافأة",
+  "visitorOptCoins": "خذ دخل {minutes} دقيقة الآن",
+  "visitorOptBoost": "الدخل ×{mult} لمدة {minutes} دقيقة",
+  "visitorOptSatisfaction": "سعادة المدينة +{points}",
+  "visitorOptGems": "{gems} جواهر",
+  "visitorOptStars": "{stars} نجمة مجلس",
+  "visitorDouble": "ضاعف بإعلان",
+  "visitorLater": "ليس الآن",
+  "visitorLeft": "مضى الزائر في طريقه.",
+  "hubTabDaily": "يومي",
+  "hubTabRank": "الرتبة",
+  "calendarToday": "اليوم",
+  "calendarTomorrow": "غداً: اليوم {day}",
+  "calendarStreakBest": "أفضل سلسلة: {streak}",
+  "calendarMissedDays": "أيام فائتة: {count}",
+  "calendarMissedCovered": "لديك تجميد محفوظ يغطي ذلك. سلسلتك آمنة.",
+  "calendarStreakAfter": "السلسلة بعد الاستلام: {streak}",
+  "calendarRepairHint": "يمكن لإعلان أن يسامح الأيام الفائتة. مرة كل 7 أيام.",
+  "calendarRepairDone": "سُمحت الأيام الفائتة. سلسلتك محفوظة!",
+  "calendarRepairWait": "الإصلاح متاح مجدداً بعد {days} يوم",
+  "calendarChestOpened": "فُتح صندوق المسار!",
+  "calendarFixedNote": "جدول ثابت: نفسه كل أسبوع، ولا شيء عشوائي.",
+  "calendarDayLabel": "{day}",
+  "retMinutes": "دخل {minutes} دقيقة",
+  "retGotCoins": "+{amount} عملة",
+  "retGotGems": "+{gems} جوهرة",
+  "retGotStars": "+{stars} نجمة",
+  "mayorRankNext": "الرتبة التالية: {rank}",
+  "mayorRankMax": "بلغتَ أعلى رتبة!",
+  "mayorRankPointsLeft": "باقٍ {points} نقطة",
+  "mayorPerksTitle": "مزايا الرتبة",
+  "mayorPerkNone": "لا مزايا بعد. استلم الميداليات لترتقي.",
+  "mayorAchDone": "نلتَ كل الميداليات",
+  "mayorClaimAll": "استلم الكل",
+  "mayorMedalsTitle": "الميداليات",
+  "visitorTitle": "وصل زائر إلى المدينة",
+  "visitorStay": "يغادر بعد {seconds} ث",
+  "visitorChip": "زائر: {name}",
+  "visitorSecs": "{seconds}ث",
+  "visitorThanks": "الزائر يشكرك!",
+  "calendarClockBack": "ساعة هاتفك متأخرة. ينتظر التقويم حتى يلحق التاريخ.",
+  "shopWatch": "شاهد",
+  "shopToastCoins": "+{amount} عملة!",
+  "@shopToastCoins": {"placeholders": {"amount": {"type": "String"}}},
+  "shopToastGems": "+{n} جوهرة!",
+  "@shopToastGems": {"placeholders": {"n": {"type": "int"}}},
+  "shopToastDaily": "+{coins} عملة و +{gems} جوهرة!",
+  "@shopToastDaily": {"placeholders": {"coins": {"type": "String"}, "gems": {"type": "int"}}},
+  "shopWheelBoost": "دخل مضاعف (5 د)!",
+  "shopDayLabel": "ي{n}",
+  "@shopDayLabel": {"placeholders": {"n": {"type": "int"}}},
+  "buildFreeUpgradeDone": "تمت ترقية جميع المباني!",
+  "buildFreeUpgradeCounted": "تم تسجيل المشاهدة",
+  "momentDistrictTitle": "حيّ جديد!",
+  "momentDistrictBody": "مساحة أكبر للبناء والنمو.",
+  "momentLandmarkTitle": "اكتمل المَعلم!",
+  "momentLandmarkBody": "صار لمدينتك ما تفخر به.",
+  "momentRankTitle": "رتبة جديدة!",
+  "momentRankBody": "أوسمتك جعلت منك عمدة أكبر.",
+  "tapToContinue": "المس للمتابعة",
+  "termSumTitle": "فترتك بالأرقام",
+  "termSumTime": "وقت اللعب",
+  "termSumCities": "المدن المنجزة",
+  "termSumStars": "النجوم المكتسبة",
+  "termSumResidents": "أكبر عدد من السكان",
+  "termSumRequests": "طلبات تمت الاستجابة لها",
+  "termSumStorms": "عواصف تجاوزتها",
+  "termDurationHm": "{h} س {m} د",
+  "termDurationM": "{m} د",
+  "termNextCity": "تبدأ الفترة التالية في {name}",
+  "termNextHint": "بداية جديدة مع مجلسك ونجومك وعلاوة دخل دائمة.",
+  "adNotReadyToast": "الإعلان ليس جاهزًا بعد. لم تخسر شيئًا، حاول بعد لحظة.",
+  "offlineGateHint": "تحتاج اللعبة إلى الإنترنت لتعمل. تحقق من الواي فاي أو بيانات الجوال ثم اضغط إعادة المحاولة.",
+  "offlineGateChecking": "جارٍ التحقق...",
+  "offlineGateStill": "ما زال الاتصال غير متوفر. سنواصل المحاولة.",
+  "loadingFailed": "حدث خطأ أثناء التحميل. أغلق اللعبة وافتحها من جديد.",
+  "termCompleteTitle": "اكتملت الفترة!"
+}

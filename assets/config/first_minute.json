@@ -1,0 +1,5 @@
+{
+  "_note": "UI-facing numbers for the first minute; they change no balance.",
+  "pillReachFactor": 20,
+  "pillIncomeSeconds": 180
+}

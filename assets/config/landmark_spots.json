@@ -1,0 +1,19 @@
+{
+ "version": 1,
+ "spots": {
+  "stage1": {
+   "anchor": [
+    1712,
+    2910
+   ],
+   "scale": 0.45
+  },
+  "stage2": {
+   "anchor": [
+    752,
+    2958
+   ],
+   "scale": 0.35
+  }
+ }
+}

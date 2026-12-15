@@ -1,0 +1,400 @@
+{
+  "version": 1,
+  "maxLevel": 10,
+  "cardsToNext": [
+    2,
+    4,
+    8,
+    15,
+    25,
+    40,
+    60,
+    90,
+    130
+  ],
+  "levels": [
+    {
+      "lv": 1,
+      "income": 0.1
+    },
+    {
+      "lv": 2,
+      "income": 0.15
+    },
+    {
+      "lv": 3,
+      "income": 0.2
+    },
+    {
+      "lv": 4,
+      "income": 0.25
+    },
+    {
+      "lv": 5,
+      "income": 0.35
+    },
+    {
+      "lv": 6,
+      "income": 0.45
+    },
+    {
+      "lv": 7,
+      "income": 0.6
+    },
+    {
+      "lv": 8,
+      "income": 0.75
+    },
+    {
+      "lv": 9,
+      "income": 0.85
+    },
+    {
+      "lv": 10,
+      "income": 1.0
+    }
+  ],
+  "sources": {
+    "adPack": {
+      "reward": "manager_card_pack",
+      "cards": 3
+    },
+    "gemPack": {
+      "gems": 50,
+      "cards": 5
+    },
+    "levelUpCards": 1,
+    "levelUpFromLevel": 8,
+    "dailyCards": 2
+  },
+  "avatarSets": {
+    "head": [
+      "round",
+      "oval",
+      "square"
+    ],
+    "hair": [
+      "short",
+      "long",
+      "curly",
+      "bun",
+      "bald",
+      "ponytail",
+      "wavy",
+      "buzz"
+    ],
+    "hat": [
+      "none",
+      "chef",
+      "cap",
+      "hardhat",
+      "helmet",
+      "beret",
+      "visor",
+      "straw",
+      "headset"
+    ],
+    "outfit": [
+      "apron",
+      "suit",
+      "lab_coat",
+      "overalls",
+      "uniform",
+      "vest",
+      "jacket",
+      "scrubs",
+      "blazer"
+    ],
+    "gender": [
+      "m",
+      "f"
+    ],
+    "skin": 6,
+    "color": 7
+  },
+  "managers": [
+    {
+      "id": "baker",
+      "category": "food",
+      "avatar": {
+        "head": "round",
+        "hair": "short",
+        "hat": "chef",
+        "outfit": "apron",
+        "skin": 1,
+        "gender": "m",
+        "color": 0
+      },
+      "special": {
+        "kind": "income",
+        "mult": 1.25
+      }
+    },
+    {
+      "id": "merchant",
+      "category": "commerce",
+      "avatar": {
+        "head": "oval",
+        "hair": "wavy",
+        "hat": "none",
+        "outfit": "vest",
+        "skin": 3,
+        "gender": "m",
+        "color": 2
+      },
+      "special": {
+        "kind": "cap",
+        "mult": 1.5
+      }
+    },
+    {
+      "id": "chef",
+      "category": "food",
+      "avatar": {
+        "head": "round",
+        "hair": "bun",
+        "hat": "chef",
+        "outfit": "jacket",
+        "skin": 4,
+        "gender": "f",
+        "color": 1
+      },
+      "special": {
+        "kind": "income",
+        "mult": 1.2
+      }
+    },
+    {
+      "id": "pharmacist",
+      "category": "health",
+      "avatar": {
+        "head": "oval",
+        "hair": "ponytail",
+        "hat": "none",
+        "outfit": "lab_coat",
+        "skin": 2,
+        "gender": "f",
+        "color": 3
+      },
+      "special": {
+        "kind": "coverage",
+        "key": "health",
+        "mult": 1.25
+      }
+    },
+    {
+      "id": "foreman",
+      "category": "industry",
+      "avatar": {
+        "head": "square",
+        "hair": "buzz",
+        "hat": "hardhat",
+        "outfit": "overalls",
+        "skin": 5,
+        "gender": "m",
+        "color": 1
+      },
+      "special": {
+        "kind": "income",
+        "mult": 1.3
+      }
+    },
+    {
+      "id": "power_engineer",
+      "category": "power",
+      "avatar": {
+        "head": "square",
+        "hair": "short",
+        "hat": "helmet",
+        "outfit": "overalls",
+        "skin": 0,
+        "gender": "m",
+        "color": 4
+      },
+      "special": {
+        "kind": "coverage",
+        "key": "power",
+        "mult": 1.25
+      }
+    },
+    {
+      "id": "plumber",
+      "category": "water",
+      "avatar": {
+        "head": "round",
+        "hair": "curly",
+        "hat": "cap",
+        "outfit": "overalls",
+        "skin": 3,
+        "gender": "m",
+        "color": 5
+      },
+      "special": {
+        "kind": "coverage",
+        "key": "water",
+        "mult": 1.25
+      }
+    },
+    {
+      "id": "sanitation_officer",
+      "category": "waste",
+      "avatar": {
+        "head": "oval",
+        "hair": "bun",
+        "hat": "visor",
+        "outfit": "vest",
+        "skin": 5,
+        "gender": "f",
+        "color": 6
+      },
+      "special": {
+        "kind": "coverage",
+        "key": "waste",
+        "mult": 1.25
+      }
+    },
+    {
+      "id": "teacher",
+      "category": "education",
+      "avatar": {
+        "head": "oval",
+        "hair": "long",
+        "hat": "none",
+        "outfit": "blazer",
+        "skin": 1,
+        "gender": "f",
+        "color": 5
+      },
+      "special": {
+        "kind": "coverage",
+        "key": "education",
+        "mult": 1.25
+      }
+    },
+    {
+      "id": "doctor",
+      "category": "health",
+      "avatar": {
+        "head": "round",
+        "hair": "short",
+        "hat": "none",
+        "outfit": "scrubs",
+        "skin": 2,
+        "gender": "m",
+        "color": 3
+      },
+      "special": {
+        "kind": "coverage",
+        "key": "health",
+        "mult": 1.25
+      }
+    },
+    {
+      "id": "police_chief",
+      "category": "safety",
+      "avatar": {
+        "head": "square",
+        "hair": "buzz",
+        "hat": "cap",
+        "outfit": "uniform",
+        "skin": 4,
+        "gender": "m",
+        "color": 4
+      },
+      "special": {
+        "kind": "coverage",
+        "key": "safety",
+        "mult": 1.25
+      }
+    },
+    {
+      "id": "fire_fighter",
+      "category": "safety",
+      "avatar": {
+        "head": "round",
+        "hair": "ponytail",
+        "hat": "helmet",
+        "outfit": "uniform",
+        "skin": 0,
+        "gender": "f",
+        "color": 0
+      },
+      "special": {
+        "kind": "coverage",
+        "key": "shelter",
+        "mult": 1.25
+      }
+    },
+    {
+      "id": "transport_manager",
+      "category": "transit",
+      "avatar": {
+        "head": "oval",
+        "hair": "short",
+        "hat": "cap",
+        "outfit": "jacket",
+        "skin": 5,
+        "gender": "m",
+        "color": 2
+      },
+      "special": {
+        "kind": "coverage",
+        "key": "transit",
+        "mult": 1.25
+      }
+    },
+    {
+      "id": "archaeologist",
+      "category": "culture",
+      "avatar": {
+        "head": "round",
+        "hair": "wavy",
+        "hat": "straw",
+        "outfit": "vest",
+        "skin": 2,
+        "gender": "f",
+        "color": 1
+      },
+      "special": {
+        "kind": "coverage",
+        "key": "tourism",
+        "mult": 1.25
+      }
+    },
+    {
+      "id": "hotel_manager",
+      "category": "tourism",
+      "avatar": {
+        "head": "oval",
+        "hair": "short",
+        "hat": "none",
+        "outfit": "suit",
+        "skin": 3,
+        "gender": "m",
+        "color": 6
+      },
+      "special": {
+        "kind": "income",
+        "mult": 1.25
+      }
+    },
+    {
+      "id": "park_keeper",
+      "category": "green",
+      "avatar": {
+        "head": "round",
+        "hair": "curly",
+        "hat": "straw",
+        "outfit": "overalls",
+        "skin": 4,
+        "gender": "f",
+        "color": 2
+      },
+      "special": {
+        "kind": "coverage",
+        "key": "green",
+        "mult": 1.25
+      }
+    }
+  ]
+}

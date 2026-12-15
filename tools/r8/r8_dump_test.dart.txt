@@ -1,0 +1,23 @@
+// ignore_for_file: avoid_print
+import 'dart:io';
+import 'package:flutter_test/flutter_test.dart';
+import 'package:omranha/game/config.dart';
+import 'bot.dart';
+import 'sim_support.dart';
+
+void main() {
+  test('dump', () {
+    final cfg = EconomyConfig.loadFile();
+    final prof = Platform.environment['DUMP'] ?? 'ideal';
+    final p = switch (prof) {
+      'idealAds' => BotProfile('idealAds', period: 4, watch: 4, expectedMult: 1.4, stageCapHours: 8, onlyStage: true, ads: true, adGap: 180),
+      'casual' => BotProfile('casual', period: 60, watch: 8, expectedMult: 1.25, firstSession: 20, stageCapHours: 8, onlyStage: true),
+      _ => BotProfile('ideal', period: 4, watch: 4, expectedMult: 1.4, stageCapHours: 8, onlyStage: true),
+    };
+    final r = runStage(cfg, p, int.tryParse(Platform.environment['SEED'] ?? '') ?? 1, 0).stages.first;
+    print('dur ${r.duration / 60} finished ${r.finished} ${r.stall}');
+    for (final x in r.trace) { if (x.$1 % 600 < 1) print("trace ${(x.$1 / 60).round()} earned ${x.$2.toStringAsExponential(2)} nomMin ${x.$3.toStringAsExponential(2)} mult ${x.$4.toStringAsFixed(2)} sat ${x.$5.toStringAsFixed(0)}"); }
+    print('ACT ${[for (final a in r.actions) if (a.$2 != 'card') '${(a.$1 / 60).toStringAsFixed(1)} ${a.$2}:${a.$3}'].join(' | ')}');
+    print('QUESTS ${r.questLog.join(', ')}');
+  }, timeout: const Timeout(Duration(minutes: 20)));
+}

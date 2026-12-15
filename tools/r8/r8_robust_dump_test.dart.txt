@@ -1,0 +1,40 @@
+// ignore_for_file: avoid_print
+// Probe (.txt, not part of the suite): copy to test/sim/zz_dump_test.dart. env CITY=3 SEEDS=4,5 KIND=ads|ideal EVERY=10
+import 'dart:io';
+import 'dart:math' as math;
+import 'package:flutter_test/flutter_test.dart';
+import 'package:omranha/game/config.dart';
+import 'package:omranha/game/engine.dart';
+import 'package:omranha/game/state.dart';
+
+import 'bot.dart';
+
+void main() {
+  test('dump', () {
+    final cfg = EconomyConfig.loadFile(Platform.environment["CFG"] ?? "assets/config/economy.json");
+    final city = int.parse(Platform.environment['CITY'] ?? '3');
+    final every = int.parse(Platform.environment['EVERY'] ?? '10');
+    final kind = Platform.environment['KIND'] ?? 'ads';
+    final ads = kind == 'ads' || kind == 'ign' || kind == 'com';
+    for (final seed in (Platform.environment['SEEDS'] ?? '4,5').split(',').map(int.parse)) {
+      final e = GameEngine(cfg, GameState(cfg, stage: city - 1), rng: math.Random(seed));
+      final p = BotProfile('p', period: 4, watch: 4, expectedMult: 1.4, stageCapHours: 8, onlyStage: true, ads: ads, adGap: ads ? 180 : 60, ignoreNeighbors: kind == "ign", wantTypes: kind == "com" ? const {'shop': 5, 'workshop': 4} : const {}, maxCount: kind == "com" ? const {'school': 1, 'clinic': 1, 'park': 2} : const {});
+      final b = Bot(e, p);
+      var n = 0;
+      b.onMinute = (en, t) {
+        if (n++ % every != 0 || n > int.parse(Platform.environment["MAXMIN"] ?? "9999")) return;
+        if (Platform.environment["LAYOUT"] == "1" && (t ~/ 60 == 10 || t ~/ 60 == 20 || t ~/ 60 == 40)) {
+          final nb = en.cityCfg!.neighbors!;
+          print("  layout s$seed t=${(t / 60).toStringAsFixed(0)}: " + [for (final v in en.parcels) if (v.type != null) "#${v.index}:${v.type}${v.level}(${v.zone[0]}->" + nb[v.index].where((n) => en.parcels[n].type != null).join(",") + ")"].join(" "));
+        }
+        final needs = [for (final v in en.needs) '${v.id}:${v.coverage.toStringAsFixed(2)}/${v.value.toStringAsFixed(0)}'].join(' ');
+        print('  s$seed t=${(t / 60).toStringAsFixed(0)} sat ${en.satisfaction.toStringAsFixed(1)} tgt ${en.satisfactionTarget.toStringAsFixed(1)} mult ${en.cityIncomeMult.toStringAsFixed(2)} eff ${en.cityEfficiency.toStringAsFixed(2)} adj ${en.adjacencySat.toStringAsFixed(1)} cong ${en.trafficCongestion.toStringAsFixed(2)} '
+            'pop ${en.population}/dem ${en.populationDemand}/cap ${en.housingCapacity} claimed ${en.s.questsClaimed} probs ${en.problems.map((x) => x.kind).toList()} | $needs');
+      };
+      final r = b.run(seed).stages.first;
+      print('s$seed finished ${r.finished} ${(r.duration / 60).toStringAsFixed(1)} min');
+      print('  quests: ${r.questLog.join(', ')}');
+      e.dispose();
+    }
+  }, timeout: const Timeout(Duration(minutes: 20)));
+}

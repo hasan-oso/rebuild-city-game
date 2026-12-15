@@ -1,0 +1,2934 @@
+{
+  "@@locale": "tr",
+  "appName": "Rebuild City",
+  "hapticsLabel": "Titreşim",
+  "adBreakHeadline": "Bonus molası: {amount} jeton",
+  "@adBreakHeadline": {"placeholders": {"amount": {"type": "String"}}},
+  "adBreakStarts": "Kısa bir reklam {n} sn sonra başlıyor",
+  "@adBreakStarts": {"placeholders": {"n": {"type": "int"}}},
+  "adBreakSkip": "Atla",
+  "adBreakCelebrate": "{amount}",
+  "@adBreakCelebrate": {"placeholders": {"amount": {"type": "String"}}},
+  "durHours": "{n} sa",
+  "@durHours": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "durMinutes": "{n} dk",
+  "@durMinutes": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "durSeconds": "{n} sn",
+  "@durSeconds": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "durJoin": "{a} {b}",
+  "@durJoin": {
+    "placeholders": {
+      "a": {
+        "type": "String"
+      },
+      "b": {
+        "type": "String"
+      }
+    }
+  },
+  "adCoinsLabel": "Bedava para",
+  "adCoinsAmount": "+{amount}",
+  "@adCoinsAmount": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "adCoinsTooltip": "Kısa bir reklam izle, {amount} bedava para kazan",
+  "@adCoinsTooltip": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "adCoinsLoading": "Reklam yükleniyor…",
+  "cameraHint": "Gezinmek için sürükle, yakınlaştırmak için iki parmakla yakınlaştır",
+  "buildingBakery": "Fırın",
+  "buildingMarket": "Pazar",
+  "buildingWell": "Kuyu",
+  "buildingSchool": "Okul",
+  "buildingHospital": "Hastane",
+  "stageLabel": "Aşama {n}/{total}",
+  "@stageLabel": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "levelLabel": "Sv {level}/{cap}",
+  "@levelLabel": {
+    "placeholders": {
+      "level": {
+        "type": "int"
+      },
+      "cap": {
+        "type": "int"
+      }
+    }
+  },
+  "levelShort": "Sv {level}",
+  "@levelShort": {
+    "placeholders": {
+      "level": {
+        "type": "int"
+      }
+    }
+  },
+  "lockedStage": "Aşama {n}",
+  "@lockedStage": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "buildButton": "İnşa Et",
+  "upgradeButton": "Yükselt",
+  "maxLevel": "Maks. seviye",
+  "buyOne": "×1",
+  "buyTen": "×10",
+  "buyMax": "Maks",
+  "incomePerCoin": "Para başına +{amount}",
+  "@incomePerCoin": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "tapToBuild": "İlk binanı yeniden inşa etmek için İnşa Et düğmesine dokun!",
+  "guideBuild": "Ev yap: boş bir araziye dokun",
+  "guidePark": "Parkı evinin hemen yanına koy",
+  "guideRequest": "Bir komşun seni bekliyor: ! işaretine dokun",
+  "guideFire": "Yangın! Ekibini göndermek için alevlere dokun",
+  "guideGoal": "İlk hedefini yukarıdan al",
+  "guideSkip": "Geç",
+  "tapToCollect": "Toplamak için binanın üstündeki para balonuna dokun",
+  "lockedHint": "{n}. aşamada açılır",
+  "@lockedHint": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "lowMoneyNeed": "{amount} daha lazım",
+  "@lowMoneyNeed": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "lowMoneyWatch": "Reklam izle, {amount} kazan",
+  "@lowMoneyWatch": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "halfPriceUpgrade": "Yarı fiyatına yükselt - reklam izle",
+  "halfPriceTooltip": "Reklam izle, bu yükseltme yarı fiyatına olsun",
+  "manager": "Şehir Müdürü",
+  "managerHired": "İşe alındı",
+  "maxed": "Maks",
+  "questUpgrade": "{building} binasını {level}. seviyeye yükselt",
+  "@questUpgrade": {
+    "placeholders": {
+      "building": {
+        "type": "String"
+      },
+      "level": {
+        "type": "int"
+      }
+    }
+  },
+  "questBuild": "{building} binasını inşa et",
+  "@questBuild": {
+    "placeholders": {
+      "building": {
+        "type": "String"
+      }
+    }
+  },
+  "questCollect": "Para topla: {count}",
+  "@questCollect": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "questVip": "VIP müşterilere hizmet et: {count}",
+  "@questVip": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "questTotal": "Toplam {amount} para kazan",
+  "@questTotal": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "questFinal": "Tüm binaları {cap}. seviyeye yükselt",
+  "@questFinal": {
+    "placeholders": {
+      "cap": {
+        "type": "int"
+      }
+    }
+  },
+  "questFinalTop": "Tüm binaları en üst seviyeye yükselt",
+  "questFinalLocked": "Son görev: önce diğer görevleri tamamla",
+  "questsAllDone": "Tüm görevler tamamlandı",
+  "claim": "Al",
+  "claimAmount": "Al {amount}",
+  "@claimAmount": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "adBadge": "REKLAM",
+  "adDouble": "×{mult}",
+  "@adDouble": {
+    "placeholders": {
+      "mult": {
+        "type": "String"
+      }
+    }
+  },
+  "adTriple": "×3",
+  "boostTooltip": "{minutes} dakika boyunca ×{mult} gelir için reklam izle",
+  "@boostTooltip": {
+    "placeholders": {
+      "mult": {
+        "type": "String"
+      },
+      "minutes": {
+        "type": "String"
+      }
+    }
+  },
+  "questAdTooltip": "Bu ödülü ikiye katlamak için reklam izle",
+  "goldAdTooltip": "Bu altın parayı üç katına çıkarmak için reklam izle",
+  "goldBonus": "Altın para! +{amount}",
+  "@goldBonus": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "vipBonus": "VIP müşteriye hizmet edildi! +{amount}",
+  "@vipBonus": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "vipHint": "VIP müşteri! Hizmet etmek için dokun",
+  "comboLabel": "Kombo ×{n}",
+  "@comboLabel": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "dailyTitle": "Günlük ödül",
+  "dailyDay": "{n}. gün",
+  "@dailyDay": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "dailyClaim": "Al",
+  "dailyTomorrow": "Daha büyük ödül için yarın tekrar gel!",
+  "dailyClaimedToday": "Bugünkü ödülü zaten aldın. Daha büyük ödül için yarın tekrar gel!",
+  "dailyFirstTomorrow": "İlk günlük hediyen yarın geliyor. O zaman tekrar gel!",
+  "dailyButtonTooltip": "Günlük ödül",
+  "offlineTitle": "Tekrar hoş geldin!",
+  "offlineBody": "Sen yokken şehrin {amount} kazandı ({duration}).",
+  "@offlineBody": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      },
+      "duration": {
+        "type": "String"
+      }
+    }
+  },
+  "offlineCollect": "Harika!",
+  "offlineDouble": "İkiye katla",
+  "promptTitle": "Hızlı bonus?",
+  "promptBody": "5 dakika boyunca iki kat gelir için kısa bir reklam izle.",
+  "promptWatch": "Reklam izle",
+  "promptNo": "Hayır, teşekkürler",
+  "stageCompleteTitle": "{n}. aşama tamamlandı!",
+  "@stageCompleteTitle": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "stageCompleteBody": "Şehrin büyüyor! Binalar artık {cap}. seviyeye ulaşabilir.",
+  "@stageCompleteBody": {
+    "placeholders": {
+      "cap": {
+        "type": "int"
+      }
+    }
+  },
+  "stageNewBuilding": "Yeni bina açıldı: {building}",
+  "@stageNewBuilding": {
+    "placeholders": {
+      "building": {
+        "type": "String"
+      }
+    }
+  },
+  "stageContinue": "Devam",
+  "gameCompleteTitle": "Şehir yeniden inşa edildi!",
+  "gameCompleteBody": "Tüm şehri yeniden inşa ettin. Yakında yeni aşamalar geliyor!",
+  "settingsTitle": "Ayarlar",
+  "language": "Dil",
+  "languageAuto": "Otomatik",
+  "languageNameEn": "English",
+  "languageNameAr": "العربية",
+  "languageNameTr": "Türkçe",
+  "sound": "Ses",
+  "music": "Müzik",
+  "privacyOptions": "Gizlilik seçenekleri",
+  "shareButtonTooltip": "Şehrini paylaş",
+  "shareText": "{appName} uygulamasında yeniden inşa ettiğim şehre bak!",
+  "@shareText": {
+    "placeholders": {
+      "appName": {
+        "type": "String"
+      }
+    }
+  },
+  "settingsTooltip": "Ayarlar",
+  "close": "Kapat",
+  "ok": "Tamam",
+  "loading": "Yükleniyor…",
+  "automationTooltip": "Muhasebeciler ve müdürler",
+  "boostWord": "gelir",
+  "buildingLibrary": "Kütüphane",
+  "buildingBank": "Banka",
+  "buildingHotel": "Otel",
+  "buildingMall": "AVM",
+  "buildingFactory": "Fabrika",
+  "buildingStadium": "Stadyum",
+  "buildingTower": "İş Kulesi",
+  "stageName1": "Köy",
+  "stageName2": "Kasaba",
+  "stageName3": "Şehir",
+  "nextStage": "Sonraki aşama",
+  "stageCompleteNext": "Sonraki harita: {name}",
+  "@stageCompleteNext": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "upgradeLevelLabel": "{name} {level}/{max}",
+  "@upgradeLevelLabel": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "level": {
+        "type": "int"
+      },
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "questGold": "Altın para topla: {count}",
+  "@questGold": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "questCombo": "×{count} kombo yap",
+  "@questCombo": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "incomePerSec": "{amount}/sn",
+  "@incomePerSec": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "storyT_intro": "Selden Sonra",
+  "story_intro_1": "Gündoğumu Vadisi'ni büyük bir sel bastı. Sular çekilirken neredeyse her şeyi de beraberinde götürdü.",
+  "story_intro_2": "O kişi sensin. Muhtar Salem çamurlu kapıda bekliyor: hasır şapkası başında, çaydanlığı hazır, bir sürü de bedava öğüdü var.",
+  "storyT_intro_later": "Sen Gelmeden Önce",
+  "story_intro_later_1": "Sular çekilince geriye yalnızca çamur, birkaç tuğla ve inatçı yaşlı bir çiftçi kaldı. O çiftçi bendim.",
+  "story_intro_later_2": "Bu vadide altmış yıldır çiftçilik yapıyorum. Bugün vadi yeni bir başlangıç yapıyor, sen de Başkanım.",
+  "storySkip": "Geç",
+  "sheetGives": "+{amount}/sn",
+  "@sheetGives": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "sheetAffordableIn": "{time} sonra alınabilir",
+  "@sheetAffordableIn": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "storyT_s1_start": "Hoş Geldin, Başkanım",
+  "story_s1_start_1": "Fırın bizden hediye. Balonuna dokunup parayı topla, sonra geliştirmek için harca. Aç insanlar iyi öder!",
+  "storyT_s1_market": "Gerçek Bir Pazar",
+  "story_s1_market_1": "Bir pazar! Artık alışveriş yapar, dedikodu eder, havadan şikâyet ederiz. Düzgün bir köyün ihtiyacı olan her şey.",
+  "storyT_first_gold": "Parlak Bir Şey",
+  "story_first_gold_1": "Altın bir balon! Utangaçtır, çabuk kaybolur, hemen dokun. Altın paralar sıradan olanlardan çok daha değerli.",
+  "storyT_first_auto": "Yardım Eli",
+  "story_first_auto_1": "Sonunda biraz yardım! Yardımcılar paranı kendiliğinden toplar, ama yalnızca sıradan olanları.",
+  "story_first_auto_2": "Kombo, altın ve VIP'ler hâlâ parmağını bekler. Küçük ama çok ödüllendirici bir spor say.",
+  "storyT_s1_oven": "Sıcacık Fırın",
+  "story_s1_oven_1": "Şu fırına bak! Yeni fırın, yeni çatı, yeni koku. Kuşlar bile kapıda sıraya girdi.",
+  "storyT_s1_q3": "İyi Başlangıç Başkanım",
+  "story_s1_q3_1": "Üç iş bitti ve henüz kimse kaçmadı. Bu, önceki başkanımızdan iyi. O bir keçiydi.",
+  "story_s1_q3_2": "Devam et. Buranın insanı iyiliği unutmaz, karnı tok olan da sadık bir dost olur.",
+  "storyT_first_vip": "Çok Önemli Bir Misafir",
+  "story_first_vip_1": "Çok şık ayakkabılarıyla bir VIP geziniyor! Uzaklaşmadan dokun, büyük bir bahşiş kap.",
+  "storyT_combo_4": "Tam Gaz",
+  "story_combo_4_1": "Kombo ×4! Balonlara art arda hızlıca dokun, bonus büyümeye devam eder. Parmakların çok hızlı!",
+  "storyT_s1_well": "Temiz Su",
+  "story_s1_well_1": "Kuyu çalışıyor! Soğuk, tertemiz su. Su birikintisinden içmemek kadar köyü güldüren bir şey yok.",
+  "story_s1_well_2": "Ekmek ve su, Başkanım. Resmen yeniden bir köyüz. Hadi inşa etmeye devam edelim.",
+  "storyT_s1_ready": "Nehir Çağırıyor",
+  "story_s1_ready_1": "Şu Gündoğumu Vadisi'ne bak! Bacalarda duman, sokaklarda kahkaha. Hepsi senin eserin Başkanım.",
+  "story_s1_ready_2": "Nehir bir süredir fısıldıyor. Aşağıda, Nehir Kıvrımı kasabasını yönetecek kimse yok.",
+  "story_s1_ready_3": "Ben yerimden kımıldayamayacak kadar yaşlıyım, sen değilsin. Hazır olunca git. Yerini sıcak tutarız.",
+  "storyT_s2_start": "Nehir Kıvrımı'na Hoş Geldin",
+  "story_s2_start_1": "Merhaba Başkanım! Ben Lina, öğretmen. Yani tek öğretmen. Aynı zamanda hizmetli ve okul zili.",
+  "story_s2_start_2": "Nehir Kıvrımı önce okulunu kaybetti, biz de oradan başlıyoruz. Okulu geliştir, bu kasaba hızla öğrenir.",
+  "storyT_s2_hospital": "Klinik Açıldı",
+  "story_s2_hospital_1": "Bir hastane! Artık sıyrılan diz nasihat değil, yara bandı alıyor. Tamam, kısa bir nasihat de var. Ne de olsa öğretmenim.",
+  "storyT_s2_school": "Daha Yüksek Okul",
+  "story_s2_school_1": "Okulun ikinci katı var! Çocuklar merdivenden koşuyor, öğretmenler peşlerinden. Çok güzel.",
+  "storyT_s2_library": "Kütüphane",
+  "story_s2_library_1": "Kitaplar! Yüzlercesi var ve hepsi kupkuru. Nehre söylediğimi sakın anlatma.",
+  "story_s2_library_2": "Bilgi en güvenli birikimdir Başkanım. Değeri hiç düşmez, bedeli de biraz sessizlik.",
+  "storyT_s2_q6": "Tam Not",
+  "story_s2_q6_1": "Altı iş bitti! Bütün sınıf sana tam not veriyor. Sakın başına vurmasın.",
+  "story_s2_q6_2": "Nehir Kıvrımı sana inanıyor Başkanım. Arka sıradaki sessizler bile.",
+  "storyT_s2_bank": "Banka",
+  "story_s2_bank_1": "Banka açık! Her gün biraz kenara koy. Küçük paralar sabırlı ağaçlar gibi sessizce büyür.",
+  "storyT_s2_ready": "Demiryolu Söylentisi",
+  "story_s2_ready_1": "Başkanım, bir yolcu haber getirdi: Mühendisler ta kıyıya kadar demiryolu döşüyor.",
+  "story_s2_ready_2": "Rayların bittiği yerde kurulmayı bekleyen büyük bir şehir var. Deniz havası, yüksek kuleler, bitmeyen iş.",
+  "story_s2_ready_3": "Nehir Kıvrımı hep evimiz olacak. Ama sanırım şehir artık sana ihtiyaç duyuyor. Git ve bana yaz!",
+  "storyT_s3_start": "Omranha'ya Hoş Geldin",
+  "story_s3_start_1": "Başkanım! Ben Omar, başmühendis. Bareta dikkat, toza dikkat, lütfen vinçlere de dikkat.",
+  "story_s3_start_2": "Raylar bizi buraya getirdi. Şimdi sıfırdan bir şehir kuruyoruz. Otelle başla, ziyaretçilerin yatağa ihtiyacı var!",
+  "storyT_s3_mall": "Dükkânlar ve Işıklar",
+  "story_s3_mall_1": "Bir AVM! Dükkânlar, ışıklar ve kimsenin istemediği bir fıskiye. Herkes fıskiyeyi seviyor.",
+  "storyT_s3_factory": "Fabrika",
+  "story_s3_factory_1": "Fabrika vızıldıyor! Dürüst iş, dürüst maaş ve öğle arasını herkese duyuran bir düdük.",
+  "storyT_s3_stadium": "Maç Günü",
+  "story_s3_stadium_1": "Bir stadyum! Aynı takımı tutmak, yabancıları komşuya çevirmenin en hızlı yolu.",
+  "storyT_s3_tower": "Göğe Dokun",
+  "story_s3_tower_1": "Kule bulutlara değiyor! Tepeden tüm siluet görünüyor Başkanım. Senin siluetin.",
+  "story_s3_tower_2": "İki kere ölçtüm. Yüksek. Çok yüksek. Lütfen beni bir daha çıkarma.",
+  "storyT_s3_q9": "Az Kaldı",
+  "story_s3_q9_1": "Dokuz iş bitti, planlar neredeyse boşaldı. Bu kadar hızlı çalışan bir başkan görmedim.",
+  "story_s3_q9_2": "Yakında her bina dimdik duracak, bu şehir ışıl ışıl olacak. Bareti bahse koyarım.",
+  "storyT_s3_ready": "Büyük Gece",
+  "story_s3_ready_1": "Her kule, her sokak, her lamba... Başkanım, Omranha Şehri büyük gecesine hazır.",
+  "story_s3_ready_2": "Hazır olunca düğmeye bas. Kurdeleyi ben tutarım. Makas bir yerlerde. Herhalde.",
+  "storyT_finale": "Omranha'nın Başkanı",
+  "story_finale_1": "Vadiyi bir zamanlar sel bastı. Şimdi köyden denize kadar ışıklar parlıyor.",
+  "story_finale_2": "Gündoğumu ekmek pişiriyor, Nehir Kıvrımı öğreniyor, Omranha Şehri parlıyor. Üç yuva, tek Başkan.",
+  "story_finale_3": "Salem, Lina ve Omar sana şapka çıkarıyor. Herkes adını biliyor. Hepsini yeniden inşa ettiğin için teşekkürler.",
+  "achName_collect50": "İlk Elli",
+  "achDesc_collect50": "50 para balonu topla.",
+  "achName_collect500": "Balon Koleksiyoncusu",
+  "achDesc_collect500": "500 para balonu topla.",
+  "achName_collect5000": "Balon Patronu",
+  "achDesc_collect5000": "5000 para balonu topla.",
+  "achName_vip3": "Güler Yüzlü Ev Sahibi",
+  "achDesc_vip3": "3 VIP müşteriye hizmet et.",
+  "achName_vip25": "Kırmızı Halı",
+  "achDesc_vip25": "25 VIP müşteriye hizmet et.",
+  "achName_gold5": "Altın Avcısı",
+  "achDesc_gold5": "5 altın para topla.",
+  "achName_gold30": "Altına Hücum",
+  "achDesc_gold30": "30 altın para topla.",
+  "achName_combo4": "Çevik Parmaklar",
+  "achDesc_combo4": "×4 kombo yap.",
+  "achName_combo8": "Kombo Ustası",
+  "achDesc_combo8": "×8 kombo yap.",
+  "achName_stage1": "Köy Yeniden Kuruldu",
+  "achDesc_stage1": "Gündoğumu Vadisi'ni yeniden inşa et ve Nehir Kıvrımı'na geç.",
+  "achName_stage2": "Kasaba Yeniden Kuruldu",
+  "achDesc_stage2": "Nehir Kıvrımı'nı yeniden inşa et ve Omranha Şehri'ne geç.",
+  "achName_stage3": "Şehir Yeniden Kuruldu",
+  "achDesc_stage3": "Omranha Şehri'ni bitir ve hikâyeyi tamamla.",
+  "achName_build12": "Usta İnşaatçı",
+  "achDesc_build12": "Üç aşamadaki 12 binanın hepsini inşa et.",
+  "achName_upgrade100": "Becerikli Başkan",
+  "achDesc_upgrade100": "100 bina seviyesi satın al.",
+  "achName_upgrade1000": "Durmak Bilmez",
+  "achDesc_upgrade1000": "1000 bina seviyesi satın al.",
+  "achName_days3": "Müdavim",
+  "achDesc_days3": "3 farklı günde oyna.",
+  "achName_days7": "Sadık Başkan",
+  "achDesc_days7": "7 farklı günde oyna.",
+  "speakerElder": "Muhtar Salem",
+  "speakerTeacher": "Öğretmen Lina",
+  "speakerEngineer": "Mühendis Omar",
+  "storyNext": "Sonraki",
+  "storyContinue": "Devam",
+  "chronicleTitle": "Hikâye Defteri",
+  "chronicleTooltip": "Hikâye Defteri",
+  "chronicleCount": "{n}/{total} bölüm",
+  "@chronicleCount": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "chronicleLocked": "???",
+  "chronicleHint": "Tekrar okumak için bir bölüme dokun",
+  "trophiesTitle": "Kupalar",
+  "trophiesTooltip": "Kupalar",
+  "trophiesCount": "{n}/{total} açıldı",
+  "@trophiesCount": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "trophyClaim": "Al",
+  "trophyUnlockedToast": "Kupa açıldı: {name}",
+  "@trophyUnlockedToast": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "milestoneBanner": "{building} {level}. seviye: gelir ×{mult}!",
+  "@milestoneBanner": {
+    "placeholders": {
+      "building": {
+        "type": "String"
+      },
+      "level": {
+        "type": "int"
+      },
+      "mult": {
+        "type": "String"
+      }
+    }
+  },
+  "guideTip1_1": "Balonlara art arda dokun, kombon büyür. Çevik parmaklar bonus para kazanır!",
+  "guideTip1_2": "Altın para mı gördün? Hemen kap, yalnızca birkaç saniye kalır.",
+  "guideTip1_3": "Bir VIP geçiyor! Dokun, büyük bir bahşiş kap.",
+  "guideTip1_4": "Yardımcılar sıradan paraları senin yerine toplar. Hesap makinesi düğmesi onları işe alır.",
+  "guideTip1_5": "Her gün gel, günlük ödülünü al. Art arda yedi gün en iyisi.",
+  "guideTip1_6": "Her seviye binanın gelirini artırır, bazıları ise ikiye katlar!",
+  "guideTip2_1": "Kombo, ritim tutarak dokunmaktır. Zinciri sürdür, bonus büyümeye devam etsin.",
+  "guideTip2_2": "Altın paralar nadir ve hızlıdır. Birini görürsen kaybolmadan dokun.",
+  "guideTip2_3": "VIP ziyaretçiler cömert öder. Dokunmadan gitmelerine izin verme.",
+  "guideTip2_4": "Müdürler sen dinlenirken de çalışır. Yükseltmeler için hesap makinesi düğmesine göz at.",
+  "guideTip2_5": "Günlük ödülün hediye kutusunda seni bekliyor. Her gün biraz para, zamanla çok olur!",
+  "guideTip2_6": "Özel seviyeler geliri büyük ölçüde artırır. Yükseltmeye devam et, göreceksin.",
+  "guideTip3_1": "Toplamaları art arda yap, kombo kur. İyi bir mühendis verimliliği sever.",
+  "guideTip3_2": "Haritada altın para var! Zamanlayıcı halkası bitmeden dokun.",
+  "guideTip3_3": "VIP'ler ciddi para getirir. Tacı fark et ve dokun.",
+  "guideTip3_4": "Otomasyon sıradan paraları halleder. Kombo, altın ve VIP'ler hâlâ sana muhtaç.",
+  "guideTip3_5": "Günlük ödülü unutma. Bedava para, mühendislik gerekmez.",
+  "guideTip3_6": "Kilometre taşı seviyeleri bina gelirini katlar. Bir sonrakini hedefle!",
+  "storyT_s1_house": "Başımızın Üstünde Bir Çatı",
+  "story_s1_house_1": "Yeni bir ev! Aileler selden beri çadırda yatıyordu. Bu gece gerçek bir çatının altında uyuyacaklar.",
+  "story_s1_house_2": "Daha çok ev, daha çok komşu demek; komşular da biraz kira öder. 'Kiralık' tabelası olan yere inşa et.",
+  "storyT_s1_worry": "İlk Dert",
+  "story_s1_worry_1": "Başkanım, halk endişeli! Haritadaki kırmızı tabelayı görüyor musun? Seni bekleyen bir sorun var.",
+  "story_s1_worry_2": "Neyin yanlış olduğunu görmek için dokun. Hemen parayla çöz ya da doğru projeyi kur, çözüm kalıcı olsun.",
+  "storyT_s1_project": "Herkese Bir Şey",
+  "story_s1_project_1": "İlk kamu projemiz! Para kazandırmaz ama insanlar farkı hisseder. Mutlu insan daha çok çalışır, bilirsin.",
+  "story_s1_project_2": "Başkan panosundaki çubuklara bak: eğitim, sağlık, temiz sokaklar ve evler. Paralar peşinden gelir.",
+  "storyT_s1_people": "Büyüyen Köy",
+  "story_s1_people_1": "Burada artık altmış kişi yaşıyor! Bir zamanlar yalnızca ben, bir keçi ve çok ıslak bir şapka vardık.",
+  "storyT_s2_blackout": "Işıklar Söndü",
+  "story_s2_blackout_1": "Işıklar söndü! Elektrik kesintisi bir binanın gelirini yarıya indirir. Elektrikçilere öde ya da bekle.",
+  "story_s2_blackout_2": "Ben mum ışığında ders vermeye devam ederim. Çok romantik. Tahtayı okumak çok zor.",
+  "storyT_s2_night": "Gece Okulu",
+  "story_s2_night_1": "Gece okulu açıldı! Fırıncılar, bekçiler ve nineler okuma öğreniyor. Nehir Kıvrımı artık uyumuyor.",
+  "storyT_s2_stars": "Dört Yıldız",
+  "story_s2_stars_1": "Nehir Kıvrımı'na dört yıldız! Bu pekiyi eksi Başkanım. İlk seferde asla tam not vermem.",
+  "storyT_s3_university": "Üniversite",
+  "story_s3_university_1": "Bir üniversite! Benim gibi genç mühendisler, ama daha akıllı. Lütfen onlara söylediğimi anlatma.",
+  "story_s3_university_2": "Akıllı insanlar akıllı çözümler bulur. Eğitim yüksek kalır, okulu bırakanlar sınıfa döner.",
+  "storyT_s3_people": "Üç Yüz Kişi",
+  "story_s3_people_1": "Üç yüz kişi artık Omranha'yı yuvası sayıyor! Trenler dolu, sokaklar hareketli. Trafiğe dikkat.",
+  "storyT_s3_stars": "Beş Yıldız",
+  "story_s3_stars_1": "Beş yıldız! Temiz sokaklar, sağlıklı insanlar, herkese bir ev. Planlarım hiç bu kadar güzel görünmemişti.",
+  "story_s3_stars_2": "Bir şehir böyle olmalı Başkanım. Fotoğrafını kontrol odasına asıyorum.",
+  "achName_houses5": "Mülk Sahibi",
+  "achDesc_houses5": "5 ev inşa et veya yükselt.",
+  "achName_houses30": "Emlak Patronu",
+  "achDesc_houses30": "30 ev inşa et veya yükselt.",
+  "achName_solve5": "Sorun Çözücü",
+  "achDesc_solve5": "Şehirde 5 sorunu çöz.",
+  "achName_solve40": "Güvenilir Başkan",
+  "achDesc_solve40": "Şehirde 40 sorunu çöz.",
+  "achName_projects10": "Kamu İnşaatçısı",
+  "achDesc_projects10": "Kamu projelerinde toplam 10 seviye inşa et.",
+  "achName_pop300": "Büyük Şehir",
+  "achDesc_pop300": "300 nüfusa ulaş.",
+  "achName_stars5": "Beş Yıldızlı Şehir",
+  "achDesc_stars5": "Şehrin için beş yıldızlı puan kazan.",
+  "proj_well_pipes_name": "Su Boruları",
+  "proj_well_pipes_desc": "Her kapıya temiz su. Daha iyi sağlık, daha temiz sokaklar.",
+  "proj_compost_name": "Kompost Alanı",
+  "proj_compost_desc": "Mutfak artıklarını toprağa çevirir. Köyü temiz tutar.",
+  "proj_schoolhouse_name": "Küçük Okul",
+  "proj_schoolhouse_desc": "Tek oda, tek öğretmen, bir sürü meraklı çocuk. Eğitimi artırır.",
+  "proj_clinic_name": "Köy Kliniği",
+  "proj_clinic_desc": "Bir hemşire, sıcak bir yatak ve bol çay. Sağlığı artırır.",
+  "proj_park_name": "Park",
+  "proj_park_desc": "Ağaçlar, banklar ve temiz hava. Daha temiz hava, daha mutlu insanlar.",
+  "proj_recycling_name": "Geri Dönüşüm Merkezi",
+  "proj_recycling_desc": "Çöpü ayırır, sokaklar temiz kalır.",
+  "proj_vaccination_name": "Aşı Kampanyası",
+  "proj_vaccination_desc": "Herkese bir aşı. Salgınları uzak tutar, sağlığı artırır.",
+  "proj_night_school_name": "Gece Okulu",
+  "proj_night_school_desc": "Yetişkinler için akşam dersleri. Eğitimi artırır.",
+  "proj_university_name": "Üniversite",
+  "proj_university_desc": "Amfiler ve laboratuvarlar. Eğitime büyük destek.",
+  "proj_metro_name": "Metro Hattı",
+  "proj_metro_desc": "Şehrin altında hızlı trenler. Daha az trafik, daha mutlu insanlar.",
+  "proj_clinics_name": "Mahalle Klinikleri",
+  "proj_clinics_desc": "Her sokak başında bir klinik. Sağlığı artırır.",
+  "prob_housing_name": "Konut Sıkıntısı",
+  "prob_housing_desc": "İnsanların yaşayacak yeri yok. Ev inşa et veya yükselt.",
+  "prob_garbage_name": "Çöp Yığını",
+  "prob_garbage_desc": "Çöpler birikiyor, sokaklar kirleniyor.",
+  "prob_outbreak_name": "Salgın",
+  "prob_outbreak_desc": "İnsanlar hastalanıyor, sağlık düşmeye devam ediyor.",
+  "prob_dropout_name": "Okulu Bırakma",
+  "prob_dropout_desc": "Çocuklar okula gitmiyor, eğitim düşmeye devam ediyor.",
+  "prob_blackout_name": "Elektrik Kesintisi",
+  "prob_blackout_desc": "Elektrik yok. Bu bina düzelene kadar yarı gelir kazanır.",
+  "cityEducation": "Eğitim",
+  "cityHealth": "Sağlık",
+  "cityClean": "Temizlik",
+  "cityHappiness": "Mutluluk: %{val}",
+  "cityHousing": "Konut",
+  "cityPopulation": "Nüfus",
+  "rentCheap": "Ucuz kira",
+  "rentFair": "Adil kira",
+  "rentHigh": "Yüksek kira",
+  "cityLockLane": "{building} seviye {level} olmalı",
+  "@cityLockLane": {
+    "description": "Why a civic project level is locked: a building of the stage must reach a level first.",
+    "placeholders": {
+      "building": {
+        "type": "String"
+      },
+      "level": {
+        "type": "int"
+      }
+    }
+  },
+  "cityLockIndicator": "{indicator} en az {value} olmalı",
+  "@cityLockIndicator": {
+    "description": "Why a civic project level is locked: a city indicator (e.g. Education) must reach a value first.",
+    "placeholders": {
+      "indicator": {
+        "type": "String"
+      },
+      "value": {
+        "type": "int"
+      }
+    }
+  },
+  "mayorTitle": "Başkan Paneli",
+  "mayorTabCity": "Şehir",
+  "mayorTabProjects": "Projeler",
+  "cityStarsLabel": "5 yıldızdan {stars}",
+  "@cityStarsLabel": {
+    "description": "City rating read out for the star row (accessibility) and the HUD badge.",
+    "placeholders": {
+      "stars": {
+        "type": "int"
+      }
+    }
+  },
+  "cityIncomeMult": "Gelir ×{mult}",
+  "@cityIncomeMult": {
+    "description": "Income multiplier the city's happiness gives, e.g. Income ×1.12.",
+    "placeholders": {
+      "mult": {
+        "type": "String"
+      }
+    }
+  },
+  "cityCapacity": "Kapasite",
+  "@cityCapacity": {
+    "description": "Label over the number of people the homes can hold."
+  },
+  "cityDemand": "Burada yaşamak isteyenler",
+  "@cityDemand": {
+    "description": "Label over the number of people who would like to move into the city."
+  },
+  "cityProblemsTitle": "Sorunlar",
+  "cityNoProblems": "Her şey yolunda Başkanım!",
+  "citySolve": "Çöz",
+  "cityFixedBy": "Ya da inşa et: {project}",
+  "@cityFixedBy": {
+    "description": "Hint on a problem card: this civic project solves it for free.",
+    "placeholders": {
+      "project": {
+        "type": "String"
+      }
+    }
+  },
+  "cityShortage": "Ev bekleyenler: {n}",
+  "@cityShortage": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "cityVacancy": "Boş evler: {n}",
+  "@cityVacancy": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "cityBalanced": "Evler nüfusa yetiyor",
+  "cityRentPerSec": "Kira {amount}/sn",
+  "@cityRentPerSec": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "cityRentPolicy": "Kira politikası",
+  "cityPolicyEffect": "Kira ×{mult}, memnuniyet {happy}",
+  "@cityPolicyEffect": {
+    "description": "What the chosen rent policy does, e.g. Rent ×0.6, happiness +8.",
+    "placeholders": {
+      "mult": {
+        "type": "String"
+      },
+      "happy": {
+        "type": "String"
+      }
+    }
+  },
+  "cityLotTitle": "Parsel {n}",
+  "@cityLotTitle": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "cityLotEmpty": "Boş parsel: bir ev inşa et!",
+  "cityLotRoom": "{n} kişilik yer",
+  "@cityLotRoom": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "cityLotNext": "Sonraki seviye: {n} kişilik yer",
+  "@cityLotNext": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "cityGainLine": "Her seviye: {gains}",
+  "@cityGainLine": {
+    "placeholders": {
+      "gains": {
+        "type": "String"
+      }
+    }
+  },
+  "cityGainItem": "+{value} {indicator}",
+  "@cityGainItem": {
+    "placeholders": {
+      "value": {
+        "type": "String"
+      },
+      "indicator": {
+        "type": "String"
+      }
+    }
+  },
+  "cityOnMap": "Haritada görünür",
+  "cityThanks": "Teşekkürler Başkanım!",
+  "cityToastHouse": "Ev inşa edildi! {n} kişilik yer daha",
+  "@cityToastHouse": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "cityToastProject": "{name} inşa edildi (seviye {level})",
+  "@cityToastProject": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "level": {
+        "type": "int"
+      }
+    }
+  },
+  "cityBannerProblem": "Sorun: {name}",
+  "@cityBannerProblem": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "cityBannerPopulation": "Nüfus {population} oldu!",
+  "@cityBannerPopulation": {
+    "placeholders": {
+      "population": {
+        "type": "int"
+      }
+    }
+  },
+  "cityBannerStars": "Şehir puanı: {stars} yıldız!",
+  "@cityBannerStars": {
+    "placeholders": {
+      "stars": {
+        "type": "int"
+      }
+    }
+  },
+  "bld_house_name": "Ev",
+  "bld_house_desc": "Yeni sakinler için evler. Yüksek seviyeler daha çok aileyi barındırır ve daha çok kira öder.",
+  "bld_school_name": "Okul",
+  "bld_school_desc": "Çocuklar için sınıflar. Hizmet verebildiği kadar sakinin eğitimini artırır.",
+  "bld_clinic_name": "Klinik",
+  "bld_clinic_desc": "Doktorlar ve hemşireler insanları sağlıklı tutar, salgınları durdurur.",
+  "bld_waste_name": "Atık Tesisi",
+  "bld_waste_desc": "Çöp kamyonları ve geri dönüşüm sokakları temiz tutar.",
+  "bld_park_name": "Park",
+  "bld_park_desc": "Ağaçlar, banklar ve fıskiyeler: yeşil alan insanları mutlu eder.",
+  "bld_university_name": "Üniversite",
+  "bld_university_desc": "Eğitim için büyük bir adım. Geniş bir parsel ister.",
+  "bld_power_name": "Enerji Santrali",
+  "bld_power_desc": "Güneş panelleri ve türbinler ışıkları yanık, makineleri çalışır tutar.",
+  "bld_water_name": "Su Tesisi",
+  "bld_water_desc": "Kuyular, depolar ve borular her sokağa temiz su taşır.",
+  "bld_police_name": "Polis Karakolu",
+  "bld_police_desc": "Devriyeler sokakları güvende, sakinleri huzurlu tutar.",
+  "bld_firestation_name": "İtfaiye",
+  "bld_firestation_desc": "İtfaiye araçları ve hızlı ekip her yangına hazır bekler.",
+  "need_housing": "Konut",
+  "need_education": "Eğitim",
+  "need_health": "Sağlık",
+  "need_clean": "Temizlik",
+  "need_parks": "Parklar",
+  "need_power": "Elektrik",
+  "need_water": "Su",
+  "need_safety": "Güvenlik",
+  "need_fire": "Yangın güvenliği",
+  "zone_housing": "Konut",
+  "zone_care": "Eğitim ve sağlık",
+  "zone_utility": "Hizmetler",
+  "mood_0": "Çok öfkeli: insanlar bavullarını topluyor!",
+  "mood_1": "Mutsuz: sakinler söyleniyor.",
+  "mood_2": "Şöyle böyle: insanlar idare ediyor, o kadar.",
+  "mood_3": "Memnun: halk başkanını seviyor.",
+  "mood_4": "Çok mutlu: herkes seni övüyor!",
+  "district_core": "Merkez",
+  "district_north": "Kuzey",
+  "district_south": "Güney",
+  "district_east": "Doğu",
+  "district_west": "Batı",
+  "advice_build_1": "{count} kişi taşınmak istiyor ama yaşayacak yeri yok. Ev inşa et veya yükselt.",
+  "@advice_build_1": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "advice_build_2": "Çocukların yalnızca %{pct} kadarının sınıfı var. {building} inşa et veya yükselt.",
+  "@advice_build_2": {
+    "placeholders": {
+      "pct": {
+        "type": "int"
+      },
+      "building": {
+        "type": "String"
+      }
+    }
+  },
+  "advice_build_3": "Doktorlar sakinlerin yalnızca %{pct} kadarını tedavi edebiliyor. {building} inşa et veya yükselt.",
+  "@advice_build_3": {
+    "placeholders": {
+      "pct": {
+        "type": "int"
+      },
+      "building": {
+        "type": "String"
+      }
+    }
+  },
+  "advice_build_4": "Çöpün yalnızca %{pct} kadarı toplanıyor. {building} inşa et veya yükselt.",
+  "@advice_build_4": {
+    "placeholders": {
+      "pct": {
+        "type": "int"
+      },
+      "building": {
+        "type": "String"
+      }
+    }
+  },
+  "advice_build_5": "Yeşil alan sakinlerin yalnızca %{pct} kadarına yetiyor. {building} inşa et veya yükselt.",
+  "@advice_build_5": {
+    "placeholders": {
+      "pct": {
+        "type": "int"
+      },
+      "building": {
+        "type": "String"
+      }
+    }
+  },
+  "advice_need_power": "Elektrik kasabanın yalnızca %{pct} kadarına yetiyor, binalar daha az kazanıyor. {building} inşa et veya yükselt.",
+  "@advice_need_power": {
+    "placeholders": {
+      "pct": {
+        "type": "int"
+      },
+      "building": {
+        "type": "String"
+      }
+    }
+  },
+  "advice_need_water": "Su kasabanın yalnızca %{pct} kadarına ulaşıyor, binalar daha az kazanıyor. {building} inşa et veya yükselt.",
+  "@advice_need_water": {
+    "placeholders": {
+      "pct": {
+        "type": "int"
+      },
+      "building": {
+        "type": "String"
+      }
+    }
+  },
+  "advice_need_safety": "Polis sakinlerin yalnızca %{pct} kadarını kollayabiliyor. {building} inşa et veya yükselt.",
+  "@advice_need_safety": {
+    "placeholders": {
+      "pct": {
+        "type": "int"
+      },
+      "building": {
+        "type": "String"
+      }
+    }
+  },
+  "advice_need_fire": "İtfaiye kasabanın yalnızca %{pct} kadarını koruyabiliyor. {building} inşa et veya yükselt.",
+  "@advice_need_fire": {
+    "placeholders": {
+      "pct": {
+        "type": "int"
+      },
+      "building": {
+        "type": "String"
+      }
+    }
+  },
+  "advice_build_6": "Plan için {building} gerekli. Bir parsel seç ve inşa et.",
+  "@advice_build_6": {
+    "placeholders": {
+      "building": {
+        "type": "String"
+      }
+    }
+  },
+  "advice_upgrade_1": "Boş parsel yok: daha çok kişiye hizmet için {building} yükselt.",
+  "@advice_upgrade_1": {
+    "placeholders": {
+      "building": {
+        "type": "String"
+      }
+    }
+  },
+  "advice_upgrade_2": "Plan için {building} seviye {level} olmalı. Yükselt.",
+  "@advice_upgrade_2": {
+    "placeholders": {
+      "building": {
+        "type": "String"
+      },
+      "level": {
+        "type": "int"
+      }
+    }
+  },
+  "advice_district_1": "{building} için yer kalmadı. {district} mahallesini satın al.",
+  "@advice_district_1": {
+    "placeholders": {
+      "building": {
+        "type": "String"
+      },
+      "district": {
+        "type": "String"
+      }
+    }
+  },
+  "advice_district_2": "Plan için {district} mahallesi gerekli. Yeni parseller için satın al.",
+  "@advice_district_2": {
+    "placeholders": {
+      "district": {
+        "type": "String"
+      }
+    }
+  },
+  "advice_problem_1": "İnsanlar çadırda yatıyor! Ev inşa et ya da şimdi barınak için öde.",
+  "advice_problem_2": "Sokaklarda çöp birikiyor! Temizlik için öde ya da bir atık tesisi inşa et.",
+  "advice_problem_3": "İnsanlar hasta! Şimdi doktorlar için öde ya da bir klinik inşa et.",
+  "advice_problem_4": "Çocuklar okula gitmiyor! Özel öğretmenler için öde ya da daha fazla sınıf inşa et.",
+  "advice_problem_5": "Elektrik kesik! Elektrikçilere öde ya da onarımı bekle.",
+  "advice_policy_1": "Yüksek kira insanları mutsuz eder. Adil kirayı dene.",
+  "advice_policy_2": "Bakım gideri kira gelirinden fazla: bütçe açık veriyor.",
+  "advice_policy_3": "Hizmetlerin parası yetmiyor, yarı güçte çalışıyorlar! Elinde biraz para tut ve giderleri kıs.",
+  "quest_build": "{building} inşa et: {count}",
+  "@quest_build": {
+    "placeholders": {
+      "building": {
+        "type": "String"
+      },
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "quest_level": "{building} seviyesini {level} yap",
+  "@quest_level": {
+    "placeholders": {
+      "building": {
+        "type": "String"
+      },
+      "level": {
+        "type": "int"
+      }
+    }
+  },
+  "quest_population": "{count} nüfusa ulaş",
+  "@quest_population": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "quest_disasterDamage": "Büyük afeti {max} veya daha az hasarla bitir",
+  "@quest_disasterDamage": {
+    "placeholders": {
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "finaleReplay": "Finali tekrar oyna",
+  "finaleReplayHint": "Daha çok yıldız bonus verir, en iyi sonuç sayılır",
+  "quest_satisfaction": "Memnuniyeti {seconds} sn boyunca en az %{min} seviyesinde tut",
+  "@quest_satisfaction": {
+    "placeholders": {
+      "min": {
+        "type": "int"
+      },
+      "seconds": {
+        "type": "int"
+      }
+    }
+  },
+  "quest_coverage": "{need}: sakinlerin %{min} kadarına hizmet ver",
+  "@quest_coverage": {
+    "placeholders": {
+      "need": {
+        "type": "String"
+      },
+      "min": {
+        "type": "int"
+      }
+    }
+  },
+  "quest_district": "{district} mahallesini satın al",
+  "@quest_district": {
+    "placeholders": {
+      "district": {
+        "type": "String"
+      }
+    }
+  },
+  "lock_quests": "{count} görev daha tamamlanınca açılır",
+  "@lock_quests": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "storyT_s1_hub": "Halkın Ruh Hali",
+  "story_s1_hub_1": "Yüzü olan yuvarlak düğmeyi görüyor musun? İnsanlarının ruh hali o. Dokun, neye ihtiyaçları olduğunu gör Başkanım.",
+  "story_s1_hub_2": "Mutlu insan daha çok kazanır. Mutsuzlar arabalarını toplayıp gider. Gördüm. Çoğunlukla keçilerde.",
+  "storyT_s1_homes": "Gerçek Bir Çatı",
+  "story_s1_homes_1": "İlk ev yükseldi! Buradaki ustalar hızlıdır, yeni evler hemen komşularla dolar.",
+  "story_s1_homes_2": "Evler komşu getirir, komşular da biraz kira öder. Daha çok ev, daha çok insan, daha çok ihtiyaç.",
+  "storyT_s1_sick": "Köyde Humma",
+  "story_s1_sick_1": "Başkanım, insanlar hasta! Yaşlı şifacı yetişemiyor. Şimdilik bir doktora öde, daha iyisi bir klinik inşa et.",
+  "storyT_s1_clinic": "Klinik Hizmete Girdi",
+  "story_s1_clinic_1": "Bir klinik! Her bina yalnızca belli sayıda insana hizmet verir. Köy büyürken sağlık çubuğuna göz at.",
+  "story_s1_clinic_2": "Kalabalıklaşınca kliniği bir seviye yükselt ya da bir tane daha inşa et. Sağlıklı insan daha çok çalışır.",
+  "storyT_s1_school": "Tebeşir ve Sıralar",
+  "story_s1_school_1": "Kendi okulumuz! Artık dersler zeytin ağacının altında değil. Çocuklar sınıfta öğrenir, düğmeden değil.",
+  "storyT_s1_land": "Doğu Tarlaları",
+  "story_s1_land_1": "Doğu tarlaları bizim! Evler ve hizmetler için daha çok parsel. Köy, sınırlarını aşıyor.",
+  "storyT_s1_happy": "Memnun Komşular",
+  "story_s1_happy_1": "Dinle Başkanım: sokaklarda insanlar mırıldanıyor. Memnun olan kalır, kuzenlerine de anlatır.",
+  "storyT_s2_classes": "Dersler Başlıyor",
+  "story_s2_classes_1": "Okul açık ve zil çalışıyor! Her yeni aileye sıra lazım, eğitime göz kulak ol.",
+  "storyT_s2_land": "Büyümeye Yer Var",
+  "story_s2_land_1": "Nehir Kıvrımı'na yeni arazi! İyi planla: evler okulların, parklar evlerin yanında. Sınıf oturma düzeni gibi.",
+  "storyT_s2_waste": "Temiz Sokaklar",
+  "story_s2_waste_1": "Atık tesisi çalışıyor. Şafakta kamyonlar, kahvaltıya kadar temiz sokaklar. Kediler bile onaylıyor.",
+  "storyT_s2_budget": "Ders: Bütçe",
+  "story_s2_budget_1": "Küçük bir ders Başkanım. Her hizmetin saniyede bir bakım gideri var, önce evlerin kirası bunu öder.",
+  "story_s2_budget_2": "Kiradan fazlasını harcarsan kalanı gelirinden çıkar. İnsanların ihtiyacı kadar inşa et, fazlasını değil.",
+  "storyT_s3_land": "İki Yeni Mahalle",
+  "story_s3_land_1": "İki mahalle satın alındı! Siluet her yöne yayılıyor. Daha büyük bir harita lazım. Bir de daha çok kahve.",
+  "storyT_s3_parks": "Yeşil Akciğerler",
+  "story_s3_parks_1": "Üç park! Kulelerin arasında ağaçlar, fıskiyelerin yanında banklar. Fabrika işçileri bile gülümsüyor.",
+  "storyT_s3_goal": "Şehir Vızıldıyor",
+  "story_s3_goal_1": "Memnuniyet yüksek, trenler tam saatinde. Hep böyle tut Başkanım: mutlu şehir zengin şehirdir.",
+  "achName_city10": "İnşaatçı",
+  "achDesc_city10": "Şehirde 10 bina ya da yükseltme tamamla.",
+  "achName_city60": "Usta İnşaatçı",
+  "achDesc_city60": "Şehirde 60 bina ya da yükseltme tamamla.",
+  "achName_land1": "Yeni Ufuklar",
+  "achDesc_land1": "İlk mahalleni satın al.",
+  "achName_land8": "Toprak Baronu",
+  "achDesc_land8": "8 mahalle satın al.",
+  "achName_happy80": "Memnun Şehir",
+  "achDesc_happy80": "%80 memnuniyete ulaş.",
+  "achName_happy95": "Sevilen Başkan",
+  "achDesc_happy95": "%95 memnuniyete ulaş.",
+  "hubTabStatus": "Durum",
+  "hubTabBuildings": "Binalar",
+  "hubTabLand": "Arazi",
+  "hubTabPolicy": "Politika",
+  "hubTabGoals": "Hedefler",
+  "hubSatisfaction": "Memnuniyet",
+  "hubSatisfactionPct": "Memnuniyet %{pct}",
+  "@hubSatisfactionPct": {
+    "placeholders": {
+      "pct": {
+        "type": "int"
+      }
+    }
+  },
+  "hubResidents": "{pop} sakin, evlerde {cap} kişilik yer",
+  "@hubResidents": {
+    "placeholders": {
+      "pop": {
+        "type": "int"
+      },
+      "cap": {
+        "type": "int"
+      }
+    }
+  },
+  "hubDevelopTitle": "Neyi geliştirmeli?",
+  "hubShowMe": "Göster",
+  "hubNothingToDo": "Acil bir şey yok. İnsanların gayet iyi!",
+  "hubNeedsTitle": "İhtiyaçlar",
+  "hubServed": "{total} kişiden {served} kişi hizmet alıyor",
+  "@hubServed": {
+    "placeholders": {
+      "served": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "hubNoFreeParcel": "Boş parsel yok. Önce arazi satın al.",
+  "hubBuilt": "İnşa edilen: {count}",
+  "@hubBuilt": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "hubFreeParcels": "Boş parseller: {count}",
+  "@hubFreeParcels": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "bldServes": "{n} kişiye hizmet",
+  "@bldServes": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "bldUpkeepPerSec": "Bakım {amount}/sn",
+  "@bldUpkeepPerSec": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "bldCapacityLabel": "Kapasite",
+  "bldBudgetPerSec": "Bütçe {amount}/sn",
+  "@bldBudgetPerSec": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "buildHereTitle": "Buraya inşa et",
+  "buildSizeS": "Küçük parsel",
+  "buildSizeL": "Büyük parsel",
+  "buildNoTypes": "Bu parsele henüz bir şey inşa edilemez.",
+  "upgradeToLevel": "{level}. seviyeye yükselt",
+  "@upgradeToLevel": {
+    "placeholders": {
+      "level": {
+        "type": "int"
+      }
+    }
+  },
+  "parcelBuilding": "İnşa ediliyor",
+  "parcelUpgrading": "{level}. seviyeye yükseltiliyor",
+  "@parcelUpgrading": {
+    "placeholders": {
+      "level": {
+        "type": "int"
+      }
+    }
+  },
+  "landIntro": "İnşa edeceğin yeni parseller için arazi satın al.",
+  "landParcels": "Parseller: {count}",
+  "@landParcels": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "landBuy": "Satın al",
+  "landOwned": "Senin",
+  "budgetTitle": "Şehir bütçesi",
+  "budgetBalance": "Bakiye {amount}/sn",
+  "@budgetBalance": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "budgetDeficitNote": "Bakım gideri kiradan fazla: kalanı gelirinden çıkar.",
+  "budgetSurplusNote": "Kira tüm bakım giderini karşılıyor. Kalanı cüzdanına girer.",
+  "budgetUnderfunded": "Para yetmiyor! Bütçe toparlanana kadar hizmetler yarı güçte çalışır.",
+  "goalsStepsTitle": "Plan",
+  "goalsFinalTitle": "Son hedefler",
+  "goalsCurrent": "Şimdi",
+  "toastBuildStarted": "İnşaat başladı: {name}",
+  "@toastBuildStarted": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "toastUpgradeStarted": "{name} {level}. seviyeye yükseltiliyor",
+  "@toastUpgradeStarted": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "level": {
+        "type": "int"
+      }
+    }
+  },
+  "bannerBuilt": "{name} hazır!",
+  "@bannerBuilt": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "bannerUpgraded": "{name} artık {level}. seviye!",
+  "@bannerUpgraded": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "level": {
+        "type": "int"
+      }
+    }
+  },
+  "bannerDistrict": "{district} mahallesi artık senin!",
+  "@bannerDistrict": {
+    "placeholders": {
+      "district": {
+        "type": "String"
+      }
+    }
+  },
+  "bannerUnderfunded": "Bütçe boş! Hizmetler yarı güçte",
+  "bannerFunded": "Bütçe toparlandı. Hizmetler geri döndü",
+  "guideTipCity1": "Yüzlü yuvarlak düğme insanların ruh halini gösterir. Sırada ne inşa edeceğini görmek için dokun.",
+  "guideTipCity2": "Binalar satın alınır alınmaz çalışır. Ödemeden önce her birinin neyi değiştireceğini görmek için boş bir parsele dokun.",
+  "guideTipCity3": "Her hizmet yalnızca belli sayıda insana ulaşır. Çubuğu düşünce yükselt ya da bir tane daha inşa et.",
+  "achName_ads10": "Sponsorlu Başkan",
+  "achDesc_ads10": "10 bedava para reklamı izle.",
+  "bld_shelter_name": "Acil Durum Sığınağı",
+  "bld_shelter_desc": "Doğal afetler ve acil durumlarda sakinleri korur ve yardım sağlar.",
+  "disaster_flood_name": "Sel",
+  "disaster_storm_name": "Fırtına",
+  "disaster_fire_name": "Yangın",
+  "disaster_incident_name": "Kaza",
+  "disaster_warning_flood": "Sel Uyarısı: Yükselen sular tespit edildi!",
+  "disaster_warning_storm": "Fırtına Uyarısı: Şiddetli fırtına yaklaşıyor!",
+  "disaster_warning_fire": "Yangın Uyarısı: Alevler hızla yayılıyor!",
+  "disaster_warning_incident": "Olay Uyarısı: Acil durum bildirildi!",
+  "disaster_phase_warning": "Uyarı",
+  "disaster_phase_preparation": "Hazırlık",
+  "disaster_phase_impact": "Vuruş",
+  "disaster_phase_incident": "Olay",
+  "disaster_phase_recovery": "Toparlanma",
+  "disaster_help_ad": "Acil Yardım",
+  "barCity": "Şehir",
+  "barShop": "Dükkân",
+  "barBuild": "İnşaat",
+  "barUpgrades": "Geliştirmeler",
+  "hubTabOverview": "Genel Bakış",
+  "hubTabIndicators": "Göstergeler",
+  "hubTabNeeds": "İhtiyaçlar",
+  "hubSecCity": "Şehir",
+  "hubSecGoals": "Hedefler",
+  "hubSecCollection": "Koleksiyon",
+  "hubSubIndicators": "Şehrin her bölümü ne kadar memnun.",
+  "hubSubNeeds": "Halkın istedikleri ve hangi yapı karşılar.",
+  "hubSubChallenges": "Hediyeli küçük görevler. Bitir, serini uzat.",
+  "hubSubCalendar": "Her gün gir, daha büyük hediye kazan.",
+  "hubSubLandmarks": "Tüm bölge için büyük anıtlar inşa et.",
+  "hubSubRank": "Madalyalar rütbeni yükseltir, ayrıcalık açar.",
+  "hubSubRegion": "Beş şehir, yıldızları ve ödülleri.",
+  "cityPopCap": "Nüfus: {pop} / {cap}",
+  "cityNetIncomeSec": "Net Gelir: {val}/sn",
+  "cityStageProgress": "Aşama İlerlemesi: %{val}",
+  "cityDisasterState": "Afet: {status}",
+  "cityDisasterCalm": "Sakin ve Hazır",
+  "cityDisasterActive": "Aktif: {name} (-%{pct} hasar)",
+  "needStatusCovered": "Karşılandı",
+  "needStatusDeficit": "Eksik: {amount}",
+  "needFixedBy": "Karşılayan: {name}",
+  "needActionBuild": "İnşa Et",
+  "needActionUpgrade": "Yükselt",
+  "boostMaxed": "Gelir artışı maksimumda (30 dk)!",
+  "autoCollect": "Otomatik toplama",
+  "autoCollectActive": "Etkin",
+  "autoCollectInactive": "Devre dışı",
+  "autoCollectAlwaysManual": "Her zaman manuel",
+  "autoCollectActivate": "Otomatik toplamayı etkinleştir",
+  "autoCollectNeedsManager": "Önce bir müdür ata",
+  "shopTitle": "Dükkân",
+  "shopTabShop": "Dükkân",
+  "shopDailyGift": "Günlük Hediye",
+  "shopDailyStreak": "Gün serisi: {n}",
+  "shopDailyClaim": "Hediyeyi Al",
+  "shopDailyClaimed": "Alındı",
+  "shopDailyComeBack": "Yarın gel",
+  "shopDailyForgive": "Bir gün kaçırırsan serin korunur",
+  "shopWheelTitle": "Şans Çarkı",
+  "shopWheelSpin": "Çarkı Çevir",
+  "shopWheelPrizeWon": "Kazandın: {prize}",
+  "shopSectionFree": "Ücretsiz ve Reklam Fırsatları",
+  "shopSectionGems": "Elmas Pazarı",
+  "shopAdGems": "+2 Elmas",
+  "shopAdCoins": "10 dk Gelir",
+  "shopCoinsTier1": "3 dk Gelir",
+  "shopCoinsTier2": "9 dk Gelir",
+  "shopCoinsTier3": "24 dk Gelir",
+  "offline4x": "Elmaslarla 4x",
+  "shopRemainingDaily": "Bugün kalan: {n}",
+  "shopCooldown": "Bekleme: {time}",
+  "shopNotEnoughGems": "Yeterli elmas yok",
+  "shopGems": "Elmaslar",
+  "mgrIncomeBoost": "Bina geliri +%{pct}",
+  "assignManager": "Yönetici Ata",
+  "changeManager": "Değiştir",
+  "unassignManager": "Ayrıl",
+  "managerAssignedHere": "Burada görevli",
+  "managerAssignedTo": "{building} görevli",
+  "managerFree": "Boşta",
+  "managerPickerTitle": "Yönetici Seç",
+  "swapManager": "Değiştir",
+  "noManagerAssigned": "Yönetici yok",
+  "managerAssignedToast": "Yönetici başarıyla atandı",
+  "managerUnassignedToast": "Yönetici ayrıldı",
+  "buildFreeUpgradeTitle": "Herkes İçin Ücretsiz Yükseltme",
+  "buildFreeUpgradeSubtitle": "Tüm binaları 1 seviye yükseltmek için 3 reklam izle",
+  "buildFreeUpgradeWatch": "Reklam İzle ({cur}/3)",
+  "buildFreeUpgradeMaxCap": "Tüm binalar azami seviyede",
+  "buildDialogTitle": "İnşaat ve Yükseltmeler",
+  "buildTabBuildings": "Binalar",
+  "buildTabParcels": "Boş Parseller",
+  "buildUpgradeBtn": "Yükselt",
+  "buildMaxLevel": "Azami Seviye",
+  "buildEmptyParcelReady": "Boş arsa - İnşaya hazır",
+  "buildParcelLocked": "Kilitli - Daha yüksek seviye gerekli",
+  "buildZoneHousing": "Konut Bölgesi",
+  "buildZoneCare": "Hizmet Bölgesi",
+  "buildZoneUtility": "Tesis Bölgesi",
+  "buildNoEmptyParcels": "Şu anda boş parsel yok",
+  "bld_shop_name": "Dükkân",
+  "bld_shop_desc": "Komşulara satar: yanındaki ev ve parkı sever, rakip dükkândan nefret eder.",
+  "bld_workshop_name": "Atölye",
+  "bld_workshop_desc": "Büyük gelir, ama gürültü ve duman yandaki evleri rahatsız eder. Dükkânları ve diğer atölyeleri sever.",
+  "need_trade": "Gelir",
+  "zone_commerce": "Ticaret",
+  "placeCancel": "İptal",
+  "placePickLot": "Bir parsel seç: sayı komşulara etkisidir",
+  "placeBuildHere": "Burada inşa et · {cost}",
+  "placeMoveHere": "Buraya taşı · {cost}",
+  "placeNoLot": "Bu bina için boş parsel yok",
+  "placeReserve": "Önce hedeflerin istediği binalara yer bırak",
+  "placeMove": "Taşı",
+  "placeMoveHint": "Bu bina için yeni parseli seç",
+  "palTitle": "Ne inşa edeceksin?",
+  "palLocked": "Kilitli",
+  "palFree": "{n} boş",
+  "faceTooltip": "Şehrin ruh hali",
+  "barCouncil": "Meclis",
+  "goalDoneTitle": "Hedef tamam!",
+  "goalDoubleAd": "İkiye katla",
+  "goalDoubleHint": "Kısa bir reklam izle, ödül iki katı olsun",
+  "req_night_market_text": "Dükkan sahibi geceleri açık kalmak istiyor.",
+  "req_night_market_a": "Geç açık kal",
+  "req_night_market_b": "Huzuru koru",
+  "req_bakery_queue_text": "Fırının önünde uzun bir kuyruk var.",
+  "req_bakery_queue_a": "Bedava ekmek dağıt",
+  "req_bakery_queue_b": "Beklesinler",
+  "req_park_bench_text": "Komşular parka daha fazla bank istiyor.",
+  "req_park_bench_a": "Bank al",
+  "req_park_bench_b": "Parayı biriktir",
+  "req_school_trip_text": "Okul tarlalara bir gezi planlıyor.",
+  "req_school_trip_a": "Otobüsü öde",
+  "req_school_trip_b": "Sınıfta kal",
+  "req_school_trip_thanks_text": "Çocuklar sana bir şarkıyla teşekkür ediyor.",
+  "req_school_trip_thanks_a": "Alkışla",
+  "req_school_trip_thanks_b": "Pencereden el salla",
+  "req_clinic_night_text": "Klinik bir gece hemşiresi arıyor.",
+  "req_clinic_night_a": "İşe al",
+  "req_clinic_night_b": "Vardiyaları paylaştır",
+  "req_garbage_smell_text": "Sokakta kötü bir koku var.",
+  "req_garbage_smell_a": "Bugün temizle",
+  "req_garbage_smell_b": "Pencereleri aç",
+  "req_market_day_text": "Çiftçiler meydanda pazar günü istiyor.",
+  "req_market_day_a": "İzin ver",
+  "req_market_day_b": "Kibarca reddet",
+  "req_lost_cat_text": "Bir çocuk evlerin yakınında kedisini kaybetti.",
+  "req_lost_cat_a": "Aramaya yardım et",
+  "req_lost_cat_b": "İlan as",
+  "req_power_flicker_text": "Akşamları ışıklar titriyor.",
+  "req_power_flicker_a": "Hattı onar",
+  "req_power_flicker_b": "Bu gece mum kullan",
+  "req_water_leak_text": "Yolun altında bir boru sızdırıyor.",
+  "req_water_leak_a": "Şimdi kaz",
+  "req_water_leak_b": "Sonra yamala",
+  "req_new_neighbour_text": "Bir aile yan eve taşınmak istiyor.",
+  "req_new_neighbour_a": "Hoş geldin de",
+  "req_new_neighbour_b": "Depozito iste",
+  "req_street_music_text": "Bir müzisyen köşede çalıyor.",
+  "req_street_music_a": "Çalsın",
+  "req_street_music_b": "Gitmesini iste",
+  "req_tool_shed_text": "Atölye bir alet kulübesi yapmayı öneriyor.",
+  "req_tool_shed_a": "Kabul et",
+  "req_tool_shed_b": "Avluyu açık bırak",
+  "req_festival_lights_text": "Köy hasat gecesi için fener istiyor.",
+  "req_festival_lights_a": "Fener al",
+  "req_festival_lights_b": "Eskileri kullan",
+  "req_festival_crowd_text": "Fenerlerin altında kalabalık toplanıyor.",
+  "req_festival_crowd_a": "Atıştırmalık sat",
+  "req_festival_crowd_b": "Geceyi yaşa",
+  "req_shelter_drill_text": "Sığınak bir güvenlik tatbikatı istiyor.",
+  "req_shelter_drill_a": "Tatbikat yap",
+  "req_shelter_drill_b": "Rehber as",
+  "req_crow_fields_text": "Kargalar doğu tarlalarındaki tohumları yiyor.",
+  "req_crow_fields_a": "Korkuluk yap",
+  "req_crow_fields_b": "Kaybı paylaş",
+  "req_too_noisy_text": "Komşular atölyenin gürültülü olduğunu söylüyor.",
+  "req_too_noisy_a": "Duvar ekle",
+  "req_too_noisy_b": "Daha kısa saatler",
+  "req_dry_well_text": "Eski kuyu bu hafta azaldı.",
+  "req_dry_well_a": "Daha derin kaz",
+  "req_dry_well_b": "Suyu kıs",
+  "req_bridge_toll_text": "Bir tüccar köprüde küçük bir geçiş ücreti öneriyor.",
+  "req_bridge_toll_a": "Kabul et",
+  "req_bridge_toll_b": "Ücretsiz kalsın",
+  "req_garden_club_text": "Bir bahçe kulübü çiçek tarhı istiyor.",
+  "req_garden_club_a": "Çiçek ek",
+  "req_garden_club_b": "Sebze ek",
+  "req_stray_dogs_text": "Başıboş köpekler çocukları eve kadar takip ediyor.",
+  "req_stray_dogs_a": "Barınak yap",
+  "req_stray_dogs_b": "Besle",
+  "req_old_clock_text": "Eski saat kulesi durdu.",
+  "req_old_clock_a": "Onar",
+  "req_old_clock_b": "Bırak",
+  "req_rainy_roofs_text": "Yağmur geliyor, çatılar yamanmalı.",
+  "req_rainy_roofs_a": "Çatıları yama",
+  "req_rainy_roofs_b": "Kova dağıt",
+  "req_trade_fair_text": "Komşu köyler seni bir ticaret fuarına çağırıyor.",
+  "req_trade_fair_a": "Git ve ticaret yap",
+  "req_trade_fair_b": "Hediye sepeti gönder",
+  "req_library_corner_text": "Okul bir okuma köşesi istiyor.",
+  "req_library_corner_a": "Destekle",
+  "req_library_corner_b": "Eski kitap topla",
+  "req_fire_safety_text": "Biri geceleri ateşi yanık bırakmış.",
+  "req_fire_safety_a": "Güvenlik konuşması yap",
+  "req_fire_safety_b": "Uyarı levhası as",
+  "req_c2_power_lines_text": "Okul Caddesi'nin üstünde eski elektrik hatları vızıldıyor.",
+  "req_c2_power_lines_a": "Kabloları gömelim",
+  "req_c2_power_lines_b": "Şimdilik yamala",
+  "req_c2_spare_generator_text": "Santral bir günlüğüne yedek jeneratör ödünç verebilir.",
+  "req_c2_spare_generator_a": "Dükkânları çalıştır",
+  "req_c2_spare_generator_b": "Evleri aydınlat",
+  "req_c2_storm_shutters_text": "Kara bulutlar geliyor. Panjurlar indirimde.",
+  "req_c2_storm_shutters_a": "Herkese panjur",
+  "req_c2_storm_shutters_b": "Parayı biriktir",
+  "req_c2_night_crew_text": "Işıklar bütün akşam titredi.",
+  "req_c2_night_crew_a": "Gece ekibi tut",
+  "req_c2_night_crew_b": "Mum dağıt",
+  "req_c2_reading_hour_text": "Kütüphane çocuklar için okuma saati istiyor.",
+  "req_c2_reading_hour_a": "Okuma saati başlat",
+  "req_c2_reading_hour_b": "Eski kitapları sat",
+  "req_c2_bank_line_text": "Bankanın önünde uzun bir kuyruk var.",
+  "req_c2_bank_line_a": "İkinci gişeyi aç",
+  "req_c2_bank_line_b": "Dışarıda çay ikram et",
+  "req_c2_school_bus_text": "Bazı öğrenciler okula çok uzaktan yürüyor.",
+  "req_c2_school_bus_a": "Okul servisi başlat",
+  "req_c2_school_bus_b": "Yürüsünler",
+  "req_c2_quiet_ward_text": "Hastane yeni, sessiz bir koğuş istiyor.",
+  "req_c2_quiet_ward_a": "Koğuşu inşa et",
+  "req_c2_quiet_ward_b": "Odayı kiraya ver",
+  "req_c2_flu_week_text": "Grip mevsimi yaklaşıyor. Klinik yardım istiyor.",
+  "req_c2_flu_week_a": "Aşı haftasını destekle",
+  "req_c2_flu_week_b": "Bu yıl geç",
+  "req_c2_police_scooter_text": "Polis pazarı gezmek için bir scooter istiyor.",
+  "req_c2_police_scooter_a": "Scooter satın al",
+  "req_c2_police_scooter_b": "Eski bisikletler kalsın",
+  "req_c2_two_squares_text": "İki mahalle yeni çeşmeyi istiyor.",
+  "req_c2_two_squares_a": "Doğuda meydan",
+  "req_c2_two_squares_b": "Batıda dükkân sokağı",
+  "req_c2_clogged_gutters_text": "Yağmur geliyor, oluklar tıkalı.",
+  "req_c2_clogged_gutters_a": "Ekip tut",
+  "req_c2_clogged_gutters_b": "Komşular temizlesin",
+  "req_c2_water_tower_text": "Su kulesinin boyası dökülüyor.",
+  "req_c2_water_tower_a": "Canlı renge boya",
+  "req_c2_water_tower_b": "Paslı kalsın",
+  "req_c2_storm_closing_text": "Fırtına geliyor. Dükkânlar erken kapanmak istiyor.",
+  "req_c2_storm_closing_a": "Açık kal",
+  "req_c2_storm_closing_b": "Kapat ve sağlamlaştır",
+  "req_c2_siren_order_text": "Atölye fırtına sirenleri yapmayı öneriyor.",
+  "req_c2_siren_order_a": "Sirenleri sipariş et",
+  "req_c2_siren_order_b": "Parayı tut",
+  "req_c2_park_lanterns_text": "Aileler akşam yürüyüşleri için fener istiyor.",
+  "req_c2_park_lanterns_a": "Fener as",
+  "req_c2_park_lanterns_b": "Gece tezgâhı aç",
+  "req_c2_school_leak_text": "Okulun çatısı her yağmurda akıyor.",
+  "req_c2_school_leak_a": "Çatıyı onar",
+  "req_c2_school_leak_b": "Kütüphanede ders",
+  "req_c2_sorting_bins_text": "Çöp deposu ayrıştırma kutuları öneriyor.",
+  "req_c2_sorting_bins_a": "Kutuları satın al",
+  "req_c2_sorting_bins_b": "Hurdayı sat",
+  "req_c2_harvest_stage_text": "Kasaba meydanda bir hasat sahnesi istiyor.",
+  "req_c2_harvest_stage_a": "Sahneyi kur",
+  "req_c2_harvest_stage_b": "Sadece piknik",
+  "req_c2_storm_watch_text": "Gönüllüler fırtına nöbeti tatbikatı istiyor.",
+  "req_c2_storm_watch_a": "Tatbikat yap",
+  "req_c2_storm_watch_b": "İlan as",
+  "req_c3_filter_chimney_text": "Fabrika bacasından duman yükseliyor.",
+  "req_c3_filter_chimney_a": "Yeni filtre tak",
+  "req_c3_filter_chimney_b": "Ek vardiya çalıştır",
+  "req_c3_night_match_text": "Taraftarlar gece maçı için stadı dolduruyor.",
+  "req_c3_night_match_a": "Daha çok bilet sat",
+  "req_c3_night_match_b": "Çocuklara bedava yer",
+  "req_c3_weekend_sale_text": "AVM büyük bir hafta sonu indirimi planlıyor.",
+  "req_c3_weekend_sale_a": "İndirime katıl",
+  "req_c3_weekend_sale_b": "Fiyatları koru",
+  "req_c3_tour_group_text": "Büyük bir tur grubu otelde oda istiyor.",
+  "req_c3_tour_group_a": "Tüm odaları aç",
+  "req_c3_tour_group_b": "Geceler sakin kalsın",
+  "req_c3_tower_lift_text": "Kulenin asansörü öğlen duruyor.",
+  "req_c3_tower_lift_a": "Tamir ekibini çağır",
+  "req_c3_tower_lift_b": "Merdiven kullansınlar",
+  "req_c3_new_lab_text": "Üniversite yeni bir laboratuvar istiyor.",
+  "req_c3_new_lab_a": "Laboratuvarı destekle",
+  "req_c3_new_lab_b": "Bu yıl olmaz",
+  "req_c3_student_beds_text": "Öğrenciler kampüse yakın yatak istiyor.",
+  "req_c3_student_beds_a": "Eski evleri çevir",
+  "req_c3_student_beds_b": "Gidip gelsinler",
+  "req_c3_campus_fair_text": "Öğrenciler kampüs yakınında sokak fuarı planlıyor.",
+  "req_c3_campus_fair_a": "Caddeyi kapat",
+  "req_c3_campus_fair_b": "Tezgâh yeri sat",
+  "req_c3_hydrants_text": "İtfaiyeciler eski sokaklarda paslı hidrant buldu.",
+  "req_c3_hydrants_a": "Hidrantları yenile",
+  "req_c3_hydrants_b": "Sonra kontrol et",
+  "req_c3_school_drill_text": "Okul gerçek bir itfaiye aracıyla tatbikat istiyor.",
+  "req_c3_school_drill_a": "İtfaiyeyi çağır",
+  "req_c3_school_drill_b": "Düdükle tatbikat",
+  "req_c3_old_wiring_text": "En eski sokakta eski tesisat çıtırdıyor.",
+  "req_c3_old_wiring_a": "Tesisatı yenile",
+  "req_c3_old_wiring_b": "Uyarı as",
+  "req_c3_dry_lawn_text": "Park çimleri saman gibi kurudu.",
+  "req_c3_dry_lawn_a": "Çimleri sula",
+  "req_c3_dry_lawn_b": "Biç, samanı sat",
+  "req_c3_grill_spots_text": "Aileler parkta mangal yakmak istiyor.",
+  "req_c3_grill_spots_a": "Mangal alanı aç",
+  "req_c3_grill_spots_b": "Açık ateş yasak",
+  "req_c3_brass_band_text": "Polis bandosu caddede yürümek istiyor.",
+  "req_c3_brass_band_a": "Caddeyi kapat",
+  "req_c3_brass_band_b": "Meydanda çalsın",
+  "req_c3_rush_hour_text": "Her akşam trafik caddeyi kilitliyor.",
+  "req_c3_rush_hour_a": "Trafik ışığı koy",
+  "req_c3_rush_hour_b": "Trafik görevlisi tut",
+  "req_c3_peak_power_text": "Şehrin elektrik tüketimi rekor kırdı.",
+  "req_c3_peak_power_a": "Sokak lambalarını kıs",
+  "req_c3_peak_power_b": "Fazladan enerji al",
+  "req_c3_water_pumps_text": "Üst katlarda su basıncı düşüyor.",
+  "req_c3_water_pumps_a": "Pompa kur",
+  "req_c3_water_pumps_b": "Geceleri kıs",
+  "req_c3_shelter_shelves_text": "Sığınakta battaniye ve lamba azaldı.",
+  "req_c3_shelter_shelves_a": "Rafları doldur",
+  "req_c3_shelter_shelves_b": "Bağış iste",
+  "req_c3_roof_gardens_text": "Sakinler çatılarda bahçe hayal ediyor.",
+  "req_c3_roof_gardens_a": "Çatı bahçesi kur",
+  "req_c3_roof_gardens_b": "Çatıları kirala",
+  "req_c3_extra_truck_text": "İtfaiye şefi kurak mevsimden önce bir araç daha istiyor.",
+  "req_c3_extra_truck_a": "Aracı satın al",
+  "req_c3_extra_truck_b": "Bir sezon bekle",
+  "req_c3_old_quarter_text": "Eski mahalle ve yeni kuleler para istiyor.",
+  "req_c3_old_quarter_a": "Eski mahalleyi onar",
+  "req_c3_old_quarter_b": "Kuleleri büyüt",
+  "reqTitle": "Bir komşu soruyor",
+  "reqEffectCoins": "+{n} jeton",
+  "reqEffectGems": "+{n} elmas",
+  "reqEffectMood": "Mutluluk +{n}",
+  "reqEffectBoost": "{min} dk gelir {pct}",
+  "reqCostCoins": "{n} jeton tutar",
+  "reqMarker": "Bir komşu konuşmak istiyor",
+  "levelGateNeeds": "Köyde {n} yapı daha kur",
+  "incident_fire": "Yangın",
+  "incident_leak": "Su kaçağı",
+  "incident_blackout": "Elektrik kesintisi",
+  "incident_sickness": "Hasta sakinler",
+  "crew_general": "Ekip",
+  "crew_fire": "İtfaiye ekibi",
+  "crew_repair": "Onarım ekibi",
+  "crew_medical": "Sağlık ekibi",
+  "emgIncident": "{kind}: ekip gönder",
+  "emgCrewsBusy": "Tüm ekipler meşgul",
+  "emgSendCrew": "Ekip gönder",
+  "emgIncidentLost": "{kind} durdurulamadı: -{coins}",
+  "emgIncidentSaved": "{kind} halledildi: +{coins}",
+  "finaleWave": "Dalga {n}/{total}",
+  "finalePrep": "Hazırlan: 4 seçenekten {n} seç ({picked}/{n})",
+  "finalePickParcel": "Bir binaya dokun",
+  "finaleOptBarrier": "Bariyer",
+  "finaleOptGenerator": "Jeneratör",
+  "finaleOptCrew": "Ekip",
+  "finaleOptShelter": "Sığınak",
+  "finaleDescBarrier": "Bir bina ve komşuları: oradaki darbeler sadece hafif hasar verir.",
+  "finaleDescGenerator": "Tek bir bina güvende: hiçbir şey ona zarar vermez.",
+  "finaleDescCrew": "Dalgalar için bir ekip daha.",
+  "finaleDescShelter": "Sakinler güvende: moral kaybı yarıya iner, onarım hızlanır.",
+  "finaleDescDefault": "2 hazırlık seç, sonra Hazır'a bas.",
+  "finaleReady": "Hazır",
+  "finaleResultTitle": "Afet sona erdi",
+  "finaleResultSaved": "{total} darbenin {saved} tanesi durduruldu",
+  "finaleResultReward": "Ödül: {coins}",
+  "finaleResultOk": "Devam",
+  "finaleStars": "{n} yıldız",
+  "councilBranch_economy": "Ekonomi",
+  "councilBranch_building": "İnşaat",
+  "councilBranch_services": "Hizmetler",
+  "councilBranch_crisis": "Kriz",
+  "councilBranch_people": "Halk",
+  "councilBranch_legacy": "Miras",
+  "councilNode_eco_income_1_name": "Pazar Günleri",
+  "councilNode_eco_income_1_desc": "Her seviyede gelir +%{v}.",
+  "@councilNode_eco_income_1_desc": {
+    "placeholders": {
+      "v": {
+        "type": "String"
+      }
+    }
+  },
+  "councilNode_eco_income_2_name": "Ticaret Fuarı",
+  "councilNode_eco_income_2_desc": "Her seviyede gelir +%{v}.",
+  "@councilNode_eco_income_2_desc": {
+    "placeholders": {
+      "v": {
+        "type": "String"
+      }
+    }
+  },
+  "councilNode_eco_income_3_name": "Altın Defter",
+  "councilNode_eco_income_3_desc": "Her seviyede gelir +%{v}.",
+  "@councilNode_eco_income_3_desc": {
+    "placeholders": {
+      "v": {
+        "type": "String"
+      }
+    }
+  },
+  "councilNode_eco_offline_name": "Gece Vardiyası",
+  "councilNode_eco_offline_desc": "Çevrimdışı kazanç her seviyede {v} saat daha uzun sürer.",
+  "@councilNode_eco_offline_desc": {
+    "placeholders": {
+      "v": {
+        "type": "String"
+      }
+    }
+  },
+  "councilNode_eco_collect_name": "Bahşiş Kutusu",
+  "councilNode_eco_collect_desc": "Topladığın her balon seviye başına %{v} daha fazla öder.",
+  "@councilNode_eco_collect_desc": {
+    "placeholders": {
+      "v": {
+        "type": "String"
+      }
+    }
+  },
+  "councilNode_eco_start_name": "Tohum Para",
+  "councilNode_eco_start_desc": "Her yeni şehir seviye başına %{v} fazla parayla başlar.",
+  "@councilNode_eco_start_desc": {
+    "placeholders": {
+      "v": {
+        "type": "String"
+      }
+    }
+  },
+  "councilNode_bld_discount_1_name": "Toplu Tuğla",
+  "councilNode_bld_discount_1_desc": "Yeni binalar seviye başına %{v} daha ucuz.",
+  "@councilNode_bld_discount_1_desc": {
+    "placeholders": {
+      "v": {
+        "type": "String"
+      }
+    }
+  },
+  "councilNode_bld_discount_2_name": "Dost Ustalar",
+  "councilNode_bld_discount_2_desc": "Yeni binalar seviye başına %{v} daha ucuz.",
+  "@councilNode_bld_discount_2_desc": {
+    "placeholders": {
+      "v": {
+        "type": "String"
+      }
+    }
+  },
+  "councilNode_bld_adjacency_1_name": "İyi Komşular",
+  "councilNode_bld_adjacency_1_desc": "İyi komşuluk seviye başına %{v} daha fazla yardım eder.",
+  "@councilNode_bld_adjacency_1_desc": {
+    "placeholders": {
+      "v": {
+        "type": "String"
+      }
+    }
+  },
+  "councilNode_bld_adjacency_2_name": "Bahçeli Sokaklar",
+  "councilNode_bld_adjacency_2_desc": "İyi komşuluk seviye başına %{v} daha fazla yardım eder.",
+  "@councilNode_bld_adjacency_2_desc": {
+    "placeholders": {
+      "v": {
+        "type": "String"
+      }
+    }
+  },
+  "councilNode_bld_upgrade_name": "Yenileme Kredisi",
+  "councilNode_bld_upgrade_desc": "Yükseltmeler seviye başına %{v} daha ucuz.",
+  "@councilNode_bld_upgrade_desc": {
+    "placeholders": {
+      "v": {
+        "type": "String"
+      }
+    }
+  },
+  "councilNode_bld_relocate_name": "Taşınma Günü",
+  "councilNode_bld_relocate_desc": "Seviye başına günde {v} ücretsiz bina taşıma.",
+  "@councilNode_bld_relocate_desc": {
+    "placeholders": {
+      "v": {
+        "type": "String"
+      }
+    }
+  },
+  "councilNode_svc_range_1_name": "Uzun Borular",
+  "councilNode_svc_range_1_desc": "Her hizmet seviye başına %{v} daha fazla kapsar.",
+  "@councilNode_svc_range_1_desc": {
+    "placeholders": {
+      "v": {
+        "type": "String"
+      }
+    }
+  },
+  "councilNode_svc_range_2_name": "Geniş Ağ",
+  "councilNode_svc_range_2_desc": "Her hizmet seviye başına %{v} daha fazla kapsar.",
+  "@councilNode_svc_range_2_desc": {
+    "placeholders": {
+      "v": {
+        "type": "String"
+      }
+    }
+  },
+  "councilNode_svc_upkeep_name": "Tutumlu Bakım",
+  "councilNode_svc_upkeep_desc": "Hizmet bakım giderleri seviye başına %{v} azalır.",
+  "@councilNode_svc_upkeep_desc": {
+    "placeholders": {
+      "v": {
+        "type": "String"
+      }
+    }
+  },
+  "councilNode_svc_transport_name": "Hızlı Şeritler",
+  "councilNode_svc_transport_desc": "Trafik sıkışıklığı seviye başına %{v} azalır.",
+  "@councilNode_svc_transport_desc": {
+    "placeholders": {
+      "v": {
+        "type": "String"
+      }
+    }
+  },
+  "councilNode_svc_districts_name": "Mahalle Ofisleri",
+  "councilNode_svc_districts_desc": "Seviye başına {v} ek mahalle müdürü koltuğu.",
+  "@councilNode_svc_districts_desc": {
+    "placeholders": {
+      "v": {
+        "type": "String"
+      }
+    }
+  },
+  "councilNode_svc_managers_name": "Deneyimli Müdürler",
+  "councilNode_svc_managers_desc": "Müdürler seviye başına %{v} daha fazla kazandırır.",
+  "@councilNode_svc_managers_desc": {
+    "placeholders": {
+      "v": {
+        "type": "String"
+      }
+    }
+  },
+  "councilNode_cr_warning_name": "Erken Sirenler",
+  "councilNode_cr_warning_desc": "Afet uyarısı seviye başına {v} sn uzar.",
+  "@councilNode_cr_warning_desc": {
+    "placeholders": {
+      "v": {
+        "type": "String"
+      }
+    }
+  },
+  "councilNode_cr_damage_1_name": "Fırtına Panjurları",
+  "councilNode_cr_damage_1_desc": "Afetler seviye başına %{v} daha az hasar verir.",
+  "@councilNode_cr_damage_1_desc": {
+    "placeholders": {
+      "v": {
+        "type": "String"
+      }
+    }
+  },
+  "councilNode_cr_damage_2_name": "Güçlendirilmiş Çatılar",
+  "councilNode_cr_damage_2_desc": "Afetler seviye başına %{v} daha az hasar verir.",
+  "@councilNode_cr_damage_2_desc": {
+    "placeholders": {
+      "v": {
+        "type": "String"
+      }
+    }
+  },
+  "councilNode_cr_crews_name": "Hızlı Ekipler",
+  "councilNode_cr_crews_desc": "Ekipler seviye başına %{v} daha hızlı gider ve çalışır.",
+  "@councilNode_cr_crews_desc": {
+    "placeholders": {
+      "v": {
+        "type": "String"
+      }
+    }
+  },
+  "councilNode_cr_free_fix_name": "Anında Müdahale",
+  "councilNode_cr_free_fix_desc": "Seviye başına günde {v} olay anında çözülür.",
+  "@councilNode_cr_free_fix_desc": {
+    "placeholders": {
+      "v": {
+        "type": "String"
+      }
+    }
+  },
+  "councilNode_cr_recovery_name": "Hızlı Toparlanma",
+  "councilNode_cr_recovery_desc": "Hasarlı binalar seviye başına %{v} daha hızlı toparlanır.",
+  "@councilNode_cr_recovery_desc": {
+    "placeholders": {
+      "v": {
+        "type": "String"
+      }
+    }
+  },
+  "councilNode_ppl_requests_name": "Açık Kapı",
+  "councilNode_ppl_requests_desc": "Komşuların teşekkür hediyeleri seviye başına %{v} daha büyük.",
+  "@councilNode_ppl_requests_desc": {
+    "placeholders": {
+      "v": {
+        "type": "String"
+      }
+    }
+  },
+  "councilNode_ppl_patience_name": "Açık Kulaklar",
+  "councilNode_ppl_patience_desc": "Komşular seviye başına %{v} daha erken uğrar.",
+  "@councilNode_ppl_patience_desc": {
+    "placeholders": {
+      "v": {
+        "type": "String"
+      }
+    }
+  },
+  "councilNode_ppl_satisfaction_name": "Festival Ruhu",
+  "councilNode_ppl_satisfaction_desc": "Memnuniyet seviye başına +%{v}.",
+  "@councilNode_ppl_satisfaction_desc": {
+    "placeholders": {
+      "v": {
+        "type": "String"
+      }
+    }
+  },
+  "councilNode_ppl_decor_name": "Çiçeklikler",
+  "councilNode_ppl_decor_desc": "Seviye başına {v} ek süs yeri.",
+  "@councilNode_ppl_decor_desc": {
+    "placeholders": {
+      "v": {
+        "type": "String"
+      }
+    }
+  },
+  "councilNode_ppl_region_name": "Kardeş Şehirler",
+  "councilNode_ppl_region_desc": "Bölge gelir bonusu seviye başına %{v} büyür.",
+  "@councilNode_ppl_region_desc": {
+    "placeholders": {
+      "v": {
+        "type": "String"
+      }
+    }
+  },
+  "councilNode_ppl_challenge_name": "Günlük Neşe",
+  "councilNode_ppl_challenge_desc": "Görev ödülleri seviye başına +%{v}.",
+  "@councilNode_ppl_challenge_desc": {
+    "placeholders": {
+      "v": {
+        "type": "String"
+      }
+    }
+  },
+  "councilNode_leg_stars_name": "Şehir Yıllığı",
+  "councilNode_leg_stars_desc": "Biten dönemin yıldızları seviye başına +%{v}.",
+  "@councilNode_leg_stars_desc": {
+    "placeholders": {
+      "v": {
+        "type": "String"
+      }
+    }
+  },
+  "councilNode_leg_charter_name": "Kuruluş Fermanı",
+  "councilNode_leg_charter_desc": "Seviye başına {v} ek ferman yuvası.",
+  "@councilNode_leg_charter_desc": {
+    "placeholders": {
+      "v": {
+        "type": "String"
+      }
+    }
+  },
+  "councilNode_leg_landmark_name": "Usta Taşçı",
+  "councilNode_leg_landmark_desc": "Anıtlar seviye başına %{v} daha ucuz.",
+  "@councilNode_leg_landmark_desc": {
+    "placeholders": {
+      "v": {
+        "type": "String"
+      }
+    }
+  },
+  "councilTitle": "Şehir Meclisi",
+  "councilStarsAvailable": "Harcanacak {n} yıldız",
+  "@councilStarsAvailable": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "councilStarsHint": "Yıldızları şehirleri ve hedeflerini bitirerek kazan.",
+  "councilLevel": "Seviye {n} / {max}",
+  "@councilLevel": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      },
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "councilBuy": "Satın al",
+  "councilMaxed": "Tamam",
+  "councilGift": "Eski yükseltmelerinden hediye",
+  "councilLockedPrereq": "{name} seviye {n} gerekir",
+  "@councilLockedPrereq": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "councilLockedTerm": "{n} biten dönem gerekir",
+  "@councilLockedTerm": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "councilLockedLater": "Sonraki güncellemede açılır",
+  "councilNeedStars": "{n} yıldız daha gerekir",
+  "@councilNeedStars": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "councilBoughtToast": "{name} artık seviye {n}",
+  "@councilBoughtToast": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "councilRespec": "Yıldızlarımı geri al",
+  "councilRespecAsk": "{n} yıldız iade edilsin ve satın alımların sıfırlansın mı? Eski kaydından gelen ücretsiz seviyeler kalır.",
+  "@councilRespecAsk": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "councilRespecYes": "İade et",
+  "councilRespecNo": "Vazgeç",
+  "councilRespecDone": "{n} yıldız iade edildi",
+  "@councilRespecDone": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "councilNothingToRefund": "Henüz iade edilecek bir şey yok",
+  "hubTabRegion": "Bölge",
+  "regionTitle": "Bölge",
+  "regionStarsTotal": "{n} / {max} yıldız",
+  "@regionStarsTotal": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      },
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "regionIncomeBonus": "Her şehirde +%{pct} gelir",
+  "@regionIncomeBonus": {
+    "placeholders": {
+      "pct": {
+        "type": "String"
+      }
+    }
+  },
+  "regionCity_village_name": "Köy",
+  "regionCity_town_name": "Kasaba",
+  "regionCity_city_name": "Şehir",
+  "regionCity_harbor_name": "Liman",
+  "regionCity_green_city_name": "Yeşil Vadi",
+  "regionMastery_village_finale_3": "Selde 3 yıldız al",
+  "regionMastery_town_finale_3": "Fırtınada 3 yıldız al",
+  "regionMastery_city_no_factory_beside_home": "Evin yanında fabrika olmasın",
+  "regionMastery_harbor_contracts_on_time": "Her sözleşmeyi zamanında teslim et",
+  "regionMastery_green_city_carbon_neutral": "Karbon dengesi temiz bitir",
+  "regionStarFinish": "Şehri bitir",
+  "regionStarGoals": "Tüm şehir hedeflerine ulaş",
+  "regionStarMastery": "Ustalık",
+  "regionUnlockNeeds": "{n} yıldız daha gerekir",
+  "@regionUnlockNeeds": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "regionNeedsPrev": "Önce bir önceki şehri bitir",
+  "regionComingSoon": "Yakında",
+  "regionHere": "Buradasın",
+  "regionFinished": "Bitti",
+  "regionLocked": "Kilitli",
+  "regionMilestonesTitle": "Bölge ödülleri",
+  "regionMilestoneStars": "{n} yıldız",
+  "@regionMilestoneStars": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "regionMilestoneGems": "+{n} elmas",
+  "@regionMilestoneGems": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "regionClaim": "Al",
+  "regionClaimed": "Alındı",
+  "regionClaimToast": "+{n} elmas",
+  "@regionClaimToast": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "regionStarsToast": "Yeni şehir yıldızı: +{n}",
+  "@regionStarsToast": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "decor_tree_pack_name": "Ağaç paketi",
+  "decor_fountain_name": "Çeşme",
+  "decor_flag_pack_name": "Bayrak paketi",
+  "decor_garden_arch_name": "Bahçe kemeri",
+  "decor_golden_statue_name": "Altın heykel",
+  "cityDisasterSurvived": "{state} ({n} atlatıldı)",
+  "@cityDisasterSurvived": {
+    "placeholders": {
+      "state": {
+        "type": "String"
+      },
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "councilRowSemantics": "Meclis yükseltmesi {name}, seviye {n} / {max}",
+  "@councilRowSemantics": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "n": {
+        "type": "int"
+      },
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "autoCollectActivateShort": "Aç",
+  "offlineGateText": "İnternet bağlantısı yok. Şehrine devam etmek için bağlan.",
+  "offlineGateRetry": "Tekrar dene",
+  "hubTabChallenges": "Görevler",
+  "hubTabLandmarks": "Anıtlar",
+  "challengeTitle": "Günlük görevler",
+  "challengeStreak": "Seri: {n} gün",
+  "@challengeStreak": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "challengeStreakHint": "Her gün üçünü de bitir. Üst üste 3 ve 7 günde ödül var.",
+  "challengeClaim": "Al",
+  "challengeClaimed": "Alındı",
+  "challengeDoubleAd": "İkiye katla: {reward}",
+  "@challengeDoubleAd": {
+    "placeholders": {
+      "reward": {
+        "type": "String"
+      }
+    }
+  },
+  "challengeRewardGems": "{n} elmas",
+  "@challengeRewardGems": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "challengeRewardCoinHours": "{n} saatlik gelir",
+  "@challengeRewardCoinHours": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "challengeRewardDecor": "Dekor: {name}",
+  "@challengeRewardDecor": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "challengeStreakBonus": "Seri ödülü: {reward}",
+  "@challengeStreakBonus": {
+    "placeholders": {
+      "reward": {
+        "type": "String"
+      }
+    }
+  },
+  "challengeProgress": "{a} / {b}",
+  "@challengeProgress": {
+    "placeholders": {
+      "a": {
+        "type": "String"
+      },
+      "b": {
+        "type": "String"
+      }
+    }
+  },
+  "challengeChip": "Günlük: {text}",
+  "@challengeChip": {
+    "placeholders": {
+      "text": {
+        "type": "String"
+      }
+    }
+  },
+  "challengeNone": "Yeni görevler yarın geliyor.",
+  "challengeDaily_collect_bubbles": "{n} baloncuk topla",
+  "@challengeDaily_collect_bubbles": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "challengeDaily_play_minutes": "{n} dakika oyna",
+  "@challengeDaily_play_minutes": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "challengeDaily_finish_quests": "{n} hedef tamamla",
+  "@challengeDaily_finish_quests": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "challengeDaily_upgrade_buildings": "Binaları {n} kez yükselt",
+  "@challengeDaily_upgrade_buildings": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "challengeDaily_place_buildings": "{n} yeni bina yap",
+  "@challengeDaily_place_buildings": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "challengeDaily_good_adjacency": "{n} binayı iyi komşuların yanına yerleştir",
+  "@challengeDaily_good_adjacency": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "challengeDaily_move_buildings": "{n} binayı daha iyi bir yere taşı",
+  "@challengeDaily_move_buildings": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "challengeDaily_answer_requests": "{n} vatandaş talebini yanıtla",
+  "@challengeDaily_answer_requests": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "challengeDaily_reach_satisfaction": "Memnuniyeti {n} seviyesine çıkar",
+  "@challengeDaily_reach_satisfaction": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "challengeDaily_happy_streak": "Taleplerde {n} akıllı seçim yap",
+  "@challengeDaily_happy_streak": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "challengeDaily_fix_incidents": "Ekiplerinle {n} olayı çöz",
+  "@challengeDaily_fix_incidents": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "challengeDaily_dispatch_crews": "Ekipleri {n} kez gönder",
+  "@challengeDaily_dispatch_crews": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "challengeDaily_clear_alerts": "{n} şehir uyarısını gider",
+  "@challengeDaily_clear_alerts": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "challengeDaily_earn_coin_hours": "{n} saatlik gelir kazan",
+  "@challengeDaily_earn_coin_hours": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "challengeDaily_build_services": "{n} hizmet binası yap",
+  "@challengeDaily_build_services": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "challengeWeeklyTitle": "Haftalık sprint",
+  "challengeWeekly_small_village": "Küçük köy haftası",
+  "challengeWeekly_no_factories": "Temiz hava haftası",
+  "challengeWeekly_tight_budget": "Dar bütçe haftası",
+  "challengeWeekly_rainy_week": "Yağmurlu hafta",
+  "challengeWeekly_services_first": "Önce hizmetler",
+  "challengeWeekly_neighbors_matter": "İyi komşular haftası",
+  "challengeWeekly_hill_town": "Tepe kasabası haftası",
+  "challengeWeekly_market_town": "Pazar kasabası haftası",
+  "challengeSprintGoal_population": "{n} sakine ulaş",
+  "@challengeSprintGoal_population": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      }
+    }
+  },
+  "challengeSprintGoal_happiness": "Memnuniyeti {n} yap",
+  "@challengeSprintGoal_happiness": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      }
+    }
+  },
+  "challengeSprintGoal_income_per_sec": "Saniyede {n} altına ulaş",
+  "@challengeSprintGoal_income_per_sec": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      }
+    }
+  },
+  "challengeSprintGoal_service_coverage_pct": "Hizmet kapsamını %{n} yap",
+  "@challengeSprintGoal_service_coverage_pct": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      }
+    }
+  },
+  "challengeSprintGoal_good_adjacency_count": "{n} binayı iyi komşularla çevrele",
+  "@challengeSprintGoal_good_adjacency_count": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      }
+    }
+  },
+  "challengeSprintIdle": "Haftanın hedefine {m} dakikalık oyunda ulaş. Hedef başlarken belirlenir.",
+  "@challengeSprintIdle": {
+    "placeholders": {
+      "m": {
+        "type": "int"
+      }
+    }
+  },
+  "challengeSprintStart": "Sprinti başlat",
+  "challengeSprintTimeLeft": "Kalan süre {t}",
+  "@challengeSprintTimeLeft": {
+    "placeholders": {
+      "t": {
+        "type": "String"
+      }
+    }
+  },
+  "challengeSprintWon": "Sprint kazanıldı: 3 yıldızdan {n}!",
+  "@challengeSprintWon": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "challengeSprintLost": "Süre doldu. Tekrar dene.",
+  "challengeSprintBest": "Bu haftanın en iyisi: 3 yıldızdan {n}",
+  "@challengeSprintBest": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "challengeSprintOk": "Tamam",
+  "challengeDecorTitle": "Dekor koleksiyonu",
+  "challengeDecorEmpty": "Dekor toplamak için haftalık sprintleri kazan.",
+  "decor_oak_grove_name": "Meşe koruluğu",
+  "decor_rose_garden_name": "Gül bahçesi",
+  "decor_lantern_row_name": "Fener sırası",
+  "decor_pond_name": "Gölet",
+  "decor_clock_post_name": "Saat direği",
+  "decor_kite_flags_name": "Uçurtma bayrakları",
+  "decor_bandstand_name": "Müzik kiosku",
+  "decor_bench_set_name": "Bank takımı",
+  "landmark_town_clock_tower_name": "Saat kulesi",
+  "landmark_town_clock_tower_aura": "Her yerdeki sakinler biraz daha mutlu.",
+  "landmark_grand_fountain_name": "Büyük çeşme",
+  "landmark_grand_fountain_aura": "Taleplere verilen iyi yanıtlar daha çok kazandırır.",
+  "landmark_lighthouse_name": "Deniz feneri",
+  "landmark_lighthouse_aura": "Her afet uyarısı daha erken gelir.",
+  "landmark_old_library_name": "Eski kütüphane",
+  "landmark_old_library_aura": "Daha ucuz yükseltmeler ve daha büyük görev ödülleri.",
+  "landmark_botanical_garden_name": "Botanik bahçesi",
+  "landmark_botanical_garden_aura": "Daha mutlu sakinler ve afetten sonra daha hızlı toparlanma.",
+  "landmark_observatory_name": "Gözlemevi",
+  "landmark_observatory_aura": "Daha büyük toplamalar ve yokluğunda daha uzun kazanç.",
+  "landmark_central_station_name": "Merkez istasyon",
+  "landmark_central_station_aura": "Daha akıcı trafik ve daha çok gelir.",
+  "landmark_science_museum_name": "Bilim müzesi",
+  "landmark_science_museum_aura": "Yeni binalar daha ucuz.",
+  "landmark_sky_bridge_name": "Gökyüzü köprüsü",
+  "landmark_sky_bridge_aura": "Hizmetler daha uzağa ulaşır.",
+  "landmark_solar_tower_name": "Güneş kulesi",
+  "landmark_solar_tower_aura": "Daha düşük bakım gideri ve daha çok gelir.",
+  "landmark_harbor_monument_name": "Liman anıtı",
+  "landmark_harbor_monument_aura": "Her şehirde daha çok gelir.",
+  "landmark_wind_garden_name": "Rüzgar bahçesi",
+  "landmark_wind_garden_aura": "Afetler daha az hasar verir.",
+  "landmark_grand_market_hall_name": "Büyük pazar salonu",
+  "landmark_grand_market_hall_aura": "Tamamlanan şehirler bölgeye daha çok öder.",
+  "landmark_mayors_hall_name": "Belediye başkanlığı salonu",
+  "landmark_mayors_hall_aura": "Ekipler daha hızlı çalışır, talepler daha çok kazandırır.",
+  "landmark_star_plaza_name": "Yıldız meydanı",
+  "landmark_star_plaza_aura": "Her yeni dönem fazladan yıldız kazandırır.",
+  "landmark_eternal_arch_name": "Ebedi kemer",
+  "landmark_eternal_arch_aura": "İyi komşular daha çok sayılır, anıtlar daha ucuz.",
+  "landmarksTitle": "Anıtlar",
+  "landmarksIntro": "Tüm bölge için büyük yapılar. Ödülleri her şehirde geçerlidir ve yeni dönemlerde kalır.",
+  "landmarkStage": "Aşama {n} / {m}",
+  "@landmarkStage": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      },
+      "m": {
+        "type": "int"
+      }
+    }
+  },
+  "landmarkBuilding": "İnşa ediliyor, {t} kaldı",
+  "@landmarkBuilding": {
+    "placeholders": {
+      "t": {
+        "type": "String"
+      }
+    }
+  },
+  "landmarkLockedStars": "{n} yıldız gerekir",
+  "@landmarkLockedStars": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "landmarkStart": "{n}. aşamayı inşa et",
+  "@landmarkStart": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "landmarkCostCoins": "{coins} altın",
+  "@landmarkCostCoins": {
+    "placeholders": {
+      "coins": {
+        "type": "String"
+      }
+    }
+  },
+  "landmarkCostBoth": "{coins} altın + {gems} elmas",
+  "@landmarkCostBoth": {
+    "placeholders": {
+      "coins": {
+        "type": "String"
+      },
+      "gems": {
+        "type": "int"
+      }
+    }
+  },
+  "landmarkBuildTime": "{t} oyun süresi sürer",
+  "@landmarkBuildTime": {
+    "placeholders": {
+      "t": {
+        "type": "String"
+      }
+    }
+  },
+  "landmarkComplete": "Tamamlandı",
+  "landmarkSpeedGems": "Şimdi bitir: {n} elmas",
+  "@landmarkSpeedGems": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "landmarkSpeedAd": "{m} dk atla",
+  "@landmarkSpeedAd": {
+    "placeholders": {
+      "m": {
+        "type": "int"
+      }
+    }
+  },
+  "landmarkNeedGems": "Yeterli elmas yok",
+  "landmarkBusy": "Aynı anda iki proje. Önce birini bitir.",
+  "landmarkStageToast": "{name}: {n}. aşama bitti!",
+  "@landmarkStageToast": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "landmarkCompleteToast": "{name} tamamlandı!",
+  "@landmarkCompleteToast": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "landmarkRegionStrip": "Bölgenin anıtları",
+  "landmarkRegionNone": "Henüz anıt yok. Anıtlar sekmesinden bir tane yap.",
+  "newTermCardTitle": "Yeni dönem",
+  "newTermCardLocked": "Yeni dönem için tüm şehirleri bitir.",
+  "newTermCardReady": "Tüm şehirler bitti. Yeni dönemi başlat, kazandıklarını koru.",
+  "newTermCardTerms": "Biten dönem: {n}, kalıcı gelir {pct}",
+  "newTermOpen": "Yeni dönemi planla",
+  "newTermTitle": "Yeni dönem",
+  "newTermKeepsTitle": "Sende kalanlar",
+  "newTermKeepsBody": "Meclis seviyeleri, yıldızlar, elmaslar, süsler, anıtlar, başarılar ve geçmişin.",
+  "newTermResetsTitle": "Baştan başlar",
+  "newTermResetsBody": "Para, şehirler ve binaları, görevler ve kayıtlar.",
+  "newTermStars": "Bu dönem {stars} yıldız ekler ({region} şehirlerden, {bonus} bitirme için).",
+  "newTermPermanent": "Kalıcı gelir: şimdi {before}, bu dönemden sonra {after}.",
+  "newTermCharterTitle": "Koşul seç (isteğe bağlı)",
+  "newTermCharterHint": "Zor koşullar dönem sonunda daha çok yıldız verir.",
+  "newTermCharterSlots": "Koşul: {used} / {max}",
+  "newTermCharterReward": "Ek yıldız: {pct}",
+  "newTermCharterRewardChip": "{pct}",
+  "newTermConflict": "Seçili başka bir koşulla birlikte olmaz.",
+  "newTermFull": "Tüm koşul yuvaları dolu.",
+  "newTermStart": "Yeni dönemi başlat",
+  "newTermCancel": "Şimdi değil",
+  "newTermConfirmTitle": "Baştan başlansın mı?",
+  "newTermConfirmBody": "Şehirlerin ve paran sıfırlanır. Sendeki kalanlar durur. Geri alınamaz.",
+  "newTermStartedToast": "Yeni dönem başladı. {stars} yıldız eklendi.",
+  "charter_scarce_water_name": "Kıt su",
+  "charter_scarce_water_desc": "Su tesisleri %{pct} daha az verir.",
+  "charter_fewer_plots_name": "Az arsa",
+  "charter_fewer_plots_desc": "Arsa %{pct} daha pahalı.",
+  "charter_more_incidents_name": "Daha çok olay",
+  "charter_more_incidents_desc": "Olaylar %{pct} daha sık çıkar.",
+  "charter_stormy_season_name": "Fırtınalı mevsim",
+  "charter_stormy_season_desc": "Afetler %{pct} daha çok zarar verir.",
+  "charter_pricey_materials_name": "Pahalı malzeme",
+  "charter_pricey_materials_desc": "İnşaat %{pct} daha pahalı.",
+  "charter_slow_economy_name": "Yavaş ekonomi",
+  "charter_slow_economy_desc": "Gelir %{pct} düşük.",
+  "charter_picky_residents_name": "Titiz sakinler",
+  "charter_picky_residents_desc": "Yanıtlanan isteklerin ödülü %{pct} az.",
+  "charter_power_shortage_name": "Elektrik kıtlığı",
+  "charter_power_shortage_desc": "Elektrik santralleri %{pct} daha az verir.",
+  "charter_tight_budget_name": "Dar bütçe",
+  "charter_tight_budget_desc": "Her şehir %{pct} daha az parayla başlar.",
+  "charter_slow_crews_name": "Yavaş ekipler",
+  "charter_slow_crews_desc": "Ekipler %{pct} daha yavaş.",
+  "charter_grumpy_city_name": "Huysuz şehir",
+  "charter_grumpy_city_desc": "Her şehir %{pct} daha mutsuz başlar.",
+  "charter_no_helpers_name": "Yardımcı yok",
+  "charter_no_helpers_desc": "Yöneticiler gelir artırmaz.",
+  "charter_short_warning_name": "Kısa uyarı",
+  "charter_short_warning_desc": "Afet uyarısı %{pct} daha kısa.",
+  "charter_costly_upkeep_name": "Pahalı bakım",
+  "charter_costly_upkeep_desc": "Hizmet bakımı %{pct} daha pahalı.",
+  "districtMgrTitle": "Mahalle yöneticileri",
+  "districtMgrSeats": "Koltuk: {used} / {max}",
+  "districtMgrEffect": "Oturan yönetici mahallesinin dükkanlarını %{pct} daha çok kazandırır, hizmetlerini %{pct} daha uzağa ulaştırır.",
+  "districtMgrEmptySeat": "Boş. Yönetici oturtmak için dokun.",
+  "districtMgrPick": "{district} için yönetici seç",
+  "districtMgrRemove": "Koltuğu boşalt",
+  "districtMgrFull": "Tüm koltuklar dolu. Önce birini boşalt.",
+  "districtMgrElsewhere": "{district} içinde oturuyor",
+  "challengeDecorSpots": "Süs yeri: {used} / {max}. Gösterilen her parça mutluluğu %{pct} artırır.",
+  "challengeDecorHint": "Bir parçaya dokun, yerine koy; tekrar dokun, kaldır.",
+  "challengeDecorFull": "Tüm yerler dolu. Önce birini kaldır.",
+  "finaleRetryBonusAd": "Reklam izle: denemede {n} ek hazırlık seçimi",
+  "finaleRetryBonusReady": "Deneme bonusu hazır: sonraki denemede {n} ek hazırlık seçimi.",
+  "offlineDoubleReward": "Reklam izle: {amount} daha kazan",
+  "mayorAch_builder_name": "Usta Yapımcı",
+  "mayorAch_builder_desc": "{target} bina inşa et.",
+  "mayorAch_upgrader_name": "Geliştirici",
+  "mayorAch_upgrader_desc": "Binaları {target} kez geliştir.",
+  "mayorAch_bubbles_name": "Balon Avcısı",
+  "mayorAch_bubbles_desc": "{target} jeton balonuna dokun.",
+  "mayorAch_flawless_name": "Kusursuz Kurtarma",
+  "mayorAch_flawless_desc": "{target} afeti 3 yıldızla bitir.",
+  "mayorAch_survivor_name": "Fırtına Gazisi",
+  "mayorAch_survivor_desc": "{target} afeti atlat.",
+  "mayorAch_founder_name": "Şehir Kurucusu",
+  "mayorAch_founder_desc": "{target} şehri tamamla.",
+  "mayorAch_landmarks_name": "Simge Sever",
+  "mayorAch_landmarks_desc": "{target} simgeyi tamamla.",
+  "mayorAch_habit_name": "Günlük Alışkanlık",
+  "mayorAch_habit_desc": "{target} günlük meydan okuma serisi yap.",
+  "mayorAch_challenger_name": "Meydan Okuyucu",
+  "mayorAch_challenger_desc": "{target} günlük meydan okumayı bitir.",
+  "mayorAch_weekly_name": "Haftanın Şampiyonu",
+  "mayorAch_weekly_desc": "{target} haftalık meydan okumayı bitir.",
+  "mayorAch_neighbours_name": "İyi Komşular",
+  "mayorAch_neighbours_desc": "{target} komşuluk bonusu yap.",
+  "mayorAch_reelected_name": "Yeniden Seçildi",
+  "mayorAch_reelected_desc": "{target} dönem görev yap.",
+  "mayorAch_happytown_name": "Mutlu Kasaba",
+  "mayorAch_happytown_desc": "Memnuniyeti {target} dakika yüksek tut.",
+  "mayorAch_crowd_name": "Büyüyen Kalabalık",
+  "mayorAch_crowd_desc": "{target} nüfusa ulaş.",
+  "mayorAch_stars_name": "Yıldız Toplayıcı",
+  "mayorAch_stars_desc": "{target} yıldız kazan.",
+  "mayorAch_council_name": "Meclis Sesi",
+  "mayorAch_council_desc": "{target} meclis seviyesi satın al.",
+  "mayorAch_host_name": "Şık Ev Sahibi",
+  "mayorAch_host_desc": "{target} VIP misafire hizmet et.",
+  "mayorAch_goldrush_name": "Altın Hücumu",
+  "mayorAch_goldrush_desc": "{target} altın balon topla.",
+  "mayorAch_combo_name": "Kombo Ustası",
+  "mayorAch_combo_desc": "{target} kombosuna ulaş.",
+  "mayorAch_dedicated_name": "Kararlı Başkan",
+  "mayorAch_dedicated_desc": "{target} dakika oyna.",
+  "mayorAch_regular_name": "Müdavim",
+  "mayorAch_regular_desc": "{target} farklı günde oyna.",
+  "mayorAch_neverMiss_name": "Hiç Aksatma",
+  "mayorAch_neverMiss_desc": "{target} günlük takvim serisine ulaş.",
+  "mayorAch_keeper_name": "Takvim Bekçisi",
+  "mayorAch_keeper_desc": "Takvimden {target} gün al.",
+  "mayorAch_welcome_name": "Karşılama Komitesi",
+  "mayorAch_welcome_desc": "{target} şehir ziyaretçisini karşıla.",
+  "mayorAch_solver_name": "Sorun Çözücü",
+  "mayorAch_solver_desc": "{target} şehir sorununu çöz.",
+  "mayorAch_districts_name": "Mahalle Şefi",
+  "mayorAch_districts_desc": "{target} mahalle aç.",
+  "mayorAch_decorator_name": "Dekoratör",
+  "mayorAch_decorator_desc": "{target} dekor parçası sergile.",
+  "mayorAch_beloved_name": "Sevilen Başkan",
+  "mayorAch_beloved_desc": "Memnuniyette {target} puana ulaş.",
+  "mayorAch_homes_name": "Tatlı Yuva",
+  "mayorAch_homes_desc": "{target} ev seviyesi tamamla.",
+  "mayorAch_money_name": "Para Makinesi",
+  "mayorAch_money_desc": "Saniyede {target} basamaklı gelire ulaş.",
+  "mayorAch_stone_name": "Taş Taş",
+  "mayorAch_stone_desc": "{target} simge aşaması bitir.",
+  "mayorAch_responder_name": "İlk Müdahale",
+  "mayorAch_responder_desc": "{target} kez acil yardım çağır.",
+  "mayorRank_newcomer": "Yeni Gelen",
+  "mayorRank_volunteer": "Gönüllü",
+  "mayorRank_clerk": "Belediye Katibi",
+  "mayorRank_councillor": "Meclis Üyesi",
+  "mayorRank_planner": "Şehir Planlamacı",
+  "mayorRank_builder": "Başyapıcı",
+  "mayorRank_steward": "Kâhya",
+  "mayorRank_treasurer": "Veznedar",
+  "mayorRank_deputy": "Başkan Yardımcısı",
+  "mayorRank_mayor": "Belediye Başkanı",
+  "mayorRank_seniormayor": "Kıdemli Başkan",
+  "mayorRank_governor": "Vali",
+  "mayorRank_grandmayor": "Büyük Başkan",
+  "mayorRank_legend": "Yaşayan Efsane",
+  "visitor_inspector_name": "Müfettiş",
+  "visitor_inspector_text": "Şehir müfettişi sokaklarına hayran kaldı ve bir ödül sunuyor.",
+  "visitor_tourists_name": "Turist Grubu",
+  "visitor_tourists_text": "Bir otobüs dolusu turist kasabanda para harcamak istiyor.",
+  "visitor_foodtruck_name": "Yemek Kamyonu",
+  "visitor_foodtruck_text": "Bir yemek kamyonu meydana park etti, koku her yere yayıldı.",
+  "visitor_schooltrip_name": "Okul Gezisi",
+  "visitor_schooltrip_text": "Neşeli bir sınıf çocuk belediyeyi ziyaret ediyor.",
+  "visitor_band_name": "Sokak Orkestrası",
+  "visitor_band_text": "Bir sokak orkestrası çalmaya başladı, tüm kasaba eşlik ediyor.",
+  "visitor_filmcrew_name": "Film Ekibi",
+  "visitor_filmcrew_text": "Bir film ekibi kasabanı set olarak kullanmak istiyor.",
+  "visitor_gardenclub_name": "Bahçe Kulübü",
+  "visitor_gardenclub_text": "Bahçe kulübü yol boyuna çiçek dikmeyi öneriyor.",
+  "visitor_cyclists_name": "Bisiklet Turu",
+  "visitor_cyclists_text": "Bir bisiklet turu geldi ve dinlenecek yer arıyor.",
+  "visitor_balloons_name": "Balon Satıcısı",
+  "visitor_balloons_text": "Bir balon satıcısı meydanı renklerle doldurdu.",
+  "mayorTierBronze": "Bronz",
+  "mayorTierSilver": "Gümüş",
+  "mayorTierGold": "Altın",
+  "mayorAchTitle": "Başarılar",
+  "mayorRankTitle": "Başkanlık rütbesi",
+  "mayorRankUp": "Yeni rütbe: {rank}",
+  "mayorRankPoints": "{points} rütbe puanı",
+  "mayorPerkIncome": "Kalıcı gelir bonusu: {mult}",
+  "mayorPerkSlot": "Ek günlük meydan okuma yuvası",
+  "mayorPerkOffline": "Daha uzun yokluk gelir kazandırır: +{hours} sa",
+  "mayorAchClaim": "Al",
+  "mayorAchDouble": "Reklamla ikiye katla",
+  "calendarTitle": "Başkanın takvimi",
+  "calendarDay": "{day}. gün",
+  "calendarClaim": "Bugünün hediyesini al",
+  "calendarClaimed": "Yarın tekrar gel",
+  "calendarStreak": "Seri: {streak} gün",
+  "calendarFreeze": "Saklı dondurma: {count}",
+  "calendarFreezeUsed": "Bir dondurma serini korudu.",
+  "calendarDropped": "Serin bir basamak düştü.",
+  "calendarRepairAd": "Seriyi reklamla kurtar",
+  "calendarDouble": "Bugünün hediyesini reklamla ikiye katla",
+  "calendarChest": "Yol sandığı: {day}. gün",
+  "calendarTrackTitle": "28 günlük yol",
+  "visitorChoose": "Bir ödül seç",
+  "visitorOptCoins": "Şimdi {minutes} dakikalık gelir al",
+  "visitorOptBoost": "Gelir x{mult}, {minutes} dakika",
+  "visitorOptSatisfaction": "Şehir mutluluğu +{points}",
+  "visitorOptGems": "{gems} elmas",
+  "visitorOptStars": "{stars} meclis yıldızı",
+  "visitorDouble": "Reklamla ikiye katla",
+  "visitorLater": "Şimdi değil",
+  "visitorLeft": "Ziyaretçi yoluna devam etti.",
+  "hubTabDaily": "Günlük",
+  "hubTabRank": "Rütbe",
+  "calendarToday": "Bugün",
+  "calendarTomorrow": "Yarın: {day}. gün",
+  "calendarStreakBest": "En iyi seri: {streak}",
+  "calendarMissedDays": "Kaçırılan gün: {count}",
+  "calendarMissedCovered": "Biriken bir dondurma bunu karşılıyor. Serin güvende.",
+  "calendarStreakAfter": "Aldıktan sonra seri: {streak}",
+  "calendarRepairHint": "Bir reklam kaçırılan günleri affedebilir. 7 günde bir.",
+  "calendarRepairDone": "Kaçırılan günler affedildi. Serin kurtuldu!",
+  "calendarRepairWait": "Onarım {days} gün sonra tekrar hazır",
+  "calendarChestOpened": "Yol sandığı açıldı!",
+  "calendarFixedNote": "Sabit bir takvim: her hafta aynı, rastgele hiçbir şey yok.",
+  "calendarDayLabel": "{day}",
+  "retMinutes": "{minutes} dk gelir",
+  "retGotCoins": "+{amount} jeton",
+  "retGotGems": "+{gems} elmas",
+  "retGotStars": "+{stars} yıldız",
+  "mayorRankNext": "Sonraki rütbe: {rank}",
+  "mayorRankMax": "En yüksek rütbeye ulaştın!",
+  "mayorRankPointsLeft": "{points} puan kaldı",
+  "mayorPerksTitle": "Rütbe ayrıcalıkları",
+  "mayorPerkNone": "Henüz ayrıcalık yok. Yükselmek için madalya al.",
+  "mayorAchDone": "Tüm madalyalar alındı",
+  "mayorClaimAll": "Tümünü al",
+  "mayorMedalsTitle": "Madalyalar",
+  "visitorTitle": "Şehre bir ziyaretçi geldi",
+  "visitorStay": "{seconds} sn sonra gider",
+  "visitorChip": "Ziyaretçi: {name}",
+  "visitorSecs": "{seconds}sn",
+  "visitorThanks": "Ziyaretçi sana teşekkür ediyor!",
+  "calendarClockBack": "Telefonunun saati geride. Takvim tarih yetişene kadar bekler.",
+  "shopWatch": "İzle",
+  "shopToastCoins": "+{amount} altın!",
+  "@shopToastCoins": {"placeholders": {"amount": {"type": "String"}}},
+  "shopToastGems": "+{n} elmas!",
+  "@shopToastGems": {"placeholders": {"n": {"type": "int"}}},
+  "shopToastDaily": "+{coins} altın ve +{gems} elmas!",
+  "@shopToastDaily": {"placeholders": {"coins": {"type": "String"}, "gems": {"type": "int"}}},
+  "shopWheelBoost": "Çift gelir (5 dk)!",
+  "shopDayLabel": "G{n}",
+  "@shopDayLabel": {"placeholders": {"n": {"type": "int"}}},
+  "buildFreeUpgradeDone": "Tüm binalar yükseltildi!",
+  "buildFreeUpgradeCounted": "İzleme kaydedildi",
+  "momentDistrictTitle": "Yeni mahalle!",
+  "momentDistrictBody": "Kurmak ve büyümek için daha çok yer.",
+  "momentLandmarkTitle": "Simge yapı tamamlandı!",
+  "momentLandmarkBody": "Şehrinin artık gurur duyacağı bir yapısı var.",
+  "momentRankTitle": "Yeni rütbe!",
+  "momentRankBody": "Madalyaların seni daha büyük bir belediye başkanı yaptı.",
+  "tapToContinue": "Devam için dokun",
+  "termSumTitle": "Dönemin rakamlarla",
+  "termSumTime": "Oynama süresi",
+  "termSumCities": "Biten şehirler",
+  "termSumStars": "Kazanılan yıldızlar",
+  "termSumResidents": "En yüksek nüfus",
+  "termSumRequests": "Yanıtlanan istekler",
+  "termSumStorms": "Atlatılan fırtınalar",
+  "termDurationHm": "{h} sa {m} dk",
+  "termDurationM": "{m} dk",
+  "termNextCity": "Yeni dönem {name} ile başlıyor",
+  "termNextHint": "Meclisin, yıldızların ve kalıcı gelir bonusunla yeni bir başlangıç.",
+  "adNotReadyToast": "Reklam henüz hazır değil. Hiçbir şey kaybetmedin, birazdan tekrar dene.",
+  "offlineGateHint": "Oyunun çalışması için internet gerekir. Wi-Fi'yi veya mobil veriyi kontrol et, sonra Tekrar dene'ye dokun.",
+  "offlineGateChecking": "Kontrol ediliyor...",
+  "offlineGateStill": "Bağlantı hâlâ yok. Denemeye devam edeceğiz.",
+  "loadingFailed": "Yüklenirken bir sorun oldu. Oyunu kapatıp yeniden aç.",
+  "termCompleteTitle": "Dönem tamamlandı!"
+}

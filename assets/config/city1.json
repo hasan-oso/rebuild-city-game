@@ -1,0 +1,884 @@
+{
+  "_note": "City of stage 1 (village), Mayor Campaign schema version 2, shared by city1..3.json, read by lib/game/city.dart (no city number lives in Dart; texts only in ARB: bld_<id>_name/_desc, need_<id>, district_<id>, mood_<0..4>, advice_<kind>_<n>, prob_<kind>_name/_desc, quest_<type>, lock_quests). NEEDS: housing, education, health, clean, parks; for the four services need = population * share (+ lane needPerLevel), capacity = base + capacity of every FINISHED building serving it (x boost of lane effects, x budget.underfundedFactor while underfunded) + lane capacityPerLevel * level (saturating at maxCapacity); coverage = capacity / need; indicator target = 100 * min(1, coverage), the indicator moves toward it with time constant indicatorTau (s); housing = 100 - 100 * shortage / demand where demand = demandBase + sum(laneWeights[b] * level[b]) (jobs), shortage = max(0, demand - housing capacity), housing capacity = baseHousing + house capacities. Active problems drain their need's indicator (drainPerSec up to maxDrain, given back when they end). SATISFACTION (0..100) = avgWeight * weighted average of the five indicators (needs.<id>.weight) + worstWeight * the worst one - problemPenalty per active problem + rent policy satisfaction + bump (solveBump per problem paid or fixed by a building, max maxBump, decays bumpDecayPerSec). mood 0..4 = number of satisfaction.moods thresholds reached (going down needs moodHysteresis points more); stars 1..5 = 1 + thresholds of `stars` reached. incomeMult (bubbles, gold, VIP) = piecewise linear min at 0, 1.0 at neutral, max at 100. POPULATION starts at startPopulation, grows at growthPerSec toward min(demand, housing capacity) only while satisfaction >= growThreshold; when satisfaction < leaveThreshold for leaveSeconds (after the grace period) people leave at leavePerSec down to minPopulation; milestones -> PopulationMilestone. BUILDINGS: {id, need, size (footprint) S | L, parcels (parcel sizes it may use, default [size]; an L type only L), costGrowth (a NEW building costs x costGrowth per building of that type already standing or being built), levels: [{costMinutes (x the nominal income per minute, at least minCost), capacity (residents for houses, service units otherwise), upkeep (fraction of the nominal income per second)}]}. A purchase (new building or the next level) works AT ONCE: capacity, upkeep, coverage, quests and unlocks count from that moment; the map only shows a cosmetic construction site for cosmeticBuildSeconds (a reload or offline time ends it). LANE EFFECTS (income buildings): {lane, need, capacityPerLevel, maxCapacity} adds service capacity, {lane, need, needPerLevel} adds need (pollution), {lane, boost: type, boostPerLevel, boostMax} multiplies that type's capacity by 1 + min(boostMax, boostPerLevel * level). RENT (passive, every second) = residents living in houses (population above baseHousing) * perResident * policy mult * lerp(satisfactionFactor[0], [1], satisfaction / 100) * nominal income per second; policies cheap|fair|high {mult, satisfaction points}. BUDGET = rent - upkeep; a positive budget is credited (RentCollected every pulseSeconds), a negative one is paid from the wallet, at most maxIncomeShare of the income per second; if the wallet is empty while the budget is negative for underfundedAfter s, services work at underfundedFactor capacity until the budget is positive. DISTRICTS: north/south/east/west {costMinutes, minCost}; core is owned from the start. PARCELS: index order = the art json (assets/stages/stageN/city.json v2) {size, district}. PROBLEMS: none by themselves during the first `grace` s, at most maxActive (one per kind), `gap` s between two, a kind waits kindCooldown s after it ended, checked every checkEvery s, the worst triggered kind first, `chance` kinds only when nothing else triggers; a kind appears by itself only once its fixedBy building type is unlocked. kinds.<housing|garbage|outbreak|dropout|blackout>: {trigger coverage (coverage of need < threshold, clears at clearAt) | shortage (shortage/demand > threshold, clears at threshold - clearAt) | chance (per check, after minAge s), need it drains, drainPerSec, maxDrain, incomePenalty (anchored lane, 0..1), costMinutes + minCost (Solve price), fixedBy (building type: finishing one clears a scripted problem; any problem ended while one was finished counts as fixed by the Mayor), anchor parcel | lane (preferLanes first), maxAge (s, 0 = never ends by itself)}. SCENARIO: unlocks.types / unlocks.districts = claimed quests needed (missing = open); events [{after (claimed quests), delay (s; 0 = at the claim itself, before the newly unlocked fix can be bought), spawnProblem}] = scripted problems (they only end when paid or when a building of their fixedBy type is bought or raised); final = objectives the final quest needs on top of every income building at the cap ({type: build {building, count} | level {building, level} | population {count} | satisfaction {min, seconds held} | coverage {need, min %} | district {district}}). The village: houses first, the clinic after the scripted outbreak, the school, the east fields, waste, parks. CLASSIC P2: ZONES: every parcel has a zone (housing | care | utility) and every building type too (zone, plus `sprite` = art alias used while a type has no sprite of its own); a type can only be built on a parcel of its zone and fitting size (engine.typesForParcel); a building of another zone found in an old save keeps working. NEEDS power, water, safety (police), fire (firestation) work like education/health (share, base, weight, coverage, indicator). A need exists (hub row, satisfaction weight, problems, advice, quests) only once a building type serving it is unlocked (scenario.unlocks.types); until then it counts as covered. EFFICIENCY: eff = efficiency.floor + (1 - floor) * min(coverage of efficiency.needs, capped at 1) multiplies every income (bubbles, automation, gold, VIP); it never stops the game. SATISFACTION INERTIA: the shown satisfaction starts at satisfaction.start and moves toward the target by at most 1 point per riseSecondsPerPoint (up) or fallSecondsPerPoint (down; shortageFallSecondsPerPoint while the worst indicator is below shortageBelow). Service demand (needs.<id>.share) grows about 25 % per stage (1, 1.25, 1.56). A scenario event may only spawn a problem once its fixedBy building is unlocked (checked at load). Tuned with test/sim.",
+  "version": 2,
+  "needs": {
+    "housing": {
+      "weight": 1
+    },
+    "education": {
+      "share": 1,
+      "base": 11,
+      "weight": 1
+    },
+    "health": {
+      "share": 1,
+      "base": 11,
+      "weight": 1
+    },
+    "clean": {
+      "share": 1,
+      "base": 11,
+      "weight": 1
+    },
+    "parks": {
+      "share": 1,
+      "base": 11,
+      "weight": 0.7
+    },
+    "power": {
+      "share": 1,
+      "base": 60,
+      "weight": 0.8
+    },
+    "water": {
+      "share": 1,
+      "base": 75,
+      "weight": 0.8
+    },
+    "safety": {
+      "share": 0.7,
+      "base": 20,
+      "weight": 0.6
+    },
+    "fire": {
+      "share": 0.6,
+      "base": 0,
+      "weight": 0.5
+    }
+  },
+  "indicatorTau": 25,
+  "cosmeticBuildSeconds": 2,
+  "satisfaction": {
+    "avgWeight": 0.6,
+    "worstWeight": 0.4,
+    "problemPenalty": 4,
+    "solveBump": 3,
+    "bumpDecayPerSec": 0.05,
+    "maxBump": 6,
+    "moods": [
+      20,
+      40,
+      60,
+      80
+    ],
+    "moodHysteresis": 2,
+    "start": 60,
+    "riseSecondsPerPoint": 6,
+    "fallSecondsPerPoint": 2,
+    "shortageFallSecondsPerPoint": 1,
+    "shortageBelow": 40,
+    "needsScale": 0.7
+  },
+  "efficiency": {
+    "floor": 0.5,
+    "needs": [
+      "power",
+      "water"
+    ]
+  },
+  "incomeMult": {
+    "min": 0.3,
+    "neutral": 65,
+    "max": 5.5
+  },
+  "stars": [
+    35,
+    50,
+    65,
+    80
+  ],
+  "population": {
+    "baseHousing": 20,
+    "startPopulation": 20,
+    "demandBase": 20,
+    "laneWeights": [
+      2,
+      5,
+      9
+    ],
+    "growthPerSec": 0.5,
+    "growThreshold": 45,
+    "leaveThreshold": 35,
+    "leaveSeconds": 40,
+    "leavePerSec": 0.4,
+    "minPopulation": 15,
+    "milestones": [
+      40,
+      80,
+      150
+    ]
+  },
+  "buildings": [
+    {
+      "id": "house",
+      "maxCount": 5,
+      "zone": "housing",
+      "need": "housing",
+      "size": "S",
+      "costGrowth": 1.08,
+      "levels": [
+        {
+          "costMinutes": 0.3,
+          "minCost": 40,
+          "capacity": 10,
+          "upkeep": 0
+        },
+        {
+          "costMinutes": 3,
+          "minCost": 120,
+          "capacity": 22,
+          "upkeep": 0
+        },
+        {
+          "costMinutes": 6,
+          "minCost": 300,
+          "capacity": 36,
+          "upkeep": 0
+        }
+      ]
+    },
+    {
+      "id": "school",
+      "zone": "care",
+      "need": "education",
+      "size": "S",
+      "levels": [
+        {
+          "costMinutes": 0.582,
+          "minCost": 100,
+          "capacity": 35,
+          "upkeep": 0.008
+        },
+        {
+          "costMinutes": 1.358,
+          "minCost": 400,
+          "capacity": 80,
+          "upkeep": 0.016
+        },
+        {
+          "costMinutes": 2.134,
+          "minCost": 1000,
+          "capacity": 140,
+          "upkeep": 0.024
+        }
+      ],
+      "maxCount": 2
+    },
+    {
+      "id": "clinic",
+      "zone": "care",
+      "need": "health",
+      "size": "S",
+      "levels": [
+        {
+          "costMinutes": 0.582,
+          "minCost": 100,
+          "capacity": 35,
+          "upkeep": 0.008
+        },
+        {
+          "costMinutes": 1.358,
+          "minCost": 400,
+          "capacity": 80,
+          "upkeep": 0.016
+        },
+        {
+          "costMinutes": 2.134,
+          "minCost": 1000,
+          "capacity": 140,
+          "upkeep": 0.024
+        }
+      ],
+      "maxCount": 2
+    },
+    {
+      "id": "waste",
+      "tags": [
+        "industrial"
+      ],
+      "maxCount": 1,
+      "zone": "utility",
+      "need": "clean",
+      "size": "S",
+      "levels": [
+        {
+          "costMinutes": 0.485,
+          "minCost": 90,
+          "capacity": 40,
+          "upkeep": 0.006
+        },
+        {
+          "costMinutes": 1.164,
+          "minCost": 350,
+          "capacity": 90,
+          "upkeep": 0.012
+        },
+        {
+          "costMinutes": 1.843,
+          "minCost": 900,
+          "capacity": 150,
+          "upkeep": 0.02
+        }
+      ],
+      "reach": false
+    },
+    {
+      "id": "park",
+      "tags": [
+        "green"
+      ],
+      "maxCount": 2,
+      "zone": "utility",
+      "need": "parks",
+      "size": "S",
+      "levels": [
+        {
+          "costMinutes": 0.388,
+          "minCost": 70,
+          "capacity": 30,
+          "upkeep": 0.004
+        },
+        {
+          "costMinutes": 0.97,
+          "minCost": 300,
+          "capacity": 70,
+          "upkeep": 0.008
+        },
+        {
+          "costMinutes": 1.552,
+          "minCost": 800,
+          "capacity": 120,
+          "upkeep": 0.014
+        }
+      ]
+    },
+    {
+      "id": "power",
+      "tags": [
+        "industrial"
+      ],
+      "maxCount": 1,
+      "need": "power",
+      "zone": "utility",
+      "size": "S",
+      "levels": [
+        {
+          "costMinutes": 0.58,
+          "minCost": 110,
+          "capacity": 55,
+          "upkeep": 0.008
+        },
+        {
+          "costMinutes": 1.4,
+          "minCost": 420,
+          "capacity": 125,
+          "upkeep": 0.016
+        },
+        {
+          "costMinutes": 2.2,
+          "minCost": 1100,
+          "capacity": 210,
+          "upkeep": 0.024
+        }
+      ],
+      "reach": false
+    },
+    {
+      "id": "water",
+      "maxCount": 1,
+      "need": "water",
+      "zone": "utility",
+      "size": "S",
+      "levels": [
+        {
+          "costMinutes": 0.53,
+          "minCost": 100,
+          "capacity": 55,
+          "upkeep": 0.007
+        },
+        {
+          "costMinutes": 1.28,
+          "minCost": 385,
+          "capacity": 125,
+          "upkeep": 0.014
+        },
+        {
+          "costMinutes": 2.03,
+          "minCost": 990,
+          "capacity": 210,
+          "upkeep": 0.022
+        }
+      ],
+      "tags": [],
+      "reach": false
+    },
+    {
+      "id": "shelter",
+      "maxCount": 1,
+      "need": "safety",
+      "zone": "utility",
+      "size": "S",
+      "levels": [
+        {
+          "costMinutes": 0.55,
+          "minCost": 100,
+          "capacity": 50,
+          "upkeep": 0.008
+        },
+        {
+          "costMinutes": 1.35,
+          "minCost": 400,
+          "capacity": 120,
+          "upkeep": 0.016
+        },
+        {
+          "costMinutes": 2.15,
+          "minCost": 1000,
+          "capacity": 200,
+          "upkeep": 0.024
+        }
+      ]
+    },
+    {
+      "id": "shop",
+      "optional": true,
+      "tags": [
+        "commerce"
+      ],
+      "maxCount": 3,
+      "zone": "commerce",
+      "need": "trade",
+      "size": "S",
+      "costGrowth": 1.1,
+      "levels": [
+        {
+          "costMinutes": 0.5,
+          "minCost": 90,
+          "capacity": 0,
+          "yield": 0.02,
+          "upkeep": 0.002
+        },
+        {
+          "costMinutes": 1.2,
+          "minCost": 350,
+          "capacity": 0,
+          "yield": 0.045,
+          "upkeep": 0.004
+        },
+        {
+          "costMinutes": 2,
+          "minCost": 900,
+          "capacity": 0,
+          "yield": 0.08,
+          "upkeep": 0.007
+        }
+      ]
+    },
+    {
+      "id": "workshop",
+      "optional": true,
+      "tags": [
+        "trade"
+      ],
+      "maxCount": 2,
+      "zone": "commerce",
+      "need": "trade",
+      "size": "S",
+      "costGrowth": 1.12,
+      "levels": [
+        {
+          "costMinutes": 0.7,
+          "minCost": 130,
+          "capacity": 0,
+          "yield": 0.04,
+          "upkeep": 0.008
+        },
+        {
+          "costMinutes": 1.6,
+          "minCost": 450,
+          "capacity": 0,
+          "yield": 0.09,
+          "upkeep": 0.014
+        },
+        {
+          "costMinutes": 2.6,
+          "minCost": 1100,
+          "capacity": 0,
+          "yield": 0.16,
+          "upkeep": 0.022
+        }
+      ]
+    }
+  ],
+  "laneEffects": [
+    {
+      "lane": 2,
+      "need": "health",
+      "capacityPerLevel": 2,
+      "maxCapacity": 20
+    },
+    {
+      "lane": 1,
+      "need": "clean",
+      "needPerLevel": 1.5
+    }
+  ],
+  "budget": {
+    "maxIncomeShare": 0.3,
+    "underfundedAfter": 60,
+    "underfundedFactor": 0.5
+  },
+  "rent": {
+    "perResident": 0.0008,
+    "policies": {
+      "cheap": {
+        "mult": 0.5,
+        "satisfaction": 5
+      },
+      "fair": {
+        "mult": 1,
+        "satisfaction": 0
+      },
+      "high": {
+        "mult": 1.5,
+        "satisfaction": -8
+      }
+    },
+    "satisfactionFactor": [
+      0.6,
+      1.2
+    ],
+    "pulseSeconds": 5
+  },
+  "districts": [
+    {
+      "id": "east",
+      "costMinutes": 1.5,
+      "minCost": 300
+    },
+    {
+      "id": "west",
+      "costMinutes": 1.8,
+      "minCost": 800
+    },
+    {
+      "id": "north",
+      "costMinutes": 2.25,
+      "minCost": 2000
+    },
+    {
+      "id": "south",
+      "costMinutes": 2.7,
+      "minCost": 4000
+    }
+  ],
+  "required": [
+    "school",
+    "clinic",
+    "waste",
+    "park",
+    "power",
+    "water",
+    "shelter"
+  ],
+  "neighbors": [
+    [
+      1,
+      2,
+      9,
+      12
+    ],
+    [
+      0,
+      9
+    ],
+    [
+      0,
+      8,
+      12,
+      13
+    ],
+    [
+      4,
+      5,
+      15,
+      16
+    ],
+    [
+      3,
+      5,
+      10,
+      11,
+      15
+    ],
+    [
+      3,
+      4,
+      14
+    ],
+    [
+      7,
+      8
+    ],
+    [
+      6,
+      8
+    ],
+    [
+      2,
+      6,
+      7,
+      12
+    ],
+    [
+      0,
+      1
+    ],
+    [
+      4,
+      11
+    ],
+    [
+      4,
+      10
+    ],
+    [
+      0,
+      2,
+      8,
+      13
+    ],
+    [
+      2,
+      12,
+      14
+    ],
+    [
+      5,
+      13
+    ],
+    [
+      3,
+      4,
+      16,
+      17
+    ],
+    [
+      3,
+      15,
+      17
+    ],
+    [
+      15,
+      16
+    ]
+  ],
+  "parcels": [
+    {
+      "size": "S",
+      "zone": "housing",
+      "district": "core"
+    },
+    {
+      "size": "S",
+      "zone": "housing",
+      "district": "core"
+    },
+    {
+      "size": "S",
+      "zone": "commerce",
+      "district": "core"
+    },
+    {
+      "size": "S",
+      "zone": "care",
+      "district": "core"
+    },
+    {
+      "size": "S",
+      "zone": "utility",
+      "district": "core"
+    },
+    {
+      "size": "S",
+      "zone": "care",
+      "district": "core"
+    },
+    {
+      "size": "S",
+      "zone": "commerce",
+      "district": "north"
+    },
+    {
+      "size": "S",
+      "zone": "utility",
+      "district": "north"
+    },
+    {
+      "size": "S",
+      "zone": "utility",
+      "district": "north"
+    },
+    {
+      "size": "S",
+      "zone": "utility",
+      "district": "west"
+    },
+    {
+      "size": "S",
+      "zone": "care",
+      "district": "west"
+    },
+    {
+      "size": "S",
+      "zone": "housing",
+      "district": "west"
+    },
+    {
+      "size": "S",
+      "zone": "commerce",
+      "district": "east"
+    },
+    {
+      "size": "S",
+      "zone": "housing",
+      "district": "east"
+    },
+    {
+      "size": "S",
+      "zone": "utility",
+      "district": "east"
+    },
+    {
+      "size": "S",
+      "zone": "care",
+      "district": "south"
+    },
+    {
+      "size": "S",
+      "zone": "housing",
+      "district": "south"
+    },
+    {
+      "size": "S",
+      "zone": "commerce",
+      "district": "south"
+    }
+  ],
+  "problems": {
+    "grace": 180,
+    "gap": 90,
+    "maxActive": 3,
+    "checkEvery": 1,
+    "kindCooldown": 150,
+    "kinds": {
+      "housing": {
+        "trigger": "shortage",
+        "need": "housing",
+        "threshold": 0.3,
+        "clearAt": 0.1,
+        "drainPerSec": 0.08,
+        "maxDrain": 15,
+        "costMinutes": 0.25,
+        "minCost": 60,
+        "fixedBy": "house",
+        "anchor": "parcel"
+      },
+      "garbage": {
+        "trigger": "coverage",
+        "need": "clean",
+        "threshold": 0.5,
+        "clearAt": 0.7,
+        "drainPerSec": 0.08,
+        "maxDrain": 15,
+        "costMinutes": 0.25,
+        "minCost": 60,
+        "fixedBy": "waste",
+        "anchor": "lane",
+        "preferLanes": [
+          1
+        ]
+      },
+      "outbreak": {
+        "trigger": "coverage",
+        "need": "health",
+        "threshold": 0.5,
+        "clearAt": 0.7,
+        "drainPerSec": 0.08,
+        "maxDrain": 15,
+        "costMinutes": 0.25,
+        "minCost": 60,
+        "fixedBy": "clinic",
+        "anchor": "lane",
+        "preferLanes": [
+          2,
+          0
+        ]
+      },
+      "dropout": {
+        "trigger": "coverage",
+        "need": "education",
+        "threshold": 0.5,
+        "clearAt": 0.7,
+        "drainPerSec": 0.08,
+        "maxDrain": 15,
+        "costMinutes": 0.25,
+        "minCost": 60,
+        "fixedBy": "school",
+        "anchor": "lane",
+        "preferLanes": [
+          0
+        ]
+      }
+    }
+  },
+  "scenario": {
+    "unlocks": {
+      "types": {
+        "shop": 2,
+        "workshop": 6,
+        "house": 0,
+        "clinic": 1,
+        "school": 4,
+        "waste": 8,
+        "park": 10,
+        "power": 11,
+        "shelter": 12,
+        "water": 14
+      },
+      "districts": {
+        "east": 6,
+        "west": 8,
+        "north": 10,
+        "south": 12
+      }
+    },
+    "events": [
+      {
+        "after": 1,
+        "delay": 0,
+        "spawnProblem": "outbreak"
+      },
+      {
+        "after": 8,
+        "delay": 0,
+        "spawnProblem": "garbage"
+      }
+    ],
+    "final": [
+      {
+        "type": "satisfaction",
+        "min": 65,
+        "seconds": 120
+      },
+      {
+        "type": "population",
+        "count": 140
+      },
+      {
+        "type": "level",
+        "building": "school",
+        "level": 3
+      },
+      {
+        "type": "level",
+        "building": "clinic",
+        "level": 3
+      },
+      {
+        "type": "disasterDamage",
+        "min": 4
+      }
+    ],
+    "stakes": {
+      "request": 3,
+      "incident": 1,
+      "finale": 3
+    }
+  },
+  "laneOldLevels": [
+    [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10
+    ],
+    [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5,
+      5.5,
+      6,
+      6.5,
+      7,
+      7.5,
+      8,
+      8.5,
+      9,
+      9.5,
+      10
+    ],
+    [
+      0,
+      1,
+      2,
+      3,
+      3.5,
+      4,
+      4.25,
+      4.5,
+      4.75,
+      5,
+      5.1667,
+      5.3333,
+      5.5,
+      5.6667,
+      5.8333,
+      6,
+      6.1429,
+      6.2857,
+      6.4286,
+      6.5714,
+      6.7143,
+      6.8571,
+      7,
+      7.125,
+      7.25,
+      7.375,
+      7.5,
+      7.625,
+      7.75,
+      7.875,
+      8,
+      8.1111,
+      8.2222,
+      8.3333,
+      8.4444,
+      8.5556,
+      8.6667,
+      8.7778,
+      8.8889,
+      9,
+      9.1,
+      9.2,
+      9.3,
+      9.4,
+      9.5,
+      9.6,
+      9.7,
+      9.8,
+      9.9,
+      10
+    ]
+  ]
+}

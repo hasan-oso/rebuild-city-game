@@ -1,0 +1,200 @@
+{
+ "stage": 5,
+ "layers": [
+  {
+   "lane": 0,
+   "kind": "rubble",
+   "file": "p0_r.webp",
+   "x": 626,
+   "y": 1880,
+   "w": 513,
+   "h": 309
+  },
+  {
+   "lane": 0,
+   "kind": "building",
+   "form": 1,
+   "file": "p0_f1.webp",
+   "x": 626,
+   "y": 1902,
+   "w": 514,
+   "h": 287
+  },
+  {
+   "lane": 0,
+   "kind": "building",
+   "form": 2,
+   "file": "p0_f2.webp",
+   "x": 626,
+   "y": 1870,
+   "w": 513,
+   "h": 319
+  },
+  {
+   "lane": 0,
+   "kind": "building",
+   "form": 3,
+   "file": "p0_f3.webp",
+   "x": 626,
+   "y": 1850,
+   "w": 538,
+   "h": 339
+  },
+  {
+   "lane": 1,
+   "kind": "rubble",
+   "file": "p1_r.webp",
+   "x": 1266,
+   "y": 2078,
+   "w": 513,
+   "h": 303
+  },
+  {
+   "lane": 1,
+   "kind": "building",
+   "form": 1,
+   "file": "p1_f1.webp",
+   "x": 1266,
+   "y": 2103,
+   "w": 513,
+   "h": 278
+  },
+  {
+   "lane": 1,
+   "kind": "building",
+   "form": 2,
+   "file": "p1_f2.webp",
+   "x": 1266,
+   "y": 2039,
+   "w": 516,
+   "h": 342
+  },
+  {
+   "lane": 1,
+   "kind": "building",
+   "form": 3,
+   "file": "p1_f3.webp",
+   "x": 1264,
+   "y": 2023,
+   "w": 515,
+   "h": 358
+  },
+  {
+   "lane": 2,
+   "kind": "rubble",
+   "file": "p2_r.webp",
+   "x": 626,
+   "y": 2287,
+   "w": 513,
+   "h": 286
+  },
+  {
+   "lane": 2,
+   "kind": "building",
+   "form": 1,
+   "file": "p2_f1.webp",
+   "x": 626,
+   "y": 2302,
+   "w": 513,
+   "h": 271
+  },
+  {
+   "lane": 2,
+   "kind": "building",
+   "form": 2,
+   "file": "p2_f2.webp",
+   "x": 626,
+   "y": 2249,
+   "w": 523,
+   "h": 324
+  },
+  {
+   "lane": 2,
+   "kind": "building",
+   "form": 3,
+   "file": "p2_f3.webp",
+   "x": 626,
+   "y": 1972,
+   "w": 538,
+   "h": 601
+  },
+  {
+   "lane": 3,
+   "kind": "rubble",
+   "file": "p3_r.webp",
+   "x": 1266,
+   "y": 2494,
+   "w": 513,
+   "h": 271
+  },
+  {
+   "lane": 3,
+   "kind": "building",
+   "form": 1,
+   "file": "p3_f1.webp",
+   "x": 1266,
+   "y": 2424,
+   "w": 513,
+   "h": 341
+  },
+  {
+   "lane": 3,
+   "kind": "building",
+   "form": 2,
+   "file": "p3_f2.webp",
+   "x": 1266,
+   "y": 2414,
+   "w": 513,
+   "h": 351
+  },
+  {
+   "lane": 3,
+   "kind": "building",
+   "form": 3,
+   "file": "p3_f3.webp",
+   "x": 1266,
+   "y": 2253,
+   "w": 513,
+   "h": 512
+  },
+  {
+   "lane": 4,
+   "kind": "rubble",
+   "file": "p4_r.webp",
+   "x": 626,
+   "y": 2631,
+   "w": 513,
+   "h": 326
+  },
+  {
+   "lane": 4,
+   "kind": "building",
+   "form": 1,
+   "file": "p4_f1.webp",
+   "x": 626,
+   "y": 2508,
+   "w": 513,
+   "h": 449
+  },
+  {
+   "lane": 4,
+   "kind": "building",
+   "form": 2,
+   "file": "p4_f2.webp",
+   "x": 626,
+   "y": 2432,
+   "w": 513,
+   "h": 525
+  },
+  {
+   "lane": 4,
+   "kind": "building",
+   "form": 3,
+   "file": "p4_f3.webp",
+   "x": 626,
+   "y": 2322,
+   "w": 513,
+   "h": 635
+  }
+ ]
+}

@@ -1,0 +1,108 @@
+{
+ "bld_shop_name": {
+  "en": "Shop",
+  "ar": "متجر",
+  "tr": "Dükkân"
+ },
+ "bld_shop_desc": {
+  "en": "Sells to the neighbours: likes houses and parks next door, hates a rival shop.",
+  "ar": "يبيع للجيران: يحب البيوت والحدائق المجاورة ويكره متجراً منافساً بجانبه.",
+  "tr": "Komşulara satar: yanındaki ev ve parkı sever, rakip dükkândan nefret eder."
+ },
+ "bld_workshop_name": {
+  "en": "Workshop",
+  "ar": "ورشة",
+  "tr": "Atölye"
+ },
+ "bld_workshop_desc": {
+  "en": "Big income, but noise and smoke trouble houses next door. Loves shops and other workshops.",
+  "ar": "دخل كبير، لكن الضجيج والدخان يزعجان البيوت المجاورة. تحب المتاجر والورش الأخرى.",
+  "tr": "Büyük gelir, ama gürültü ve duman yandaki evleri rahatsız eder. Dükkânları ve diğer atölyeleri sever."
+ },
+ "need_trade": {
+  "en": "Income",
+  "ar": "الدخل",
+  "tr": "Gelir"
+ },
+ "zone_commerce": {
+  "en": "Commerce",
+  "ar": "التجارة",
+  "tr": "Ticaret"
+ },
+ "placeCancel": {
+  "en": "Cancel",
+  "ar": "إلغاء",
+  "tr": "İptal"
+ },
+ "placePickLot": {
+  "en": "Pick a lot: the number is the effect on its neighbours",
+  "ar": "اختر قطعة: الرقم هو أثرها على جيرانها",
+  "tr": "Bir parsel seç: sayı komşulara etkisidir"
+ },
+ "placeBuildHere": {
+  "en": "Build here · {cost}",
+  "ar": "ابنِ هنا · {cost}",
+  "tr": "Burada inşa et · {cost}"
+ },
+ "placeMoveHere": {
+  "en": "Move here · {cost}",
+  "ar": "انقل إلى هنا · {cost}",
+  "tr": "Buraya taşı · {cost}"
+ },
+ "placeNoLot": {
+  "en": "No free lot for this building",
+  "ar": "لا توجد قطعة فارغة لهذا المبنى",
+  "tr": "Bu bina için boş parsel yok"
+ },
+ "placeReserve": {
+  "en": "Keep room for the buildings your goals need first",
+  "ar": "اترك مكاناً للمباني التي تحتاجها أهدافك أولاً",
+  "tr": "Önce hedeflerin istediği binalara yer bırak"
+ },
+ "placeMove": {
+  "en": "Move",
+  "ar": "نقل",
+  "tr": "Taşı"
+ },
+ "placeMoveHint": {
+  "en": "Pick the new lot for this building",
+  "ar": "اختر القطعة الجديدة لهذا المبنى",
+  "tr": "Bu bina için yeni parseli seç"
+ },
+ "palTitle": {
+  "en": "What do you build?",
+  "ar": "ماذا تريد أن تبني؟",
+  "tr": "Ne inşa edeceksin?"
+ },
+ "palLocked": {
+  "en": "Locked",
+  "ar": "مقفل",
+  "tr": "Kilitli"
+ },
+ "palFree": {
+  "en": "{n} free",
+  "ar": "{n} متاحة",
+  "tr": "{n} boş"
+ },
+ "@placeBuildHere": {
+  "placeholders": {
+   "cost": {
+    "type": "String"
+   }
+  }
+ },
+ "@placeMoveHere": {
+  "placeholders": {
+   "cost": {
+    "type": "String"
+   }
+  }
+ },
+ "@palFree": {
+  "placeholders": {
+   "n": {
+    "type": "int"
+   }
+  }
+ }
+}

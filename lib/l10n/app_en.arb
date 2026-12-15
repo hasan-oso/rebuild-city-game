@@ -1,0 +1,3465 @@
+{
+  "@@locale": "en",
+  "appName": "Rebuild City",
+  "hapticsLabel": "Vibration",
+  "adBreakHeadline": "Bonus break: {amount} coins",
+  "@adBreakHeadline": {"placeholders": {"amount": {"type": "String"}}},
+  "adBreakStarts": "A short ad starts in {n} s",
+  "@adBreakStarts": {"placeholders": {"n": {"type": "int"}}},
+  "adBreakSkip": "Skip",
+  "adBreakCelebrate": "{amount}",
+  "@adBreakCelebrate": {"placeholders": {"amount": {"type": "String"}}},
+  "durHours": "{n}h",
+  "@durHours": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "durMinutes": "{n}m",
+  "@durMinutes": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "durSeconds": "{n}s",
+  "@durSeconds": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "durJoin": "{a} {b}",
+  "@durJoin": {
+    "placeholders": {
+      "a": {
+        "type": "String"
+      },
+      "b": {
+        "type": "String"
+      }
+    }
+  },
+  "adCoinsLabel": "Free coins",
+  "adCoinsAmount": "+{amount}",
+  "@adCoinsAmount": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "adCoinsTooltip": "Watch a short ad for {amount} free coins",
+  "@adCoinsTooltip": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "adCoinsLoading": "Ad loading...",
+  "cameraHint": "Drag to look around, pinch to zoom",
+  "buildingBakery": "Bakery",
+  "buildingMarket": "Market",
+  "buildingWell": "Well",
+  "buildingSchool": "School",
+  "buildingHospital": "Hospital",
+  "stageLabel": "Stage {n}/{total}",
+  "@stageLabel": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "levelLabel": "Lv {level}/{cap}",
+  "@levelLabel": {
+    "placeholders": {
+      "level": {
+        "type": "int"
+      },
+      "cap": {
+        "type": "int"
+      }
+    }
+  },
+  "levelShort": "Lv {level}",
+  "@levelShort": {
+    "placeholders": {
+      "level": {
+        "type": "int"
+      }
+    }
+  },
+  "lockedStage": "Stage {n}",
+  "@lockedStage": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "buildButton": "Build",
+  "upgradeButton": "Upgrade",
+  "maxLevel": "Max level",
+  "buyOne": "×1",
+  "buyTen": "×10",
+  "buyMax": "Max",
+  "incomePerCoin": "+{amount} per coin",
+  "@incomePerCoin": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "tapToBuild": "Tap Build to rebuild your first building!",
+  "guideBuild": "Build a house: tap an empty plot",
+  "guidePark": "Put a park right next to your house",
+  "guideRequest": "A neighbour needs you: tap the !",
+  "guideFire": "Fire! Tap the flame to send your crew",
+  "guideGoal": "Claim your first goal at the top",
+  "guideSkip": "Skip",
+  "tapToCollect": "Tap a money bubble above a building to collect it",
+  "lockedHint": "Unlocks in stage {n}",
+  "@lockedHint": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "lowMoneyNeed": "You need {amount} more",
+  "@lowMoneyNeed": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "lowMoneyWatch": "Watch an ad to get {amount}",
+  "@lowMoneyWatch": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "halfPriceUpgrade": "Upgrade at half price - watch an ad",
+  "halfPriceTooltip": "Watch an ad and this upgrade costs half",
+  "manager": "City Manager",
+  "managerHired": "Hired",
+  "maxed": "Max",
+  "questUpgrade": "Upgrade {building} to level {level}",
+  "@questUpgrade": {
+    "placeholders": {
+      "building": {
+        "type": "String"
+      },
+      "level": {
+        "type": "int"
+      }
+    }
+  },
+  "questBuild": "Build the {building}",
+  "@questBuild": {
+    "placeholders": {
+      "building": {
+        "type": "String"
+      }
+    }
+  },
+  "questCollect": "Collect coins: {count}",
+  "@questCollect": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "questVip": "Serve VIP customers: {count}",
+  "@questVip": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "questTotal": "Earn {amount} coins in total",
+  "@questTotal": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "questFinal": "Upgrade every building to level {cap}",
+  "@questFinal": {
+    "placeholders": {
+      "cap": {
+        "type": "int"
+      }
+    }
+  },
+  "questFinalTop": "Upgrade every building to its top level",
+  "questFinalLocked": "Final task: finish the other tasks first",
+  "questsAllDone": "All tasks complete",
+  "claim": "Claim",
+  "claimAmount": "Claim {amount}",
+  "@claimAmount": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "adBadge": "AD",
+  "adDouble": "×{mult}",
+  "@adDouble": {
+    "placeholders": {
+      "mult": {
+        "type": "String"
+      }
+    }
+  },
+  "adTriple": "×3",
+  "boostTooltip": "Watch an ad for ×{mult} income for {minutes} minutes",
+  "@boostTooltip": {
+    "placeholders": {
+      "mult": {
+        "type": "String"
+      },
+      "minutes": {
+        "type": "String"
+      }
+    }
+  },
+  "questAdTooltip": "Watch an ad to double this reward",
+  "goldAdTooltip": "Watch an ad to triple this gold coin",
+  "goldBonus": "Gold coin! +{amount}",
+  "@goldBonus": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "vipBonus": "VIP served! +{amount}",
+  "@vipBonus": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "vipHint": "VIP customer! Tap to serve them",
+  "comboLabel": "Combo ×{n}",
+  "@comboLabel": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "dailyTitle": "Daily reward",
+  "dailyDay": "Day {n}",
+  "@dailyDay": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "dailyClaim": "Claim",
+  "dailyTomorrow": "Come back tomorrow for a bigger reward!",
+  "dailyClaimedToday": "You already collected today's reward. Come back tomorrow for a bigger one!",
+  "dailyFirstTomorrow": "Your first daily gift arrives tomorrow. Come back then!",
+  "dailyButtonTooltip": "Daily reward",
+  "offlineTitle": "Welcome back!",
+  "offlineBody": "Your city earned {amount} while you were away ({duration}).",
+  "@offlineBody": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      },
+      "duration": {
+        "type": "String"
+      }
+    }
+  },
+  "offlineCollect": "Great!",
+  "offlineDouble": "Double it",
+  "promptTitle": "Quick bonus?",
+  "promptBody": "Watch a short ad to get double income for 5 minutes.",
+  "promptWatch": "Watch ad",
+  "promptNo": "No thanks",
+  "stageCompleteTitle": "Stage {n} complete!",
+  "@stageCompleteTitle": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "stageCompleteBody": "Your city is growing! Buildings can now reach level {cap}.",
+  "@stageCompleteBody": {
+    "placeholders": {
+      "cap": {
+        "type": "int"
+      }
+    }
+  },
+  "stageNewBuilding": "New building unlocked: {building}",
+  "@stageNewBuilding": {
+    "placeholders": {
+      "building": {
+        "type": "String"
+      }
+    }
+  },
+  "stageContinue": "Continue",
+  "gameCompleteTitle": "City rebuilt!",
+  "gameCompleteBody": "You rebuilt the whole city. More stages are coming soon!",
+  "settingsTitle": "Settings",
+  "language": "Language",
+  "languageAuto": "Automatic",
+  "languageNameEn": "English",
+  "languageNameAr": "العربية",
+  "languageNameTr": "Türkçe",
+  "sound": "Sound",
+  "music": "Music",
+  "privacyOptions": "Privacy options",
+  "shareButtonTooltip": "Share your city",
+  "shareText": "Look at the city I rebuilt in {appName}!",
+  "@shareText": {
+    "placeholders": {
+      "appName": {
+        "type": "String"
+      }
+    }
+  },
+  "settingsTooltip": "Settings",
+  "close": "Close",
+  "ok": "OK",
+  "loading": "Loading…",
+  "automationTooltip": "Accountants and managers",
+  "boostWord": "income",
+  "buildingLibrary": "Library",
+  "buildingBank": "Bank",
+  "buildingHotel": "Hotel",
+  "buildingMall": "Mall",
+  "buildingFactory": "Factory",
+  "buildingStadium": "Stadium",
+  "buildingTower": "Office Tower",
+  "stageName1": "Village",
+  "stageName2": "Town",
+  "stageName3": "City",
+  "nextStage": "Next stage",
+  "stageCompleteNext": "Next map: {name}",
+  "@stageCompleteNext": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "upgradeLevelLabel": "{name} {level}/{max}",
+  "@upgradeLevelLabel": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "level": {
+        "type": "int"
+      },
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "questGold": "Collect gold coins: {count}",
+  "@questGold": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "questCombo": "Reach combo ×{count}",
+  "@questCombo": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "incomePerSec": "{amount}/s",
+  "@incomePerSec": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "storyT_intro": "After the Flood",
+  "story_intro_1": "A great flood swept through the valley of Sunrise Hollow. When the water left, it took almost everything with it.",
+  "story_intro_2": "That's you. Elder Salem is waiting at the muddy gate, straw hat on, kettle ready, and a lot of free advice.",
+  "storyT_intro_later": "Before You Came",
+  "story_intro_later_1": "When the water left, only mud, a few bricks and one stubborn old farmer remained. That farmer was me.",
+  "story_intro_later_2": "I've farmed this valley for sixty years. Today it gets a fresh start, and so do you, Mayor.",
+  "storySkip": "Skip",
+  "sheetGives": "+{amount}/s",
+  "@sheetGives": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "sheetAffordableIn": "Affordable in {time}",
+  "@sheetAffordableIn": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "storyT_s1_start": "Welcome, Mayor",
+  "story_s1_start_1": "The bakery is on the house. Tap its bubble to collect coins, then spend them to build it up. Hungry folk pay well!",
+  "storyT_s1_market": "A Real Market",
+  "story_s1_market_1": "A market! Now we can trade, gossip and complain about the weather. Everything a proper village needs.",
+  "storyT_first_gold": "Something Shiny",
+  "story_first_gold_1": "A gold bubble! It's shy and fades fast, so tap it quickly. Gold coins are worth far more than plain ones.",
+  "storyT_first_auto": "Helping Hands",
+  "story_first_auto_1": "At last, some help! Helpers collect your coins on their own, but only the plain ones.",
+  "story_first_auto_2": "Combos, gold and VIPs still need your finger. Think of it as a small, very rewarding workout.",
+  "storyT_s1_oven": "A Warm Oven",
+  "story_s1_oven_1": "Look at that bakery! New oven, new roof, new smell. Even the birds are queuing up outside.",
+  "storyT_s1_q3": "Good Start, Mayor",
+  "story_s1_q3_1": "Three jobs done and nobody has run away yet. That's better than our last mayor. He was a goat.",
+  "story_s1_q3_2": "Keep going. Folks here never forget kindness, and a full belly makes a loyal friend.",
+  "storyT_first_vip": "A Very Important Guest",
+  "story_first_vip_1": "A VIP is strolling by in very fancy shoes! Tap them for a big tip before they wander off.",
+  "storyT_combo_4": "On a Roll",
+  "story_combo_4_1": "Combo ×4! Tap bubbles quickly, one after another, and the bonus keeps growing. Your fingers are fast!",
+  "storyT_s1_well": "Clean Water",
+  "story_s1_well_1": "The well works! Cold, clear water. Nothing makes a village smile like not drinking from puddles.",
+  "story_s1_well_2": "Bread and water, Mayor. We're officially a village again. Let's keep building.",
+  "storyT_s1_ready": "The River Calls",
+  "story_s1_ready_1": "Look at Sunrise Hollow now! Smoke from the chimneys, laughter in the lanes. That's your doing, Mayor.",
+  "story_s1_ready_2": "Lately the river has been whispering. Downstream, the town of Riverbend has nobody to lead it.",
+  "story_s1_ready_3": "I'm too old to move, but you aren't. Go when you're ready. We'll keep your chair warm.",
+  "storyT_s2_start": "Welcome to Riverbend",
+  "story_s2_start_1": "Hello, Mayor! I'm Lina, the teacher. Well, the only teacher. Also the janitor and the bell.",
+  "story_s2_start_2": "Riverbend lost its school first, so we start there. Build it up and this town will learn fast.",
+  "storyT_s2_hospital": "Clinic Open",
+  "story_s2_hospital_1": "A hospital! Now a scraped knee gets a plaster, not a lecture. Well, a short lecture. I'm still a teacher.",
+  "storyT_s2_school": "A Taller School",
+  "story_s2_school_1": "The school has a second floor! Children run up the stairs, teachers run after them. It is lovely.",
+  "storyT_s2_library": "The Library",
+  "story_s2_library_1": "Books! Hundreds of them, and all dry. Please don't tell the river I said that.",
+  "story_s2_library_2": "Knowledge is the safest savings, Mayor. It never loses value, and it only costs a little silence.",
+  "storyT_s2_q6": "Top Marks",
+  "story_s2_q6_1": "Six jobs done! The whole class gives you top marks. Try not to let it go to your head.",
+  "story_s2_q6_2": "Riverbend believes in you, Mayor. Even the quiet ones at the back.",
+  "storyT_s2_bank": "The Bank",
+  "story_s2_bank_1": "The bank is open! Put a little aside every day. Small coins grow quietly, like patient trees.",
+  "storyT_s2_ready": "A Railway Rumour",
+  "story_s2_ready_1": "Mayor, a traveller brought news: engineers are laying a railway all the way to the coast.",
+  "story_s2_ready_2": "Where the rails end, a great city is waiting to be built. Sea air, tall towers, endless work.",
+  "story_s2_ready_3": "Riverbend will always be home. But I think the city needs you now. Go, and write to me!",
+  "storyT_s3_start": "Welcome to Omranha",
+  "story_s3_start_1": "Mayor! Omar, chief engineer. Mind the hat, mind the dust, and please mind the cranes.",
+  "story_s3_start_2": "The rails brought us here. Now we build a city from the ground up. Start with a hotel, visitors need beds!",
+  "storyT_s3_mall": "Shops and Lights",
+  "story_s3_mall_1": "A mall! Shops, lights and a fountain nobody asked for. Everybody loves the fountain.",
+  "storyT_s3_factory": "The Factory",
+  "story_s3_factory_1": "The factory hums! Honest work, honest wages, and a whistle that tells everyone when lunch is.",
+  "storyT_s3_stadium": "Game Day",
+  "story_s3_stadium_1": "A stadium! Cheering for the same team is the fastest way to turn strangers into neighbours.",
+  "storyT_s3_tower": "Touch the Sky",
+  "story_s3_tower_1": "The tower reaches the clouds! From the top you can see the whole skyline, Mayor. Your skyline.",
+  "story_s3_tower_2": "I measured it twice. It's tall. Very tall. Please don't make me climb it again.",
+  "storyT_s3_q9": "Almost There",
+  "story_s3_q9_1": "Nine jobs done and the blueprints are nearly empty. I've never seen a mayor work this fast.",
+  "story_s3_q9_2": "Soon every building will stand tall and this city will glow. I'd bet my hard hat on it.",
+  "storyT_s3_ready": "The Big Night",
+  "story_s3_ready_1": "Every tower, every street, every lamp... Mayor, Omranha City is ready for its big night.",
+  "story_s3_ready_2": "Press the button when you're ready. I'll hold the ribbon. The scissors are somewhere. Probably.",
+  "storyT_finale": "The Mayor of Omranha",
+  "story_finale_1": "The valley was flooded once. Now lights glow all the way from the village to the sea.",
+  "story_finale_2": "Sunrise Hollow bakes, Riverbend learns, Omranha City shines. Three homes, one Mayor.",
+  "story_finale_3": "Salem, Lina and Omar tip their hats. Everyone knows your name. Thank you for rebuilding it all.",
+  "achName_collect50": "First Fifty",
+  "achDesc_collect50": "Collect 50 money bubbles.",
+  "achName_collect500": "Bubble Collector",
+  "achDesc_collect500": "Collect 500 money bubbles.",
+  "achName_collect5000": "Bubble Tycoon",
+  "achDesc_collect5000": "Collect 5000 money bubbles.",
+  "achName_vip3": "Friendly Host",
+  "achDesc_vip3": "Serve 3 VIP guests.",
+  "achName_vip25": "Red Carpet",
+  "achDesc_vip25": "Serve 25 VIP guests.",
+  "achName_gold5": "Gold Finder",
+  "achDesc_gold5": "Collect 5 gold coins.",
+  "achName_gold30": "Gold Rush",
+  "achDesc_gold30": "Collect 30 gold coins.",
+  "achName_combo4": "Quick Fingers",
+  "achDesc_combo4": "Reach a combo of ×4.",
+  "achName_combo8": "Combo Master",
+  "achDesc_combo8": "Reach a combo of ×8.",
+  "achName_stage1": "Village Rebuilt",
+  "achDesc_stage1": "Rebuild Sunrise Hollow and move on to Riverbend.",
+  "achName_stage2": "Town Rebuilt",
+  "achDesc_stage2": "Rebuild Riverbend and move on to Omranha City.",
+  "achName_stage3": "City Rebuilt",
+  "achDesc_stage3": "Finish Omranha City and complete the story.",
+  "achName_build12": "Master Builder",
+  "achDesc_build12": "Build all 12 buildings across the three stages.",
+  "achName_upgrade100": "Handy Mayor",
+  "achDesc_upgrade100": "Buy 100 building levels.",
+  "achName_upgrade1000": "Never Stops Building",
+  "achDesc_upgrade1000": "Buy 1000 building levels.",
+  "achName_days3": "Regular Visitor",
+  "achDesc_days3": "Play on 3 different days.",
+  "achName_days7": "Loyal Mayor",
+  "achDesc_days7": "Play on 7 different days.",
+  "speakerElder": "Elder Salem",
+  "speakerTeacher": "Teacher Lina",
+  "speakerEngineer": "Engineer Omar",
+  "storyNext": "Next",
+  "storyContinue": "Continue",
+  "chronicleTitle": "Chronicle",
+  "chronicleTooltip": "Chronicle",
+  "chronicleCount": "{n}/{total} chapters",
+  "@chronicleCount": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "chronicleLocked": "???",
+  "chronicleHint": "Tap a chapter to read it again",
+  "trophiesTitle": "Trophies",
+  "trophiesTooltip": "Trophies",
+  "trophiesCount": "{n}/{total} unlocked",
+  "@trophiesCount": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "trophyClaim": "Claim",
+  "trophyUnlockedToast": "Trophy unlocked: {name}",
+  "@trophyUnlockedToast": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "milestoneBanner": "{building} level {level}: income ×{mult}!",
+  "@milestoneBanner": {
+    "placeholders": {
+      "building": {
+        "type": "String"
+      },
+      "level": {
+        "type": "int"
+      },
+      "mult": {
+        "type": "String"
+      }
+    }
+  },
+  "guideTip1_1": "Tap bubbles one after another and your combo grows. Quick fingers earn bonus coins!",
+  "guideTip1_2": "See a gold coin? Grab it fast, it only stays a few seconds.",
+  "guideTip1_3": "A VIP is walking by! Tap them for a big tip.",
+  "guideTip1_4": "Helpers collect the plain coins for you. The calculator button hires them.",
+  "guideTip1_5": "Come back every day for a gift. Seven days in a row is the best.",
+  "guideTip1_6": "Every level makes a building earn more, and some levels double its income!",
+  "guideTip2_1": "A combo is just tapping in rhythm. Keep the chain going and the bonus keeps growing.",
+  "guideTip2_2": "Gold coins are rare and quick. Spot one and tap before it fades.",
+  "guideTip2_3": "VIP visitors pay generously. Don't let them leave without a tap.",
+  "guideTip2_4": "Managers work even while you rest. Check the calculator button for upgrades.",
+  "guideTip2_5": "Your daily gift is waiting in the gift box. A little coin each day adds up!",
+  "guideTip2_6": "Special levels give a big income boost. Keep upgrading and you will see them.",
+  "guideTip3_1": "Chain your collects to build a combo. A good engineer loves efficiency.",
+  "guideTip3_2": "Gold coin on the map! Tap it before the timer ring runs out.",
+  "guideTip3_3": "VIPs bring serious money. Spot the crown and tap.",
+  "guideTip3_4": "Automation handles the plain coins. Combos, gold and VIPs still need you.",
+  "guideTip3_5": "Don't forget the daily gift. Free coins, no engineering required.",
+  "guideTip3_6": "Milestone levels multiply a building's income. Aim for the next one!",
+  "storyT_s1_house": "A Roof Over Our Heads",
+  "story_s1_house_1": "A new house! Families slept in tents since the flood. Tonight they sleep under a real roof.",
+  "story_s1_house_2": "More homes bring more neighbours, and neighbours pay a little rent. Build where the signs say 'for rent'.",
+  "storyT_s1_worry": "The First Worry",
+  "story_s1_worry_1": "Mayor, folks are worried! See the red sign on the map? That's a problem waiting for you.",
+  "story_s1_worry_2": "Tap it to see what's wrong. Pay to fix it now, or build the right project so it stays fixed.",
+  "storyT_s1_project": "Something for Everyone",
+  "story_s1_project_1": "Our first civic project! It earns no coins, but people feel it. Happy people work harder, you know.",
+  "story_s1_project_2": "Watch the bars on the Mayor board: schooling, health, clean streets and homes. The coins follow.",
+  "storyT_s1_people": "A Growing Village",
+  "story_s1_people_1": "Sixty people live here now! I remember when it was just me, a goat and a very wet hat.",
+  "storyT_s2_blackout": "Lights Out",
+  "story_s2_blackout_1": "The lights went out! A blackout halves a building's income. Pay the electricians or wait it out.",
+  "story_s2_blackout_2": "I'll keep teaching by candlelight. Very romantic. Very hard to read the blackboard.",
+  "storyT_s2_night": "Night School",
+  "story_s2_night_1": "Night school is open! Bakers, guards and grandmas are learning to read. Riverbend never sleeps now.",
+  "storyT_s2_stars": "Four Stars",
+  "story_s2_stars_1": "Four stars for Riverbend! That's an A minus, Mayor. I never give an A plus on the first try.",
+  "storyT_s3_university": "The University",
+  "story_s3_university_1": "A university! Young engineers like me, only smarter. Please don't tell them I said that.",
+  "story_s3_university_2": "Clever people find clever fixes. Education stays high and the dropouts come back to class.",
+  "storyT_s3_people": "Three Hundred Strong",
+  "story_s3_people_1": "Three hundred people call Omranha home! The trains are full and the streets are busy. Mind the traffic.",
+  "storyT_s3_stars": "Five Stars",
+  "story_s3_stars_1": "Five stars! Clean streets, healthy people, homes for everyone. My blueprints never looked this good.",
+  "story_s3_stars_2": "This is what a city should be, Mayor. I'm putting your picture up in the control room.",
+  "achName_houses5": "Landlord",
+  "achDesc_houses5": "Build or upgrade 5 houses.",
+  "achName_houses30": "Property Tycoon",
+  "achDesc_houses30": "Build or upgrade 30 houses.",
+  "achName_solve5": "Problem Solver",
+  "achDesc_solve5": "Solve 5 city problems.",
+  "achName_solve40": "Trusted Mayor",
+  "achDesc_solve40": "Solve 40 city problems.",
+  "achName_projects10": "Civic Builder",
+  "achDesc_projects10": "Build 10 levels of civic projects.",
+  "achName_pop300": "Big City",
+  "achDesc_pop300": "Reach a population of 300.",
+  "achName_stars5": "Five-Star City",
+  "achDesc_stars5": "Earn a five-star city rating.",
+  "proj_well_pipes_name": "Water Pipes",
+  "proj_well_pipes_desc": "Clean water to every door. Better health and cleaner streets.",
+  "proj_compost_name": "Compost Yard",
+  "proj_compost_desc": "Turns kitchen scraps into soil. Keeps the village clean.",
+  "proj_schoolhouse_name": "Schoolhouse",
+  "proj_schoolhouse_desc": "One room, one teacher, lots of curious kids. Raises education.",
+  "proj_clinic_name": "Village Clinic",
+  "proj_clinic_desc": "A nurse, a warm bed and plenty of tea. Raises health.",
+  "proj_park_name": "Park",
+  "proj_park_desc": "Trees, benches and fresh air. Cleaner air, happier people.",
+  "proj_recycling_name": "Recycling Center",
+  "proj_recycling_desc": "Sorts the trash so the streets stay clean.",
+  "proj_vaccination_name": "Vaccination Drive",
+  "proj_vaccination_desc": "A shot for everyone. Keeps outbreaks away and raises health.",
+  "proj_night_school_name": "Night School",
+  "proj_night_school_desc": "Evening classes for grown-ups. Raises education.",
+  "proj_university_name": "University",
+  "proj_university_desc": "Lecture halls and labs. A big boost to education.",
+  "proj_metro_name": "Metro Line",
+  "proj_metro_desc": "Fast trains under the city. Less traffic, happier people.",
+  "proj_clinics_name": "Neighbourhood Clinics",
+  "proj_clinics_desc": "A clinic on every block. Raises health.",
+  "prob_housing_name": "Housing Shortage",
+  "prob_housing_desc": "People have nowhere to live. Build or upgrade houses.",
+  "prob_garbage_name": "Garbage Pile-up",
+  "prob_garbage_desc": "Trash is piling up and the streets are getting dirty.",
+  "prob_outbreak_name": "Outbreak",
+  "prob_outbreak_desc": "People are falling sick and health keeps dropping.",
+  "prob_dropout_name": "School Dropouts",
+  "prob_dropout_desc": "Children are skipping school and education keeps dropping.",
+  "prob_blackout_name": "Blackout",
+  "prob_blackout_desc": "The power is out. This building earns half until it is fixed.",
+  "cityEducation": "Education",
+  "cityHealth": "Health",
+  "cityClean": "Cleanliness",
+  "cityHappiness": "Happiness: {val}%",
+  "cityHousing": "Housing",
+  "cityPopulation": "Population",
+  "rentCheap": "Cheap rent",
+  "rentFair": "Fair rent",
+  "rentHigh": "High rent",
+  "cityLockLane": "Needs {building} at level {level}",
+  "@cityLockLane": {
+    "description": "Why a civic project level is locked: a building of the stage must reach a level first.",
+    "placeholders": {
+      "building": {
+        "type": "String"
+      },
+      "level": {
+        "type": "int"
+      }
+    }
+  },
+  "cityLockIndicator": "Needs {indicator} {value}+",
+  "@cityLockIndicator": {
+    "description": "Why a civic project level is locked: a city indicator (e.g. Education) must reach a value first.",
+    "placeholders": {
+      "indicator": {
+        "type": "String"
+      },
+      "value": {
+        "type": "int"
+      }
+    }
+  },
+  "mayorTitle": "Mayor's Board",
+  "mayorTabCity": "City",
+  "mayorTabProjects": "Projects",
+  "cityStarsLabel": "{stars} of 5 stars",
+  "@cityStarsLabel": {
+    "description": "City rating read out for the star row (accessibility) and the HUD badge.",
+    "placeholders": {
+      "stars": {
+        "type": "int"
+      }
+    }
+  },
+  "cityIncomeMult": "Income ×{mult}",
+  "@cityIncomeMult": {
+    "description": "Income multiplier the city's happiness gives, e.g. Income ×1.12.",
+    "placeholders": {
+      "mult": {
+        "type": "String"
+      }
+    }
+  },
+  "cityCapacity": "Room for",
+  "@cityCapacity": {
+    "description": "Label over the number of people the homes can hold."
+  },
+  "cityDemand": "Want to live here",
+  "@cityDemand": {
+    "description": "Label over the number of people who would like to move into the city."
+  },
+  "cityProblemsTitle": "Problems",
+  "cityNoProblems": "Everything runs smoothly, Mayor!",
+  "citySolve": "Solve",
+  "cityFixedBy": "Or build: {project}",
+  "@cityFixedBy": {
+    "description": "Hint on a problem card: this civic project solves it for free.",
+    "placeholders": {
+      "project": {
+        "type": "String"
+      }
+    }
+  },
+  "cityShortage": "Waiting for a home: {n}",
+  "@cityShortage": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "cityVacancy": "Empty homes: {n}",
+  "@cityVacancy": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "cityBalanced": "Homes match the people",
+  "cityRentPerSec": "Rent {amount}/s",
+  "@cityRentPerSec": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "cityRentPolicy": "Rent policy",
+  "cityPolicyEffect": "Rent ×{mult}, happiness {happy}",
+  "@cityPolicyEffect": {
+    "description": "What the chosen rent policy does, e.g. Rent ×0.6, happiness +8.",
+    "placeholders": {
+      "mult": {
+        "type": "String"
+      },
+      "happy": {
+        "type": "String"
+      }
+    }
+  },
+  "cityLotTitle": "Lot {n}",
+  "@cityLotTitle": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "cityLotEmpty": "Empty lot: build a home!",
+  "cityLotRoom": "Room for {n}",
+  "@cityLotRoom": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "cityLotNext": "Next level: room for {n}",
+  "@cityLotNext": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "cityGainLine": "Each level: {gains}",
+  "@cityGainLine": {
+    "placeholders": {
+      "gains": {
+        "type": "String"
+      }
+    }
+  },
+  "cityGainItem": "+{value} {indicator}",
+  "@cityGainItem": {
+    "placeholders": {
+      "value": {
+        "type": "String"
+      },
+      "indicator": {
+        "type": "String"
+      }
+    }
+  },
+  "cityOnMap": "Appears on the map",
+  "cityThanks": "Thank you, Mayor!",
+  "cityToastHouse": "Home built! Room for {n} more",
+  "@cityToastHouse": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "cityToastProject": "{name} built (level {level})",
+  "@cityToastProject": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "level": {
+        "type": "int"
+      }
+    }
+  },
+  "cityBannerProblem": "Problem: {name}",
+  "@cityBannerProblem": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "cityBannerPopulation": "{population} residents!",
+  "@cityBannerPopulation": {
+    "placeholders": {
+      "population": {
+        "type": "int"
+      }
+    }
+  },
+  "cityBannerStars": "City rating: {stars} stars!",
+  "@cityBannerStars": {
+    "placeholders": {
+      "stars": {
+        "type": "int"
+      }
+    }
+  },
+  "bld_house_name": "House",
+  "bld_house_desc": "Homes for new residents. Bigger levels house more families and pay more rent.",
+  "bld_school_name": "School",
+  "bld_school_desc": "Classrooms for the children. Raises education for as many residents as it can serve.",
+  "bld_clinic_name": "Clinic",
+  "bld_clinic_desc": "Doctors and nurses keep people healthy and stop outbreaks.",
+  "bld_waste_name": "Waste Depot",
+  "bld_waste_desc": "Garbage trucks and recycling keep the streets clean.",
+  "bld_park_name": "Park",
+  "bld_park_desc": "Trees, benches and fountains: green space makes people happy.",
+  "bld_university_name": "University",
+  "bld_university_desc": "A big step for education. Needs a large parcel.",
+  "bld_power_name": "Power Plant",
+  "bld_power_desc": "Solar panels and turbines keep the lights on and the machines running.",
+  "bld_water_name": "Water Works",
+  "bld_water_desc": "Wells, tanks and pipes bring clean water to every street.",
+  "bld_police_name": "Police Station",
+  "bld_police_desc": "Patrols keep the streets safe and the residents calm.",
+  "bld_firestation_name": "Fire Station",
+  "bld_firestation_desc": "Fire trucks and a quick crew stand ready for any blaze.",
+  "need_housing": "Housing",
+  "need_education": "Education",
+  "need_health": "Health",
+  "need_clean": "Cleanliness",
+  "need_parks": "Parks",
+  "need_power": "Power",
+  "need_water": "Water",
+  "need_safety": "Safety",
+  "need_fire": "Fire safety",
+  "zone_housing": "Housing",
+  "zone_care": "Education & health",
+  "zone_utility": "Utilities",
+  "mood_0": "Furious: people are packing their bags!",
+  "mood_1": "Unhappy: residents are grumbling.",
+  "mood_2": "So-so: people get by, nothing more.",
+  "mood_3": "Content: the town likes its mayor.",
+  "mood_4": "Delighted: people sing your praises!",
+  "district_core": "Center",
+  "district_north": "North",
+  "district_south": "South",
+  "district_east": "East",
+  "district_west": "West",
+  "advice_build_1": "{count} people want to move in but have nowhere to live. Build or upgrade houses.",
+  "@advice_build_1": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "advice_build_2": "Only {pct}% of the children have a classroom. Build or upgrade a {building}.",
+  "@advice_build_2": {
+    "placeholders": {
+      "pct": {
+        "type": "int"
+      },
+      "building": {
+        "type": "String"
+      }
+    }
+  },
+  "advice_build_3": "Doctors can treat only {pct}% of the residents. Build or upgrade a {building}.",
+  "@advice_build_3": {
+    "placeholders": {
+      "pct": {
+        "type": "int"
+      },
+      "building": {
+        "type": "String"
+      }
+    }
+  },
+  "advice_build_4": "Only {pct}% of the garbage is collected. Build or upgrade a {building}.",
+  "@advice_build_4": {
+    "placeholders": {
+      "pct": {
+        "type": "int"
+      },
+      "building": {
+        "type": "String"
+      }
+    }
+  },
+  "advice_build_5": "Green space for only {pct}% of the residents. Build or upgrade a {building}.",
+  "@advice_build_5": {
+    "placeholders": {
+      "pct": {
+        "type": "int"
+      },
+      "building": {
+        "type": "String"
+      }
+    }
+  },
+  "advice_need_power": "Power covers only {pct}% of the town, so buildings earn less. Build or upgrade a {building}.",
+  "@advice_need_power": {
+    "placeholders": {
+      "pct": {
+        "type": "int"
+      },
+      "building": {
+        "type": "String"
+      }
+    }
+  },
+  "advice_need_water": "Water reaches only {pct}% of the town, so buildings earn less. Build or upgrade a {building}.",
+  "@advice_need_water": {
+    "placeholders": {
+      "pct": {
+        "type": "int"
+      },
+      "building": {
+        "type": "String"
+      }
+    }
+  },
+  "advice_need_safety": "Police can watch over only {pct}% of the residents. Build or upgrade a {building}.",
+  "@advice_need_safety": {
+    "placeholders": {
+      "pct": {
+        "type": "int"
+      },
+      "building": {
+        "type": "String"
+      }
+    }
+  },
+  "advice_need_fire": "Firefighters can cover only {pct}% of the town. Build or upgrade a {building}.",
+  "@advice_need_fire": {
+    "placeholders": {
+      "pct": {
+        "type": "int"
+      },
+      "building": {
+        "type": "String"
+      }
+    }
+  },
+  "advice_build_6": "The plan calls for a {building}. Pick a parcel and build it.",
+  "@advice_build_6": {
+    "placeholders": {
+      "building": {
+        "type": "String"
+      }
+    }
+  },
+  "advice_upgrade_1": "No free parcel: upgrade a {building} to serve more people.",
+  "@advice_upgrade_1": {
+    "placeholders": {
+      "building": {
+        "type": "String"
+      }
+    }
+  },
+  "advice_upgrade_2": "The plan needs a {building} at level {level}. Upgrade it.",
+  "@advice_upgrade_2": {
+    "placeholders": {
+      "building": {
+        "type": "String"
+      },
+      "level": {
+        "type": "int"
+      }
+    }
+  },
+  "advice_district_1": "No room left for a {building}. Buy the {district} district.",
+  "@advice_district_1": {
+    "placeholders": {
+      "building": {
+        "type": "String"
+      },
+      "district": {
+        "type": "String"
+      }
+    }
+  },
+  "advice_district_2": "The plan needs the {district} district. Buy it to get new parcels.",
+  "@advice_district_2": {
+    "placeholders": {
+      "district": {
+        "type": "String"
+      }
+    }
+  },
+  "advice_problem_1": "People sleep in tents! Build houses, or pay for shelter now.",
+  "advice_problem_2": "Garbage piles up in the streets! Pay for a clean-up, or build a waste depot.",
+  "advice_problem_3": "People are sick! Pay for doctors now, or build a clinic.",
+  "advice_problem_4": "Children skip school! Pay for tutors, or build more classrooms.",
+  "advice_problem_5": "The power is out! Pay the electricians, or wait for the repair.",
+  "advice_policy_1": "High rents make people unhappy. Try fair rent.",
+  "advice_policy_2": "Upkeep costs more than rent brings in: the budget is in the red.",
+  "advice_policy_3": "Services are underfunded and work at half strength! Keep some coins and cut costs.",
+  "quest_build": "Build {building}: {count}",
+  "@quest_build": {
+    "placeholders": {
+      "building": {
+        "type": "String"
+      },
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "quest_level": "Upgrade a {building} to level {level}",
+  "@quest_level": {
+    "placeholders": {
+      "building": {
+        "type": "String"
+      },
+      "level": {
+        "type": "int"
+      }
+    }
+  },
+  "quest_population": "Reach {count} residents",
+  "@quest_population": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "quest_disasterDamage": "Finish the big disaster with damage {max} or less",
+  "@quest_disasterDamage": {
+    "placeholders": {
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "finaleReplay": "Replay the finale",
+  "finaleReplayHint": "Better stars for a bonus, the best result counts",
+  "quest_satisfaction": "Keep satisfaction at {min}%+ for {seconds} s",
+  "@quest_satisfaction": {
+    "placeholders": {
+      "min": {
+        "type": "int"
+      },
+      "seconds": {
+        "type": "int"
+      }
+    }
+  },
+  "quest_coverage": "{need}: serve {min}% of the residents",
+  "@quest_coverage": {
+    "placeholders": {
+      "need": {
+        "type": "String"
+      },
+      "min": {
+        "type": "int"
+      }
+    }
+  },
+  "quest_district": "Buy the {district} district",
+  "@quest_district": {
+    "placeholders": {
+      "district": {
+        "type": "String"
+      }
+    }
+  },
+  "lock_quests": "Unlocks after {count} more tasks",
+  "@lock_quests": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "storyT_s1_hub": "How Folks Feel",
+  "story_s1_hub_1": "See the round button with a face? That's how your people feel. Tap it to see what they need, Mayor.",
+  "story_s1_hub_2": "Happy folk earn more. Unhappy folk pack their carts and leave. I've seen it happen. Mostly to goats.",
+  "storyT_s1_homes": "A Real Roof",
+  "story_s1_homes_1": "The first house is up! Builders work fast around here, and new homes fill with neighbours right away.",
+  "story_s1_homes_2": "Homes bring neighbours, and neighbours pay a little rent. More houses, more people, more needs.",
+  "storyT_s1_sick": "Fever in the Village",
+  "story_s1_sick_1": "Mayor, people are sick! The old healer can't keep up. Pay a doctor for now, or better, build a clinic.",
+  "storyT_s1_clinic": "The Clinic Opens",
+  "story_s1_clinic_1": "A clinic! Each building serves only so many people. Watch the health bar as the village grows.",
+  "story_s1_clinic_2": "When it gets crowded, raise the clinic a level or build another. Healthy folk work harder.",
+  "storyT_s1_school": "Chalk and Benches",
+  "story_s1_school_1": "Our own school! No more lessons under the olive tree. Children learn in classrooms, not from a button.",
+  "storyT_s1_land": "The East Fields",
+  "story_s1_land_1": "The east fields are ours! More parcels for homes and services. The village is growing past its walls.",
+  "storyT_s1_happy": "Content Neighbours",
+  "story_s1_happy_1": "Listen, Mayor: people are humming in the streets. Content folk stay, and they tell their cousins.",
+  "storyT_s2_classes": "Classes Begin",
+  "story_s2_classes_1": "The school is open and the bell works! Every new family needs desks, so keep an eye on education.",
+  "storyT_s2_land": "Room to Grow",
+  "story_s2_land_1": "New land for Riverbend! Plan it well: homes near schools, parks near homes. It's like a seating chart.",
+  "storyT_s2_waste": "Clean Streets",
+  "story_s2_waste_1": "The waste depot is running. Trucks at dawn, clean streets by breakfast. Even the cats approve.",
+  "storyT_s2_budget": "Lesson: The Budget",
+  "story_s2_budget_1": "A little lesson, Mayor. Every service costs upkeep each second, and rent from homes pays for it first.",
+  "story_s2_budget_2": "Spend more than rent brings in and the rest comes out of your income. Build what people need, not more.",
+  "storyT_s3_land": "Two New Districts",
+  "story_s3_land_1": "Two districts bought! The skyline spreads in every direction. I need a bigger map. And more coffee.",
+  "storyT_s3_parks": "Green Lungs",
+  "story_s3_parks_1": "Three parks! Trees between the towers, benches by the fountains. Even the factory workers smile now.",
+  "storyT_s3_goal": "The City Hums",
+  "story_s3_goal_1": "Satisfaction is high and the trains run on time. Keep it there, Mayor: a happy city is a rich city.",
+  "achName_city10": "Builder",
+  "achDesc_city10": "Finish 10 city buildings or upgrades.",
+  "achName_city60": "Master Builder",
+  "achDesc_city60": "Finish 60 city buildings or upgrades.",
+  "achName_land1": "New Horizons",
+  "achDesc_land1": "Buy your first district.",
+  "achName_land8": "Land Baron",
+  "achDesc_land8": "Buy 8 districts.",
+  "achName_happy80": "Content City",
+  "achDesc_happy80": "Reach 80% satisfaction.",
+  "achName_happy95": "Beloved Mayor",
+  "achDesc_happy95": "Reach 95% satisfaction.",
+  "hubTabStatus": "Status",
+  "hubTabBuildings": "Buildings",
+  "hubTabLand": "Land",
+  "hubTabPolicy": "Policy",
+  "hubTabGoals": "Goals",
+  "hubSatisfaction": "Satisfaction",
+  "hubSatisfactionPct": "Satisfaction {pct}%",
+  "@hubSatisfactionPct": {
+    "placeholders": {
+      "pct": {
+        "type": "int"
+      }
+    }
+  },
+  "hubResidents": "{pop} residents, homes for {cap}",
+  "@hubResidents": {
+    "placeholders": {
+      "pop": {
+        "type": "int"
+      },
+      "cap": {
+        "type": "int"
+      }
+    }
+  },
+  "hubDevelopTitle": "What to develop",
+  "hubShowMe": "Show me",
+  "hubNothingToDo": "Nothing urgent. Your people are doing fine!",
+  "hubNeedsTitle": "Needs",
+  "hubServed": "{served} of {total} served",
+  "@hubServed": {
+    "placeholders": {
+      "served": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "hubNoFreeParcel": "No free parcel. Buy more land first.",
+  "hubBuilt": "Built: {count}",
+  "@hubBuilt": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "hubFreeParcels": "Free parcels: {count}",
+  "@hubFreeParcels": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "bldServes": "Serves {n}",
+  "@bldServes": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "bldUpkeepPerSec": "Upkeep {amount}/s",
+  "@bldUpkeepPerSec": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "bldCapacityLabel": "Capacity",
+  "bldBudgetPerSec": "Budget {amount}/s",
+  "@bldBudgetPerSec": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "buildHereTitle": "Build here",
+  "buildSizeS": "Small plot",
+  "buildSizeL": "Large plot",
+  "buildNoTypes": "Nothing can be built on this plot yet.",
+  "upgradeToLevel": "Upgrade to level {level}",
+  "@upgradeToLevel": {
+    "placeholders": {
+      "level": {
+        "type": "int"
+      }
+    }
+  },
+  "parcelBuilding": "Under construction",
+  "parcelUpgrading": "Upgrading to level {level}",
+  "@parcelUpgrading": {
+    "placeholders": {
+      "level": {
+        "type": "int"
+      }
+    }
+  },
+  "landIntro": "Buy land to get more parcels to build on.",
+  "landParcels": "Parcels: {count}",
+  "@landParcels": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "landBuy": "Buy",
+  "landOwned": "Yours",
+  "budgetTitle": "City budget",
+  "budgetBalance": "Balance {amount}/s",
+  "@budgetBalance": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "budgetDeficitNote": "Upkeep is higher than rent: the rest comes out of your income.",
+  "budgetSurplusNote": "Rent covers all upkeep. The rest goes to your wallet.",
+  "budgetUnderfunded": "Underfunded! Services work at half strength until the budget recovers.",
+  "goalsStepsTitle": "The plan",
+  "goalsFinalTitle": "Final goals",
+  "goalsCurrent": "Now",
+  "toastBuildStarted": "Construction started: {name}",
+  "@toastBuildStarted": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "toastUpgradeStarted": "Upgrading {name} to level {level}",
+  "@toastUpgradeStarted": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "level": {
+        "type": "int"
+      }
+    }
+  },
+  "bannerBuilt": "{name} is ready!",
+  "@bannerBuilt": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "bannerUpgraded": "{name} is now level {level}!",
+  "@bannerUpgraded": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "level": {
+        "type": "int"
+      }
+    }
+  },
+  "bannerDistrict": "The {district} district is yours!",
+  "@bannerDistrict": {
+    "placeholders": {
+      "district": {
+        "type": "String"
+      }
+    }
+  },
+  "bannerUnderfunded": "Budget empty! Services at half strength",
+  "bannerFunded": "Budget recovered. Services are back",
+  "guideTipCity1": "The round face button shows how your people feel. Tap it to see what to build next.",
+  "guideTipCity2": "Buildings work the moment you buy them. Tap an empty parcel to see what each one would change before you pay.",
+  "guideTipCity3": "Each service reaches only so many people. Upgrade it or build another when its bar drops.",
+  "achName_ads10": "Sponsored Mayor",
+  "achDesc_ads10": "Watch 10 free-coin ads.",
+  "bld_shelter_name": "Emergency Shelter",
+  "bld_shelter_desc": "Protects residents and provides relief during natural disasters and emergencies.",
+  "disaster_flood_name": "Flood",
+  "disaster_storm_name": "Storm",
+  "disaster_fire_name": "Fire",
+  "disaster_incident_name": "Incident",
+  "disaster_warning_flood": "Flood Warning: Rising waters detected!",
+  "disaster_warning_storm": "Storm Warning: Severe gale approaching!",
+  "disaster_warning_fire": "Fire Warning: Blaze spreading rapidly!",
+  "disaster_warning_incident": "Incident Warning: Emergency reported!",
+  "disaster_phase_warning": "Warning",
+  "disaster_phase_preparation": "Preparation",
+  "disaster_phase_impact": "Impact",
+  "disaster_phase_incident": "Incident",
+  "disaster_phase_recovery": "Recovery",
+  "disaster_help_ad": "Emergency Help",
+  "barCity": "City",
+  "barShop": "Shop",
+  "barBuild": "Build",
+  "barUpgrades": "Upgrades",
+  "hubTabOverview": "Overview",
+  "hubTabIndicators": "Indicators",
+  "hubTabNeeds": "Needs",
+  "hubSecCity": "City",
+  "hubSecGoals": "Goals",
+  "hubSecCollection": "Collection",
+  "hubSubIndicators": "How happy each part of the city is.",
+  "hubSubNeeds": "What people ask for and which building answers it.",
+  "hubSubChallenges": "Small tasks with gifts. Finish them to grow your streak.",
+  "hubSubCalendar": "Open the game each day for a bigger gift.",
+  "hubSubLandmarks": "Build great monuments for the whole region.",
+  "hubSubRank": "Medals raise your rank and open perks.",
+  "hubSubRegion": "Five cities, their stars and the rewards.",
+  "cityPopCap": "Population: {pop} / {cap}",
+  "@cityPopCap": {
+    "placeholders": {
+      "pop": {
+        "type": "int"
+      },
+      "cap": {
+        "type": "int"
+      }
+    }
+  },
+  "@cityHappiness": {
+    "placeholders": {
+      "val": {
+        "type": "int"
+      }
+    }
+  },
+  "cityNetIncomeSec": "Net Income: {val}/s",
+  "@cityNetIncomeSec": {
+    "placeholders": {
+      "val": {
+        "type": "String"
+      }
+    }
+  },
+  "cityStageProgress": "Stage Progress: {val}%",
+  "@cityStageProgress": {
+    "placeholders": {
+      "val": {
+        "type": "int"
+      }
+    }
+  },
+  "cityDisasterState": "Disaster: {status}",
+  "@cityDisasterState": {
+    "placeholders": {
+      "status": {
+        "type": "String"
+      }
+    }
+  },
+  "cityDisasterCalm": "Normal & Prepared",
+  "cityDisasterActive": "Active: {name} (-{pct}% penalty)",
+  "@cityDisasterActive": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "pct": {
+        "type": "int"
+      }
+    }
+  },
+  "needStatusCovered": "Covered",
+  "needStatusDeficit": "Deficit: {amount}",
+  "@needStatusDeficit": {
+    "placeholders": {
+      "amount": {
+        "type": "int"
+      }
+    }
+  },
+  "needFixedBy": "Covered by: {name}",
+  "@needFixedBy": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "needActionBuild": "Build",
+  "needActionUpgrade": "Upgrade",
+  "boostMaxed": "Income boost maxed (30m)!",
+  "autoCollect": "Auto-collect",
+  "autoCollectActive": "Active",
+  "autoCollectInactive": "Inactive",
+  "autoCollectAlwaysManual": "Always manual",
+  "autoCollectActivate": "Activate auto-collect",
+  "autoCollectNeedsManager": "Assign a manager first",
+  "shopTitle": "Shop",
+  "shopTabShop": "Shop",
+  "shopDailyGift": "Daily Gift",
+  "shopDailyStreak": "Day streak: {n}",
+  "@shopDailyStreak": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "shopDailyClaim": "Claim Gift",
+  "shopDailyClaimed": "Claimed",
+  "shopDailyComeBack": "Come back tomorrow",
+  "shopDailyForgive": "Miss one day and your streak stays",
+  "shopWheelTitle": "Lucky Wheel",
+  "shopWheelSpin": "Spin Wheel",
+  "shopWheelPrizeWon": "You won: {prize}",
+  "@shopWheelPrizeWon": {
+    "placeholders": {
+      "prize": {
+        "type": "String"
+      }
+    }
+  },
+  "shopSectionFree": "Free & Ad Offers",
+  "shopSectionGems": "Gems Market",
+  "shopAdGems": "+2 Gems",
+  "shopAdCoins": "10m Income",
+  "shopCoinsTier1": "3m Income",
+  "shopCoinsTier2": "9m Income",
+  "shopCoinsTier3": "24m Income",
+  "offline4x": "4x with Gems",
+  "shopRemainingDaily": "Left today: {n}",
+  "@shopRemainingDaily": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "shopCooldown": "Cooldown: {time}",
+  "@shopCooldown": {
+    "placeholders": {
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "shopNotEnoughGems": "Not enough gems",
+  "shopGems": "Gems",
+  "mgrIncomeBoost": "Building income +{pct}%",
+  "@mgrIncomeBoost": {
+    "placeholders": {
+      "pct": {
+        "type": "int"
+      }
+    }
+  },
+  "assignManager": "Assign Manager",
+  "changeManager": "Change",
+  "unassignManager": "Unassign",
+  "managerAssignedHere": "Assigned here",
+  "managerAssignedTo": "Assigned to {building}",
+  "@managerAssignedTo": {
+    "placeholders": {
+      "building": {
+        "type": "String"
+      }
+    }
+  },
+  "managerFree": "Free",
+  "managerPickerTitle": "Select Manager",
+  "swapManager": "Swap",
+  "noManagerAssigned": "No manager",
+  "managerAssignedToast": "Manager assigned successfully",
+  "managerUnassignedToast": "Manager unassigned",
+  "buildFreeUpgradeTitle": "Free Upgrade for All",
+  "buildFreeUpgradeSubtitle": "Watch 3 ads to upgrade all buildings by 1 level",
+  "buildFreeUpgradeWatch": "Watch Ad ({cur}/3)",
+  "buildFreeUpgradeMaxCap": "All buildings at max level",
+  "buildDialogTitle": "Build & Upgrades",
+  "buildTabBuildings": "Buildings",
+  "buildTabParcels": "Empty Parcels",
+  "buildUpgradeBtn": "Upgrade",
+  "buildMaxLevel": "Max Level",
+  "buildEmptyParcelReady": "Empty plot - Ready to build",
+  "buildParcelLocked": "Locked - Requires higher level",
+  "buildZoneHousing": "Residential Zone",
+  "buildZoneCare": "Care Zone",
+  "buildZoneUtility": "Utility Zone",
+  "buildNoEmptyParcels": "No empty parcels right now",
+  "bld_shop_name": "Shop",
+  "bld_shop_desc": "Sells to the neighbours: likes houses and parks next door, hates a rival shop.",
+  "bld_workshop_name": "Workshop",
+  "bld_workshop_desc": "Big income, but noise and smoke trouble houses next door. Loves shops and other workshops.",
+  "need_trade": "Income",
+  "zone_commerce": "Commerce",
+  "placeCancel": "Cancel",
+  "placePickLot": "Pick a lot: the number is the effect on its neighbours",
+  "placeBuildHere": "Build here · {cost}",
+  "placeMoveHere": "Move here · {cost}",
+  "placeNoLot": "No free lot for this building",
+  "placeReserve": "Keep room for the buildings your goals need first",
+  "placeMove": "Move",
+  "placeMoveHint": "Pick the new lot for this building",
+  "palTitle": "What do you build?",
+  "palLocked": "Locked",
+  "palFree": "{n} free",
+  "@placeBuildHere": {
+    "placeholders": {
+      "cost": {
+        "type": "String"
+      }
+    }
+  },
+  "@placeMoveHere": {
+    "placeholders": {
+      "cost": {
+        "type": "String"
+      }
+    }
+  },
+  "@palFree": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "faceTooltip": "City mood",
+  "barCouncil": "Council",
+  "goalDoneTitle": "Goal complete!",
+  "goalDoubleAd": "Double it",
+  "goalDoubleHint": "Watch a short ad to get twice the reward",
+  "req_night_market_text": "The shop owner wants to stay open at night.",
+  "req_night_market_a": "Open late",
+  "req_night_market_b": "Keep the peace",
+  "req_bakery_queue_text": "A long queue stands in front of the bakery.",
+  "req_bakery_queue_a": "Hand out free rolls",
+  "req_bakery_queue_b": "Let them wait",
+  "req_park_bench_text": "Neighbours ask for more benches in the park.",
+  "req_park_bench_a": "Buy benches",
+  "req_park_bench_b": "Save the coins",
+  "req_school_trip_text": "The school plans a trip to the fields.",
+  "req_school_trip_a": "Pay for the bus",
+  "req_school_trip_b": "Stay in class",
+  "req_school_trip_thanks_text": "The children thank you with a song.",
+  "req_school_trip_thanks_a": "Clap along",
+  "req_school_trip_thanks_b": "Wave from the window",
+  "req_clinic_night_text": "The clinic needs a night nurse.",
+  "req_clinic_night_a": "Hire one",
+  "req_clinic_night_b": "Share the shifts",
+  "req_garbage_smell_text": "A smell drifts over the street.",
+  "req_garbage_smell_a": "Clean it today",
+  "req_garbage_smell_b": "Open the windows",
+  "req_market_day_text": "Farmers want a market day on the square.",
+  "req_market_day_a": "Allow it",
+  "req_market_day_b": "Decline politely",
+  "req_lost_cat_text": "A child lost a cat near the houses.",
+  "req_lost_cat_a": "Help search",
+  "req_lost_cat_b": "Post a notice",
+  "req_power_flicker_text": "The lights flicker in the evening.",
+  "req_power_flicker_a": "Fix the line",
+  "req_power_flicker_b": "Use candles tonight",
+  "req_water_leak_text": "A pipe leaks under the road.",
+  "req_water_leak_a": "Dig now",
+  "req_water_leak_b": "Patch it later",
+  "req_new_neighbour_text": "A family wants to move in next door.",
+  "req_new_neighbour_a": "Welcome them",
+  "req_new_neighbour_b": "Ask for a deposit",
+  "req_street_music_text": "A musician plays on the corner.",
+  "req_street_music_a": "Let him play",
+  "req_street_music_b": "Ask him to move on",
+  "req_tool_shed_text": "The workshop offers to build a tool shed.",
+  "req_tool_shed_a": "Accept",
+  "req_tool_shed_b": "Keep the yard open",
+  "req_festival_lights_text": "The village wants lanterns for the harvest night.",
+  "req_festival_lights_a": "Buy lanterns",
+  "req_festival_lights_b": "Use old ones",
+  "req_festival_crowd_text": "A crowd gathers under the lanterns.",
+  "req_festival_crowd_a": "Sell snacks",
+  "req_festival_crowd_b": "Enjoy the night",
+  "req_shelter_drill_text": "The shelter asks for a safety drill.",
+  "req_shelter_drill_a": "Run the drill",
+  "req_shelter_drill_b": "Post a guide",
+  "req_crow_fields_text": "Crows are eating the seeds in the east fields.",
+  "req_crow_fields_a": "Build a scarecrow",
+  "req_crow_fields_b": "Share the loss",
+  "req_too_noisy_text": "Neighbours say the workshop is noisy.",
+  "req_too_noisy_a": "Add a wall",
+  "req_too_noisy_b": "Shorter hours",
+  "req_dry_well_text": "The old well runs low this week.",
+  "req_dry_well_a": "Dig deeper",
+  "req_dry_well_b": "Ration the water",
+  "req_bridge_toll_text": "A trader proposes a small toll at the bridge.",
+  "req_bridge_toll_a": "Agree",
+  "req_bridge_toll_b": "Keep it free",
+  "req_garden_club_text": "A garden club wants a flower bed.",
+  "req_garden_club_a": "Plant flowers",
+  "req_garden_club_b": "Plant vegetables",
+  "req_stray_dogs_text": "Stray dogs follow the children home.",
+  "req_stray_dogs_a": "Build a shelter",
+  "req_stray_dogs_b": "Feed them",
+  "req_old_clock_text": "The old clock tower has stopped.",
+  "req_old_clock_a": "Repair it",
+  "req_old_clock_b": "Leave it",
+  "req_rainy_roofs_text": "Rain is coming and roofs need patching.",
+  "req_rainy_roofs_a": "Patch the roofs",
+  "req_rainy_roofs_b": "Hand out buckets",
+  "req_trade_fair_text": "Neighbouring villages invite you to a trade fair.",
+  "req_trade_fair_a": "Go and trade",
+  "req_trade_fair_b": "Send a gift basket",
+  "req_library_corner_text": "The school asks for a reading corner.",
+  "req_library_corner_a": "Fund it",
+  "req_library_corner_b": "Collect old books",
+  "req_fire_safety_text": "Someone left a fire pit burning at night.",
+  "req_fire_safety_a": "Hold a safety talk",
+  "req_fire_safety_b": "Post a warning sign",
+  "req_c2_power_lines_text": "Old power lines buzz over School Street.",
+  "req_c2_power_lines_a": "Bury the cables",
+  "req_c2_power_lines_b": "Patch them for now",
+  "req_c2_spare_generator_text": "The power plant can lend a spare generator for a day.",
+  "req_c2_spare_generator_a": "Power the shops",
+  "req_c2_spare_generator_b": "Light the homes",
+  "req_c2_storm_shutters_text": "Dark clouds roll in. Shutters are on sale.",
+  "req_c2_storm_shutters_a": "Shutters for all",
+  "req_c2_storm_shutters_b": "Save the coins",
+  "req_c2_night_crew_text": "The lights flickered all evening.",
+  "req_c2_night_crew_a": "Pay a night crew",
+  "req_c2_night_crew_b": "Hand out candles",
+  "req_c2_reading_hour_text": "The library wants a children's reading hour.",
+  "req_c2_reading_hour_a": "Start reading hour",
+  "req_c2_reading_hour_b": "Sell old books",
+  "req_c2_bank_line_text": "A long line winds out of the bank.",
+  "req_c2_bank_line_a": "Open a second desk",
+  "req_c2_bank_line_b": "Serve tea outside",
+  "req_c2_school_bus_text": "Some pupils walk a long way to school.",
+  "req_c2_school_bus_a": "Start a school bus",
+  "req_c2_school_bus_b": "Let them walk",
+  "req_c2_quiet_ward_text": "The hospital wants a quiet new ward.",
+  "req_c2_quiet_ward_a": "Build the ward",
+  "req_c2_quiet_ward_b": "Rent out the room",
+  "req_c2_flu_week_text": "Flu season is near. The clinic asks for help.",
+  "req_c2_flu_week_a": "Fund vaccine week",
+  "req_c2_flu_week_b": "Skip it this year",
+  "req_c2_police_scooter_text": "The police ask for a scooter to patrol the market.",
+  "req_c2_police_scooter_a": "Buy a scooter",
+  "req_c2_police_scooter_b": "Keep the old bikes",
+  "req_c2_two_squares_text": "Two districts want the new fountain.",
+  "req_c2_two_squares_a": "Square in the east",
+  "req_c2_two_squares_b": "Shop lane in the west",
+  "req_c2_clogged_gutters_text": "Rain is coming and the gutters are clogged.",
+  "req_c2_clogged_gutters_a": "Hire a crew",
+  "req_c2_clogged_gutters_b": "Neighbours clean up",
+  "req_c2_water_tower_text": "The water tower needs fresh paint.",
+  "req_c2_water_tower_a": "Paint it bright",
+  "req_c2_water_tower_b": "Leave it rusty",
+  "req_c2_storm_closing_text": "A storm is coming. Shops ask to close early.",
+  "req_c2_storm_closing_a": "Stay open late",
+  "req_c2_storm_closing_b": "Close and secure",
+  "req_c2_siren_order_text": "The workshop offers to build storm sirens.",
+  "req_c2_siren_order_a": "Order the sirens",
+  "req_c2_siren_order_b": "Keep the coins",
+  "req_c2_park_lanterns_text": "Parents want lanterns for evening walks.",
+  "req_c2_park_lanterns_a": "Hang lanterns",
+  "req_c2_park_lanterns_b": "Allow night stalls",
+  "req_c2_school_leak_text": "The school roof leaks after every rain.",
+  "req_c2_school_leak_a": "Fix the roof",
+  "req_c2_school_leak_b": "Teach in the library",
+  "req_c2_sorting_bins_text": "The waste depot suggests sorting bins.",
+  "req_c2_sorting_bins_a": "Buy sorting bins",
+  "req_c2_sorting_bins_b": "Sell the scrap",
+  "req_c2_harvest_stage_text": "The town wants a harvest stage in the square.",
+  "req_c2_harvest_stage_a": "Build the stage",
+  "req_c2_harvest_stage_b": "Just a picnic",
+  "req_c2_storm_watch_text": "Volunteers want to practise a storm watch.",
+  "req_c2_storm_watch_a": "Run the drill",
+  "req_c2_storm_watch_b": "Post a notice",
+  "req_c3_filter_chimney_text": "Smoke drifts from the factory chimney.",
+  "req_c3_filter_chimney_a": "Fit new filters",
+  "req_c3_filter_chimney_b": "Run extra shifts",
+  "req_c3_night_match_text": "Fans fill the stadium for a night match.",
+  "req_c3_night_match_a": "Sell more tickets",
+  "req_c3_night_match_b": "Free seats for kids",
+  "req_c3_weekend_sale_text": "The mall plans a big weekend sale.",
+  "req_c3_weekend_sale_a": "Join the sale",
+  "req_c3_weekend_sale_b": "Keep prices up",
+  "req_c3_tour_group_text": "A big tour group needs rooms at the hotel.",
+  "req_c3_tour_group_a": "Open every room",
+  "req_c3_tour_group_b": "Keep nights calm",
+  "req_c3_tower_lift_text": "The tower lift stops at noon.",
+  "req_c3_tower_lift_a": "Call the repair crew",
+  "req_c3_tower_lift_b": "Use the stairs",
+  "req_c3_new_lab_text": "The university asks for a new lab.",
+  "req_c3_new_lab_a": "Fund the lab",
+  "req_c3_new_lab_b": "Not this year",
+  "req_c3_student_beds_text": "Students need beds close to the campus.",
+  "req_c3_student_beds_a": "Convert old houses",
+  "req_c3_student_beds_b": "Let them commute",
+  "req_c3_campus_fair_text": "Students plan a street fair near campus.",
+  "req_c3_campus_fair_a": "Close the avenue",
+  "req_c3_campus_fair_b": "Sell stall spots",
+  "req_c3_hydrants_text": "Firefighters find rusty hydrants in the old streets.",
+  "req_c3_hydrants_a": "Replace hydrants",
+  "req_c3_hydrants_b": "Check them later",
+  "req_c3_school_drill_text": "The school wants a fire drill with a real truck.",
+  "req_c3_school_drill_a": "Invite the truck",
+  "req_c3_school_drill_b": "Drill with whistles",
+  "req_c3_old_wiring_text": "Old wiring crackles in the oldest street.",
+  "req_c3_old_wiring_a": "Rewire the street",
+  "req_c3_old_wiring_b": "Post a warning",
+  "req_c3_dry_lawn_text": "The park grass is dry as straw.",
+  "req_c3_dry_lawn_a": "Water the lawns",
+  "req_c3_dry_lawn_b": "Mow and sell hay",
+  "req_c3_grill_spots_text": "Families want to grill in the park.",
+  "req_c3_grill_spots_a": "Allow grill spots",
+  "req_c3_grill_spots_b": "No open flames",
+  "req_c3_brass_band_text": "The police band wants to march down the avenue.",
+  "req_c3_brass_band_a": "Close the avenue",
+  "req_c3_brass_band_b": "Play in the square",
+  "req_c3_rush_hour_text": "Rush hour jams the avenue every evening.",
+  "req_c3_rush_hour_a": "Add traffic lights",
+  "req_c3_rush_hour_b": "Hire a traffic guard",
+  "req_c3_peak_power_text": "City power use hits a new peak.",
+  "req_c3_peak_power_a": "Dim the street lights",
+  "req_c3_peak_power_b": "Buy extra power",
+  "req_c3_water_pumps_text": "Water pressure drops on the top floors.",
+  "req_c3_water_pumps_a": "Install pumps",
+  "req_c3_water_pumps_b": "Ration at night",
+  "req_c3_shelter_shelves_text": "The shelter runs low on blankets and lamps.",
+  "req_c3_shelter_shelves_a": "Fill the shelves",
+  "req_c3_shelter_shelves_b": "Ask for donations",
+  "req_c3_roof_gardens_text": "Residents dream of gardens on the roofs.",
+  "req_c3_roof_gardens_a": "Fund roof gardens",
+  "req_c3_roof_gardens_b": "Rent roofs to shops",
+  "req_c3_extra_truck_text": "The fire chief wants one more truck before the dry season.",
+  "req_c3_extra_truck_a": "Buy the truck",
+  "req_c3_extra_truck_b": "Wait a season",
+  "req_c3_old_quarter_text": "The old quarter and the new towers both want money.",
+  "req_c3_old_quarter_a": "Restore old quarter",
+  "req_c3_old_quarter_b": "Expand the towers",
+  "reqTitle": "A neighbour asks",
+  "reqEffectCoins": "+{n} coins",
+  "@reqEffectCoins": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      }
+    }
+  },
+  "reqEffectGems": "+{n} gems",
+  "@reqEffectGems": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      }
+    }
+  },
+  "reqEffectMood": "Mood +{n}",
+  "@reqEffectMood": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      }
+    }
+  },
+  "reqEffectBoost": "Income {pct} for {min} min",
+  "@reqEffectBoost": {
+    "placeholders": {
+      "pct": {
+        "type": "String"
+      },
+      "min": {
+        "type": "String"
+      }
+    }
+  },
+  "reqCostCoins": "Costs {n} coins",
+  "@reqCostCoins": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      }
+    }
+  },
+  "reqMarker": "A neighbour wants to talk",
+  "levelGateNeeds": "Build {n} more in the village",
+  "@levelGateNeeds": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "incident_fire": "Fire",
+  "incident_leak": "Water leak",
+  "incident_blackout": "Blackout",
+  "incident_sickness": "Sick residents",
+  "crew_general": "Crew",
+  "crew_fire": "Fire crew",
+  "crew_repair": "Repair crew",
+  "crew_medical": "Medical crew",
+  "emgIncident": "{kind}: send a crew",
+  "@emgIncident": {
+    "placeholders": {
+      "kind": {
+        "type": "String"
+      }
+    }
+  },
+  "emgCrewsBusy": "All crews are busy",
+  "emgSendCrew": "Send a crew",
+  "emgIncidentLost": "{kind} not stopped: -{coins}",
+  "@emgIncidentLost": {
+    "placeholders": {
+      "kind": {
+        "type": "String"
+      },
+      "coins": {
+        "type": "String"
+      }
+    }
+  },
+  "emgIncidentSaved": "{kind} handled: +{coins}",
+  "@emgIncidentSaved": {
+    "placeholders": {
+      "kind": {
+        "type": "String"
+      },
+      "coins": {
+        "type": "String"
+      }
+    }
+  },
+  "finaleWave": "Wave {n} of {total}",
+  "@finaleWave": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      },
+      "total": {
+        "type": "String"
+      }
+    }
+  },
+  "finalePrep": "Prepare: pick {n} of 4 ({picked}/{n})",
+  "@finalePrep": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      },
+      "picked": {
+        "type": "String"
+      }
+    }
+  },
+  "finalePickParcel": "Tap a building",
+  "finaleOptBarrier": "Barriers",
+  "finaleOptGenerator": "Backup power",
+  "finaleOptCrew": "Crew",
+  "finaleOptShelter": "Shelter",
+  "finaleDescBarrier": "A building and its neighbours: hits there do only light damage.",
+  "finaleDescGenerator": "One building is safe: nothing can hit it.",
+  "finaleDescCrew": "One more crew for the waves.",
+  "finaleDescShelter": "Residents are safe: half the mood loss, faster repairs.",
+  "finaleDescDefault": "Pick 2 preparations, then press Ready.",
+  "finaleReady": "Ready",
+  "finaleResultTitle": "The storm is over",
+  "finaleResultSaved": "{saved} of {total} hits stopped",
+  "@finaleResultSaved": {
+    "placeholders": {
+      "saved": {
+        "type": "String"
+      },
+      "total": {
+        "type": "String"
+      }
+    }
+  },
+  "finaleResultReward": "Reward: {coins}",
+  "@finaleResultReward": {
+    "placeholders": {
+      "coins": {
+        "type": "String"
+      }
+    }
+  },
+  "finaleResultOk": "Continue",
+  "finaleStars": "{n} stars",
+  "@finaleStars": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      }
+    }
+  },
+  "councilBranch_economy": "Economy",
+  "councilBranch_building": "Building",
+  "councilBranch_services": "Services",
+  "councilBranch_crisis": "Crisis",
+  "councilBranch_people": "People",
+  "councilBranch_legacy": "Legacy",
+  "councilNode_eco_income_1_name": "Market Days",
+  "councilNode_eco_income_1_desc": "Income +{v}% per level.",
+  "@councilNode_eco_income_1_desc": {
+    "placeholders": {
+      "v": {
+        "type": "String"
+      }
+    }
+  },
+  "councilNode_eco_income_2_name": "Trade Fair",
+  "councilNode_eco_income_2_desc": "Income +{v}% per level.",
+  "@councilNode_eco_income_2_desc": {
+    "placeholders": {
+      "v": {
+        "type": "String"
+      }
+    }
+  },
+  "councilNode_eco_income_3_name": "Golden Ledger",
+  "councilNode_eco_income_3_desc": "Income +{v}% per level.",
+  "@councilNode_eco_income_3_desc": {
+    "placeholders": {
+      "v": {
+        "type": "String"
+      }
+    }
+  },
+  "councilNode_eco_offline_name": "Night Shift",
+  "councilNode_eco_offline_desc": "Offline earnings last {v} more hours per level.",
+  "@councilNode_eco_offline_desc": {
+    "placeholders": {
+      "v": {
+        "type": "String"
+      }
+    }
+  },
+  "councilNode_eco_collect_name": "Tip Jar",
+  "councilNode_eco_collect_desc": "Every bubble you collect pays +{v}% per level.",
+  "@councilNode_eco_collect_desc": {
+    "placeholders": {
+      "v": {
+        "type": "String"
+      }
+    }
+  },
+  "councilNode_eco_start_name": "Seed Money",
+  "councilNode_eco_start_desc": "Each new city starts with +{v}% coins per level.",
+  "@councilNode_eco_start_desc": {
+    "placeholders": {
+      "v": {
+        "type": "String"
+      }
+    }
+  },
+  "councilNode_bld_discount_1_name": "Bulk Bricks",
+  "councilNode_bld_discount_1_desc": "New buildings cost {v}% less per level.",
+  "@councilNode_bld_discount_1_desc": {
+    "placeholders": {
+      "v": {
+        "type": "String"
+      }
+    }
+  },
+  "councilNode_bld_discount_2_name": "Friendly Builders",
+  "councilNode_bld_discount_2_desc": "New buildings cost {v}% less per level.",
+  "@councilNode_bld_discount_2_desc": {
+    "placeholders": {
+      "v": {
+        "type": "String"
+      }
+    }
+  },
+  "councilNode_bld_adjacency_1_name": "Good Neighbours",
+  "councilNode_bld_adjacency_1_desc": "Good neighbours help {v}% more per level.",
+  "@councilNode_bld_adjacency_1_desc": {
+    "placeholders": {
+      "v": {
+        "type": "String"
+      }
+    }
+  },
+  "councilNode_bld_adjacency_2_name": "Garden Streets",
+  "councilNode_bld_adjacency_2_desc": "Good neighbours help {v}% more per level.",
+  "@councilNode_bld_adjacency_2_desc": {
+    "placeholders": {
+      "v": {
+        "type": "String"
+      }
+    }
+  },
+  "councilNode_bld_upgrade_name": "Renovation Loans",
+  "councilNode_bld_upgrade_desc": "Upgrades cost {v}% less per level.",
+  "@councilNode_bld_upgrade_desc": {
+    "placeholders": {
+      "v": {
+        "type": "String"
+      }
+    }
+  },
+  "councilNode_bld_relocate_name": "Moving Day",
+  "councilNode_bld_relocate_desc": "{v} free building move per day, per level.",
+  "@councilNode_bld_relocate_desc": {
+    "placeholders": {
+      "v": {
+        "type": "String"
+      }
+    }
+  },
+  "councilNode_svc_range_1_name": "Longer Pipes",
+  "councilNode_svc_range_1_desc": "Every service covers {v}% more per level.",
+  "@councilNode_svc_range_1_desc": {
+    "placeholders": {
+      "v": {
+        "type": "String"
+      }
+    }
+  },
+  "councilNode_svc_range_2_name": "Wide Network",
+  "councilNode_svc_range_2_desc": "Every service covers {v}% more per level.",
+  "@councilNode_svc_range_2_desc": {
+    "placeholders": {
+      "v": {
+        "type": "String"
+      }
+    }
+  },
+  "councilNode_svc_upkeep_name": "Thrifty Upkeep",
+  "councilNode_svc_upkeep_desc": "Service upkeep costs {v}% less per level.",
+  "@councilNode_svc_upkeep_desc": {
+    "placeholders": {
+      "v": {
+        "type": "String"
+      }
+    }
+  },
+  "councilNode_svc_transport_name": "Express Lanes",
+  "councilNode_svc_transport_desc": "Traffic jams ease by {v}% per level.",
+  "@councilNode_svc_transport_desc": {
+    "placeholders": {
+      "v": {
+        "type": "String"
+      }
+    }
+  },
+  "councilNode_svc_districts_name": "District Offices",
+  "councilNode_svc_districts_desc": "{v} more district manager seat per level.",
+  "@councilNode_svc_districts_desc": {
+    "placeholders": {
+      "v": {
+        "type": "String"
+      }
+    }
+  },
+  "councilNode_svc_managers_name": "Seasoned Managers",
+  "councilNode_svc_managers_desc": "Managers give {v}% more per level.",
+  "@councilNode_svc_managers_desc": {
+    "placeholders": {
+      "v": {
+        "type": "String"
+      }
+    }
+  },
+  "councilNode_cr_warning_name": "Early Sirens",
+  "councilNode_cr_warning_desc": "Disaster warnings last {v} s longer per level.",
+  "@councilNode_cr_warning_desc": {
+    "placeholders": {
+      "v": {
+        "type": "String"
+      }
+    }
+  },
+  "councilNode_cr_damage_1_name": "Storm Shutters",
+  "councilNode_cr_damage_1_desc": "Disasters do {v}% less damage per level.",
+  "@councilNode_cr_damage_1_desc": {
+    "placeholders": {
+      "v": {
+        "type": "String"
+      }
+    }
+  },
+  "councilNode_cr_damage_2_name": "Reinforced Roofs",
+  "councilNode_cr_damage_2_desc": "Disasters do {v}% less damage per level.",
+  "@councilNode_cr_damage_2_desc": {
+    "placeholders": {
+      "v": {
+        "type": "String"
+      }
+    }
+  },
+  "councilNode_cr_crews_name": "Quick Crews",
+  "councilNode_cr_crews_desc": "Crews drive and work {v}% faster per level.",
+  "@councilNode_cr_crews_desc": {
+    "placeholders": {
+      "v": {
+        "type": "String"
+      }
+    }
+  },
+  "councilNode_cr_free_fix_name": "Rapid Response",
+  "councilNode_cr_free_fix_desc": "{v} incident is put out instantly each day, per level.",
+  "@councilNode_cr_free_fix_desc": {
+    "placeholders": {
+      "v": {
+        "type": "String"
+      }
+    }
+  },
+  "councilNode_cr_recovery_name": "Quick Recovery",
+  "councilNode_cr_recovery_desc": "Damaged buildings recover {v}% faster per level.",
+  "@councilNode_cr_recovery_desc": {
+    "placeholders": {
+      "v": {
+        "type": "String"
+      }
+    }
+  },
+  "councilNode_ppl_requests_name": "Open Door",
+  "councilNode_ppl_requests_desc": "Thank-you gifts from neighbours are {v}% bigger per level.",
+  "@councilNode_ppl_requests_desc": {
+    "placeholders": {
+      "v": {
+        "type": "String"
+      }
+    }
+  },
+  "councilNode_ppl_patience_name": "Open Ears",
+  "councilNode_ppl_patience_desc": "Neighbours come by {v}% sooner per level.",
+  "@councilNode_ppl_patience_desc": {
+    "placeholders": {
+      "v": {
+        "type": "String"
+      }
+    }
+  },
+  "councilNode_ppl_satisfaction_name": "Festival Spirit",
+  "councilNode_ppl_satisfaction_desc": "Happiness +{v}% per level.",
+  "@councilNode_ppl_satisfaction_desc": {
+    "placeholders": {
+      "v": {
+        "type": "String"
+      }
+    }
+  },
+  "councilNode_ppl_decor_name": "Flower Boxes",
+  "councilNode_ppl_decor_desc": "{v} more decor spots per level.",
+  "@councilNode_ppl_decor_desc": {
+    "placeholders": {
+      "v": {
+        "type": "String"
+      }
+    }
+  },
+  "councilNode_ppl_region_name": "Sister Cities",
+  "councilNode_ppl_region_desc": "The region income bonus is {v}% bigger per level.",
+  "@councilNode_ppl_region_desc": {
+    "placeholders": {
+      "v": {
+        "type": "String"
+      }
+    }
+  },
+  "councilNode_ppl_challenge_name": "Daily Cheer",
+  "councilNode_ppl_challenge_desc": "Challenge rewards +{v}% per level.",
+  "@councilNode_ppl_challenge_desc": {
+    "placeholders": {
+      "v": {
+        "type": "String"
+      }
+    }
+  },
+  "councilNode_leg_stars_name": "Town Chronicle",
+  "councilNode_leg_stars_desc": "Stars of a finished term +{v}% per level.",
+  "@councilNode_leg_stars_desc": {
+    "placeholders": {
+      "v": {
+        "type": "String"
+      }
+    }
+  },
+  "councilNode_leg_charter_name": "Founding Charter",
+  "councilNode_leg_charter_desc": "{v} more charter slot per level.",
+  "@councilNode_leg_charter_desc": {
+    "placeholders": {
+      "v": {
+        "type": "String"
+      }
+    }
+  },
+  "councilNode_leg_landmark_name": "Master Mason",
+  "councilNode_leg_landmark_desc": "Landmarks cost {v}% less per level.",
+  "@councilNode_leg_landmark_desc": {
+    "placeholders": {
+      "v": {
+        "type": "String"
+      }
+    }
+  },
+  "councilTitle": "City Council",
+  "councilStarsAvailable": "{n} stars to spend",
+  "@councilStarsAvailable": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "councilStarsHint": "Earn stars by finishing cities and their goals.",
+  "councilLevel": "Level {n} of {max}",
+  "@councilLevel": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      },
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "councilBuy": "Buy",
+  "councilMaxed": "Maxed",
+  "councilGift": "Gift from your old upgrades",
+  "councilLockedPrereq": "Needs {name} level {n}",
+  "@councilLockedPrereq": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "councilLockedTerm": "Needs {n} finished terms",
+  "@councilLockedTerm": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "councilLockedLater": "Opens in a later update",
+  "councilNeedStars": "Needs {n} more stars",
+  "@councilNeedStars": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "councilBoughtToast": "{name} is now level {n}",
+  "@councilBoughtToast": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "councilRespec": "Refund my stars",
+  "councilRespecAsk": "Refund {n} stars and reset your purchases? Free levels from your old save stay.",
+  "@councilRespecAsk": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "councilRespecYes": "Refund",
+  "councilRespecNo": "Keep",
+  "councilRespecDone": "{n} stars refunded",
+  "@councilRespecDone": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "councilNothingToRefund": "Nothing to refund yet",
+  "hubTabRegion": "Region",
+  "regionTitle": "The Region",
+  "regionStarsTotal": "{n} of {max} stars",
+  "@regionStarsTotal": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      },
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "regionIncomeBonus": "+{pct}% income in every city",
+  "@regionIncomeBonus": {
+    "placeholders": {
+      "pct": {
+        "type": "String"
+      }
+    }
+  },
+  "regionCity_village_name": "Village",
+  "regionCity_town_name": "Town",
+  "regionCity_city_name": "City",
+  "regionCity_harbor_name": "Harbour",
+  "regionCity_green_city_name": "Green Valley",
+  "regionMastery_village_finale_3": "Get 3 stars in the flood",
+  "regionMastery_town_finale_3": "Get 3 stars in the storm",
+  "regionMastery_city_no_factory_beside_home": "No factory next to a home",
+  "regionMastery_harbor_contracts_on_time": "Deliver every contract on time",
+  "regionMastery_green_city_carbon_neutral": "End with a clean carbon balance",
+  "regionStarFinish": "Finish the city",
+  "regionStarGoals": "Reach every city goal",
+  "regionStarMastery": "Mastery",
+  "regionUnlockNeeds": "Needs {n} more stars",
+  "@regionUnlockNeeds": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "regionNeedsPrev": "Finish the city before it first",
+  "regionComingSoon": "Coming soon",
+  "regionHere": "You are here",
+  "regionFinished": "Finished",
+  "regionLocked": "Locked",
+  "regionMilestonesTitle": "Region rewards",
+  "regionMilestoneStars": "{n} stars",
+  "@regionMilestoneStars": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "regionMilestoneGems": "+{n} gems",
+  "@regionMilestoneGems": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "regionClaim": "Claim",
+  "regionClaimed": "Claimed",
+  "regionClaimToast": "+{n} gems",
+  "@regionClaimToast": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "regionStarsToast": "New city stars: +{n}",
+  "@regionStarsToast": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "decor_tree_pack_name": "Tree pack",
+  "decor_fountain_name": "Fountain",
+  "decor_flag_pack_name": "Flag pack",
+  "decor_garden_arch_name": "Garden arch",
+  "decor_golden_statue_name": "Golden statue",
+  "cityDisasterSurvived": "{state} ({n} survived)",
+  "@cityDisasterSurvived": {
+    "placeholders": {
+      "state": {
+        "type": "String"
+      },
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "councilRowSemantics": "Council upgrade {name}, level {n} of {max}",
+  "@councilRowSemantics": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "n": {
+        "type": "int"
+      },
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "autoCollectActivateShort": "Unlock",
+  "offlineGateText": "No internet connection. Connect to play your city.",
+  "offlineGateRetry": "Retry",
+  "hubTabChallenges": "Challenges",
+  "hubTabLandmarks": "Landmarks",
+  "challengeTitle": "Daily challenges",
+  "challengeStreak": "Streak: {n} days",
+  "@challengeStreak": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "challengeStreakHint": "Finish all three each day. Bonus at 3 and 7 days in a row.",
+  "challengeClaim": "Claim",
+  "challengeClaimed": "Claimed",
+  "challengeDoubleAd": "Double: {reward}",
+  "@challengeDoubleAd": {
+    "placeholders": {
+      "reward": {
+        "type": "String"
+      }
+    }
+  },
+  "challengeRewardGems": "{n} gems",
+  "@challengeRewardGems": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "challengeRewardCoinHours": "{n} h of income",
+  "@challengeRewardCoinHours": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "challengeRewardDecor": "Decor: {name}",
+  "@challengeRewardDecor": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "challengeStreakBonus": "Streak bonus: {reward}",
+  "@challengeStreakBonus": {
+    "placeholders": {
+      "reward": {
+        "type": "String"
+      }
+    }
+  },
+  "challengeProgress": "{a} / {b}",
+  "@challengeProgress": {
+    "placeholders": {
+      "a": {
+        "type": "String"
+      },
+      "b": {
+        "type": "String"
+      }
+    }
+  },
+  "challengeChip": "Daily: {text}",
+  "@challengeChip": {
+    "placeholders": {
+      "text": {
+        "type": "String"
+      }
+    }
+  },
+  "challengeNone": "New challenges arrive tomorrow.",
+  "challengeDaily_collect_bubbles": "Collect {n} bubbles",
+  "@challengeDaily_collect_bubbles": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "challengeDaily_play_minutes": "Play for {n} minutes",
+  "@challengeDaily_play_minutes": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "challengeDaily_finish_quests": "Finish {n} goals",
+  "@challengeDaily_finish_quests": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "challengeDaily_upgrade_buildings": "Upgrade buildings {n} times",
+  "@challengeDaily_upgrade_buildings": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "challengeDaily_place_buildings": "Build {n} new buildings",
+  "@challengeDaily_place_buildings": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "challengeDaily_good_adjacency": "Place {n} buildings next to good neighbours",
+  "@challengeDaily_good_adjacency": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "challengeDaily_move_buildings": "Move {n} buildings to a better spot",
+  "@challengeDaily_move_buildings": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "challengeDaily_answer_requests": "Answer {n} citizen requests",
+  "@challengeDaily_answer_requests": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "challengeDaily_reach_satisfaction": "Reach {n} satisfaction",
+  "@challengeDaily_reach_satisfaction": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "challengeDaily_happy_streak": "Make {n} wise choices in requests",
+  "@challengeDaily_happy_streak": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "challengeDaily_fix_incidents": "Fix {n} incidents with your crews",
+  "@challengeDaily_fix_incidents": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "challengeDaily_dispatch_crews": "Send crews out {n} times",
+  "@challengeDaily_dispatch_crews": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "challengeDaily_clear_alerts": "Clear {n} city alerts",
+  "@challengeDaily_clear_alerts": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "challengeDaily_earn_coin_hours": "Earn {n} hours of income",
+  "@challengeDaily_earn_coin_hours": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "challengeDaily_build_services": "Build {n} service buildings",
+  "@challengeDaily_build_services": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "challengeWeeklyTitle": "Weekly sprint",
+  "challengeWeekly_small_village": "Small village week",
+  "challengeWeekly_no_factories": "Clean air week",
+  "challengeWeekly_tight_budget": "Tight budget week",
+  "challengeWeekly_rainy_week": "Rainy week",
+  "challengeWeekly_services_first": "Services first",
+  "challengeWeekly_neighbors_matter": "Good neighbours week",
+  "challengeWeekly_hill_town": "Hill town week",
+  "challengeWeekly_market_town": "Market town week",
+  "challengeSprintGoal_population": "Grow to {n} residents",
+  "@challengeSprintGoal_population": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      }
+    }
+  },
+  "challengeSprintGoal_happiness": "Raise happiness to {n}",
+  "@challengeSprintGoal_happiness": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      }
+    }
+  },
+  "challengeSprintGoal_income_per_sec": "Reach {n} coins per second",
+  "@challengeSprintGoal_income_per_sec": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      }
+    }
+  },
+  "challengeSprintGoal_service_coverage_pct": "Raise service coverage to {n}%",
+  "@challengeSprintGoal_service_coverage_pct": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      }
+    }
+  },
+  "challengeSprintGoal_good_adjacency_count": "Have {n} buildings with good neighbours",
+  "@challengeSprintGoal_good_adjacency_count": {
+    "placeholders": {
+      "n": {
+        "type": "String"
+      }
+    }
+  },
+  "challengeSprintIdle": "Reach the week's goal within {m} minutes of play. The goal is set when you start.",
+  "@challengeSprintIdle": {
+    "placeholders": {
+      "m": {
+        "type": "int"
+      }
+    }
+  },
+  "challengeSprintStart": "Start sprint",
+  "challengeSprintTimeLeft": "Time left {t}",
+  "@challengeSprintTimeLeft": {
+    "placeholders": {
+      "t": {
+        "type": "String"
+      }
+    }
+  },
+  "challengeSprintWon": "Sprint won: {n} of 3 stars!",
+  "@challengeSprintWon": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "challengeSprintLost": "Time is up. Try again.",
+  "challengeSprintBest": "Best this week: {n} of 3 stars",
+  "@challengeSprintBest": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "challengeSprintOk": "OK",
+  "challengeDecorTitle": "Decor collection",
+  "challengeDecorEmpty": "Win weekly sprints to collect decor.",
+  "decor_oak_grove_name": "Oak grove",
+  "decor_rose_garden_name": "Rose garden",
+  "decor_lantern_row_name": "Lantern row",
+  "decor_pond_name": "Pond",
+  "decor_clock_post_name": "Clock post",
+  "decor_kite_flags_name": "Kite flags",
+  "decor_bandstand_name": "Bandstand",
+  "decor_bench_set_name": "Bench set",
+  "landmark_town_clock_tower_name": "Clock tower",
+  "landmark_town_clock_tower_aura": "Residents everywhere are a little happier.",
+  "landmark_grand_fountain_name": "Grand fountain",
+  "landmark_grand_fountain_aura": "Good answers to requests pay more.",
+  "landmark_lighthouse_name": "Lighthouse",
+  "landmark_lighthouse_aura": "Every disaster warning comes earlier.",
+  "landmark_old_library_name": "Old library",
+  "landmark_old_library_aura": "Cheaper upgrades and bigger challenge rewards.",
+  "landmark_botanical_garden_name": "Botanical garden",
+  "landmark_botanical_garden_aura": "Happier residents and faster recovery after a disaster.",
+  "landmark_observatory_name": "Observatory",
+  "landmark_observatory_aura": "Bigger collections and longer earnings while you are away.",
+  "landmark_central_station_name": "Central station",
+  "landmark_central_station_aura": "Smoother traffic and more income.",
+  "landmark_science_museum_name": "Science museum",
+  "landmark_science_museum_aura": "New buildings cost less.",
+  "landmark_sky_bridge_name": "Sky bridge",
+  "landmark_sky_bridge_aura": "Services reach farther.",
+  "landmark_solar_tower_name": "Solar tower",
+  "landmark_solar_tower_aura": "Lower upkeep and more income.",
+  "landmark_harbor_monument_name": "Harbor monument",
+  "landmark_harbor_monument_aura": "More income in every city.",
+  "landmark_wind_garden_name": "Wind garden",
+  "landmark_wind_garden_aura": "Disasters do less damage.",
+  "landmark_grand_market_hall_name": "Grand market hall",
+  "landmark_grand_market_hall_aura": "Finished cities pay more to the region.",
+  "landmark_mayors_hall_name": "Mayor's hall",
+  "landmark_mayors_hall_aura": "Crews work faster and requests pay more.",
+  "landmark_star_plaza_name": "Star plaza",
+  "landmark_star_plaza_aura": "Every new term earns extra stars.",
+  "landmark_eternal_arch_name": "Eternal arch",
+  "landmark_eternal_arch_aura": "Good neighbours count more and landmarks cost less.",
+  "landmarksTitle": "Landmarks",
+  "landmarksIntro": "Great buildings for the whole region. Their bonus works in every city and stays across new terms.",
+  "landmarkStage": "Stage {n} of {m}",
+  "@landmarkStage": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      },
+      "m": {
+        "type": "int"
+      }
+    }
+  },
+  "landmarkBuilding": "Building, {t} left",
+  "@landmarkBuilding": {
+    "placeholders": {
+      "t": {
+        "type": "String"
+      }
+    }
+  },
+  "landmarkLockedStars": "Needs {n} stars",
+  "@landmarkLockedStars": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "landmarkStart": "Build stage {n}",
+  "@landmarkStart": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "landmarkCostCoins": "{coins} coins",
+  "@landmarkCostCoins": {
+    "placeholders": {
+      "coins": {
+        "type": "String"
+      }
+    }
+  },
+  "landmarkCostBoth": "{coins} coins + {gems} gems",
+  "@landmarkCostBoth": {
+    "placeholders": {
+      "coins": {
+        "type": "String"
+      },
+      "gems": {
+        "type": "int"
+      }
+    }
+  },
+  "landmarkBuildTime": "Takes {t} of play",
+  "@landmarkBuildTime": {
+    "placeholders": {
+      "t": {
+        "type": "String"
+      }
+    }
+  },
+  "landmarkComplete": "Complete",
+  "landmarkSpeedGems": "Finish now: {n} gems",
+  "@landmarkSpeedGems": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "landmarkSpeedAd": "Skip {m} min",
+  "@landmarkSpeedAd": {
+    "placeholders": {
+      "m": {
+        "type": "int"
+      }
+    }
+  },
+  "landmarkNeedGems": "Not enough gems",
+  "landmarkBusy": "Two projects at a time. Finish one first.",
+  "landmarkStageToast": "{name}: stage {n} finished!",
+  "@landmarkStageToast": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      },
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "landmarkCompleteToast": "{name} is complete!",
+  "@landmarkCompleteToast": {
+    "placeholders": {
+      "name": {
+        "type": "String"
+      }
+    }
+  },
+  "landmarkRegionStrip": "Landmarks of the region",
+  "landmarkRegionNone": "No landmark yet. Build one from the Landmarks tab.",
+  "newTermCardTitle": "New term",
+  "newTermCardLocked": "Finish every city to open a new term.",
+  "newTermCardReady": "Every city is done. Start a new term and keep what you earned.",
+  "newTermCardTerms": "Terms completed: {n}, permanent income {pct}",
+  "@newTermCardTerms": {
+    "placeholders": {
+      "pct": {
+        "type": "String"
+      },
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "newTermOpen": "Plan the new term",
+  "newTermTitle": "A new term",
+  "newTermKeepsTitle": "You keep",
+  "newTermKeepsBody": "Council levels, stars, gems, decor, landmarks, achievements and your history.",
+  "newTermResetsTitle": "Starts over",
+  "newTermResetsBody": "Coins, the cities and their buildings, quests and records.",
+  "newTermStars": "This term banks {stars} stars ({region} from the cities, {bonus} for finishing).",
+  "@newTermStars": {
+    "placeholders": {
+      "stars": {
+        "type": "int"
+      },
+      "region": {
+        "type": "int"
+      },
+      "bonus": {
+        "type": "int"
+      }
+    }
+  },
+  "newTermPermanent": "Permanent income: {before} now, {after} after this term.",
+  "@newTermPermanent": {
+    "placeholders": {
+      "before": {
+        "type": "String"
+      },
+      "after": {
+        "type": "String"
+      }
+    }
+  },
+  "newTermCharterTitle": "Choose conditions (optional)",
+  "newTermCharterHint": "Harder conditions pay more stars at the end of the term.",
+  "newTermCharterSlots": "Conditions: {used} of {max}",
+  "@newTermCharterSlots": {
+    "placeholders": {
+      "used": {
+        "type": "int"
+      },
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "newTermCharterReward": "Bonus stars: {pct}",
+  "@newTermCharterReward": {
+    "placeholders": {
+      "pct": {
+        "type": "String"
+      }
+    }
+  },
+  "newTermCharterRewardChip": "{pct}",
+  "@newTermCharterRewardChip": {
+    "placeholders": {
+      "pct": {
+        "type": "String"
+      }
+    }
+  },
+  "newTermConflict": "Cannot be combined with another chosen condition.",
+  "newTermFull": "All condition slots are used.",
+  "newTermStart": "Start the new term",
+  "newTermCancel": "Not now",
+  "newTermConfirmTitle": "Start over?",
+  "newTermConfirmBody": "Your cities and coins reset. What you keep stays. This cannot be undone.",
+  "newTermStartedToast": "New term started. +{stars} stars banked.",
+  "@newTermStartedToast": {
+    "placeholders": {
+      "stars": {
+        "type": "int"
+      }
+    }
+  },
+  "charter_scarce_water_name": "Scarce water",
+  "charter_scarce_water_desc": "Water plants give {pct}% less.",
+  "charter_fewer_plots_name": "Fewer plots",
+  "charter_fewer_plots_desc": "Land costs {pct}% more.",
+  "charter_more_incidents_name": "More incidents",
+  "charter_more_incidents_desc": "Incidents appear {pct}% faster.",
+  "charter_stormy_season_name": "Stormy season",
+  "charter_stormy_season_desc": "Disasters hurt {pct}% more.",
+  "charter_pricey_materials_name": "Pricey materials",
+  "charter_pricey_materials_desc": "Building costs {pct}% more.",
+  "charter_slow_economy_name": "Slow economy",
+  "charter_slow_economy_desc": "Income is {pct}% lower.",
+  "charter_picky_residents_name": "Picky residents",
+  "charter_picky_residents_desc": "Thanks for answered requests pay {pct}% less.",
+  "charter_power_shortage_name": "Power shortage",
+  "charter_power_shortage_desc": "Power plants give {pct}% less.",
+  "charter_tight_budget_name": "Tight budget",
+  "charter_tight_budget_desc": "Each city starts with {pct}% fewer coins.",
+  "charter_slow_crews_name": "Slow crews",
+  "charter_slow_crews_desc": "Crews work {pct}% slower.",
+  "charter_grumpy_city_name": "Grumpy city",
+  "charter_grumpy_city_desc": "Each city starts {pct}% less happy.",
+  "charter_no_helpers_name": "No helpers",
+  "charter_no_helpers_desc": "Managers give no income boost.",
+  "charter_short_warning_name": "Short warning",
+  "charter_short_warning_desc": "Disaster warnings are {pct}% shorter.",
+  "charter_costly_upkeep_name": "Costly upkeep",
+  "charter_costly_upkeep_desc": "Service upkeep costs {pct}% more.",
+  "@charter_scarce_water_desc": {
+    "placeholders": {
+      "pct": {
+        "type": "String"
+      }
+    }
+  },
+  "@charter_fewer_plots_desc": {
+    "placeholders": {
+      "pct": {
+        "type": "String"
+      }
+    }
+  },
+  "@charter_more_incidents_desc": {
+    "placeholders": {
+      "pct": {
+        "type": "String"
+      }
+    }
+  },
+  "@charter_stormy_season_desc": {
+    "placeholders": {
+      "pct": {
+        "type": "String"
+      }
+    }
+  },
+  "@charter_pricey_materials_desc": {
+    "placeholders": {
+      "pct": {
+        "type": "String"
+      }
+    }
+  },
+  "@charter_slow_economy_desc": {
+    "placeholders": {
+      "pct": {
+        "type": "String"
+      }
+    }
+  },
+  "@charter_picky_residents_desc": {
+    "placeholders": {
+      "pct": {
+        "type": "String"
+      }
+    }
+  },
+  "@charter_power_shortage_desc": {
+    "placeholders": {
+      "pct": {
+        "type": "String"
+      }
+    }
+  },
+  "@charter_tight_budget_desc": {
+    "placeholders": {
+      "pct": {
+        "type": "String"
+      }
+    }
+  },
+  "@charter_slow_crews_desc": {
+    "placeholders": {
+      "pct": {
+        "type": "String"
+      }
+    }
+  },
+  "@charter_grumpy_city_desc": {
+    "placeholders": {
+      "pct": {
+        "type": "String"
+      }
+    }
+  },
+  "@charter_no_helpers_desc": {
+    "placeholders": {
+      "pct": {
+        "type": "String"
+      }
+    }
+  },
+  "@charter_short_warning_desc": {
+    "placeholders": {
+      "pct": {
+        "type": "String"
+      }
+    }
+  },
+  "@charter_costly_upkeep_desc": {
+    "placeholders": {
+      "pct": {
+        "type": "String"
+      }
+    }
+  },
+  "districtMgrTitle": "District managers",
+  "districtMgrSeats": "Seats: {used} of {max}",
+  "@districtMgrSeats": {
+    "placeholders": {
+      "used": {
+        "type": "int"
+      },
+      "max": {
+        "type": "int"
+      }
+    }
+  },
+  "districtMgrEffect": "A seated manager makes the shops of his district earn {pct}% more and its services reach {pct}% further.",
+  "@districtMgrEffect": {
+    "placeholders": {
+      "pct": {
+        "type": "String"
+      }
+    }
+  },
+  "districtMgrEmptySeat": "Empty. Tap to seat a manager.",
+  "districtMgrPick": "Seat a manager in {district}",
+  "@districtMgrPick": {
+    "placeholders": {
+      "district": {
+        "type": "String"
+      }
+    }
+  },
+  "districtMgrRemove": "Empty the seat",
+  "districtMgrFull": "All seats are used. Empty one first.",
+  "districtMgrElsewhere": "Sits in {district}",
+  "@districtMgrElsewhere": {
+    "placeholders": {
+      "district": {
+        "type": "String"
+      }
+    }
+  },
+  "challengeDecorSpots": "Decor spots: {used} of {max}. Each shown piece adds {pct}% happiness.",
+  "@challengeDecorSpots": {
+    "placeholders": {
+      "used": {
+        "type": "int"
+      },
+      "max": {
+        "type": "int"
+      },
+      "pct": {
+        "type": "String"
+      }
+    }
+  },
+  "challengeDecorHint": "Tap a piece to show it on a spot, tap again to take it off.",
+  "challengeDecorFull": "All spots are used. Take one off first.",
+  "finaleRetryBonusAd": "Watch an ad: retry with {n} extra preparation pick",
+  "@finaleRetryBonusAd": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "finaleRetryBonusReady": "Retry bonus ready: {n} extra preparation pick on the next try.",
+  "@finaleRetryBonusReady": {
+    "placeholders": {
+      "n": {
+        "type": "int"
+      }
+    }
+  },
+  "offlineDoubleReward": "Watch an ad: get {amount} more",
+  "@offlineDoubleReward": {
+    "placeholders": {
+      "amount": {
+        "type": "String"
+      }
+    }
+  },
+  "mayorAch_builder_name": "Master Builder",
+  "mayorAch_builder_desc": "Build {target} buildings.",
+  "@mayorAch_builder_desc": {"placeholders": {"target": {"type": "String"}}},
+  "mayorAch_upgrader_name": "Upgrader",
+  "mayorAch_upgrader_desc": "Upgrade buildings {target} times.",
+  "@mayorAch_upgrader_desc": {"placeholders": {"target": {"type": "String"}}},
+  "mayorAch_bubbles_name": "Bubble Catcher",
+  "mayorAch_bubbles_desc": "Tap {target} coin bubbles.",
+  "@mayorAch_bubbles_desc": {"placeholders": {"target": {"type": "String"}}},
+  "mayorAch_flawless_name": "Flawless Rescue",
+  "mayorAch_flawless_desc": "Finish {target} disasters with 3 stars.",
+  "@mayorAch_flawless_desc": {"placeholders": {"target": {"type": "String"}}},
+  "mayorAch_survivor_name": "Storm Veteran",
+  "mayorAch_survivor_desc": "Get through {target} disasters.",
+  "@mayorAch_survivor_desc": {"placeholders": {"target": {"type": "String"}}},
+  "mayorAch_founder_name": "City Founder",
+  "mayorAch_founder_desc": "Finish {target} cities.",
+  "@mayorAch_founder_desc": {"placeholders": {"target": {"type": "String"}}},
+  "mayorAch_landmarks_name": "Landmark Lover",
+  "mayorAch_landmarks_desc": "Complete {target} landmarks.",
+  "@mayorAch_landmarks_desc": {"placeholders": {"target": {"type": "String"}}},
+  "mayorAch_habit_name": "Daily Habit",
+  "mayorAch_habit_desc": "Reach a {target}-day challenge streak.",
+  "@mayorAch_habit_desc": {"placeholders": {"target": {"type": "String"}}},
+  "mayorAch_challenger_name": "Challenger",
+  "mayorAch_challenger_desc": "Complete {target} daily challenges.",
+  "@mayorAch_challenger_desc": {"placeholders": {"target": {"type": "String"}}},
+  "mayorAch_weekly_name": "Weekly Champion",
+  "mayorAch_weekly_desc": "Complete {target} weekly challenges.",
+  "@mayorAch_weekly_desc": {"placeholders": {"target": {"type": "String"}}},
+  "mayorAch_neighbours_name": "Good Neighbours",
+  "mayorAch_neighbours_desc": "Make {target} neighbour bonuses.",
+  "@mayorAch_neighbours_desc": {"placeholders": {"target": {"type": "String"}}},
+  "mayorAch_reelected_name": "Re-elected",
+  "mayorAch_reelected_desc": "Serve {target} terms.",
+  "@mayorAch_reelected_desc": {"placeholders": {"target": {"type": "String"}}},
+  "mayorAch_happytown_name": "Happy Town",
+  "mayorAch_happytown_desc": "Keep satisfaction high for {target} minutes.",
+  "@mayorAch_happytown_desc": {"placeholders": {"target": {"type": "String"}}},
+  "mayorAch_crowd_name": "Growing Crowd",
+  "mayorAch_crowd_desc": "Reach a population of {target}.",
+  "@mayorAch_crowd_desc": {"placeholders": {"target": {"type": "String"}}},
+  "mayorAch_stars_name": "Star Collector",
+  "mayorAch_stars_desc": "Earn {target} stars.",
+  "@mayorAch_stars_desc": {"placeholders": {"target": {"type": "String"}}},
+  "mayorAch_council_name": "Council Voice",
+  "mayorAch_council_desc": "Buy {target} council levels.",
+  "@mayorAch_council_desc": {"placeholders": {"target": {"type": "String"}}},
+  "mayorAch_host_name": "Host With Style",
+  "mayorAch_host_desc": "Serve {target} VIP guests.",
+  "@mayorAch_host_desc": {"placeholders": {"target": {"type": "String"}}},
+  "mayorAch_goldrush_name": "Gold Rush",
+  "mayorAch_goldrush_desc": "Collect {target} golden bubbles.",
+  "@mayorAch_goldrush_desc": {"placeholders": {"target": {"type": "String"}}},
+  "mayorAch_combo_name": "Combo Master",
+  "mayorAch_combo_desc": "Reach a combo of {target}.",
+  "@mayorAch_combo_desc": {"placeholders": {"target": {"type": "String"}}},
+  "mayorAch_dedicated_name": "Dedicated Mayor",
+  "mayorAch_dedicated_desc": "Play for {target} minutes.",
+  "@mayorAch_dedicated_desc": {"placeholders": {"target": {"type": "String"}}},
+  "mayorAch_regular_name": "Regular",
+  "mayorAch_regular_desc": "Play on {target} different days.",
+  "@mayorAch_regular_desc": {"placeholders": {"target": {"type": "String"}}},
+  "mayorAch_neverMiss_name": "Never Miss a Day",
+  "mayorAch_neverMiss_desc": "Reach a {target}-day calendar streak.",
+  "@mayorAch_neverMiss_desc": {"placeholders": {"target": {"type": "String"}}},
+  "mayorAch_keeper_name": "Calendar Keeper",
+  "mayorAch_keeper_desc": "Claim {target} calendar days.",
+  "@mayorAch_keeper_desc": {"placeholders": {"target": {"type": "String"}}},
+  "mayorAch_welcome_name": "Welcome Committee",
+  "mayorAch_welcome_desc": "Greet {target} city visitors.",
+  "@mayorAch_welcome_desc": {"placeholders": {"target": {"type": "String"}}},
+  "mayorAch_solver_name": "Problem Solver",
+  "mayorAch_solver_desc": "Solve {target} city problems.",
+  "@mayorAch_solver_desc": {"placeholders": {"target": {"type": "String"}}},
+  "mayorAch_districts_name": "District Chief",
+  "mayorAch_districts_desc": "Open {target} districts.",
+  "@mayorAch_districts_desc": {"placeholders": {"target": {"type": "String"}}},
+  "mayorAch_decorator_name": "Decorator",
+  "mayorAch_decorator_desc": "Show {target} decor pieces.",
+  "@mayorAch_decorator_desc": {"placeholders": {"target": {"type": "String"}}},
+  "mayorAch_beloved_name": "Beloved Mayor",
+  "mayorAch_beloved_desc": "Reach {target} points of satisfaction.",
+  "@mayorAch_beloved_desc": {"placeholders": {"target": {"type": "String"}}},
+  "mayorAch_homes_name": "Home Sweet Home",
+  "mayorAch_homes_desc": "Finish {target} house levels.",
+  "@mayorAch_homes_desc": {"placeholders": {"target": {"type": "String"}}},
+  "mayorAch_money_name": "Money Machine",
+  "mayorAch_money_desc": "Reach {target} digits of income per second.",
+  "@mayorAch_money_desc": {"placeholders": {"target": {"type": "String"}}},
+  "mayorAch_stone_name": "Stone by Stone",
+  "mayorAch_stone_desc": "Finish {target} landmark stages.",
+  "@mayorAch_stone_desc": {"placeholders": {"target": {"type": "String"}}},
+  "mayorAch_responder_name": "First Responder",
+  "mayorAch_responder_desc": "Call emergency help {target} times.",
+  "@mayorAch_responder_desc": {"placeholders": {"target": {"type": "String"}}},
+  "mayorRank_newcomer": "Newcomer",
+  "mayorRank_volunteer": "Volunteer",
+  "mayorRank_clerk": "Town Clerk",
+  "mayorRank_councillor": "Councillor",
+  "mayorRank_planner": "City Planner",
+  "mayorRank_builder": "Chief Builder",
+  "mayorRank_steward": "Steward",
+  "mayorRank_treasurer": "Treasurer",
+  "mayorRank_deputy": "Deputy Mayor",
+  "mayorRank_mayor": "Mayor",
+  "mayorRank_seniormayor": "Senior Mayor",
+  "mayorRank_governor": "Governor",
+  "mayorRank_grandmayor": "Grand Mayor",
+  "mayorRank_legend": "Living Legend",
+  "visitor_inspector_name": "Inspector",
+  "visitor_inspector_text": "A city inspector admires your streets and offers a reward.",
+  "visitor_tourists_name": "Tourist Group",
+  "visitor_tourists_text": "A bus of tourists wants to spend money in your town.",
+  "visitor_foodtruck_name": "Food Truck",
+  "visitor_foodtruck_text": "A food truck parks by the square and the smell fills the air.",
+  "visitor_schooltrip_name": "School Trip",
+  "visitor_schooltrip_text": "A class of cheerful children visits the town hall.",
+  "visitor_band_name": "Street Band",
+  "visitor_band_text": "A street band starts playing and the whole town hums along.",
+  "visitor_filmcrew_name": "Film Crew",
+  "visitor_filmcrew_text": "A film crew wants your town as their set.",
+  "visitor_gardenclub_name": "Garden Club",
+  "visitor_gardenclub_text": "The garden club offers to plant flowers along the road.",
+  "visitor_cyclists_name": "Cycling Tour",
+  "visitor_cyclists_text": "A cycling tour rolls in and needs a place to rest.",
+  "visitor_balloons_name": "Balloon Seller",
+  "visitor_balloons_text": "A balloon seller fills the square with colour.",
+  "mayorTierBronze": "Bronze",
+  "mayorTierSilver": "Silver",
+  "mayorTierGold": "Gold",
+  "mayorAchTitle": "Achievements",
+  "mayorRankTitle": "Mayor rank",
+  "mayorRankUp": "New rank: {rank}",
+  "@mayorRankUp": {"placeholders": {"rank": {"type": "String"}}},
+  "mayorRankPoints": "{points} rank points",
+  "@mayorRankPoints": {"placeholders": {"points": {"type": "int"}}},
+  "mayorPerkIncome": "Permanent income bonus: {mult}",
+  "@mayorPerkIncome": {"placeholders": {"mult": {"type": "String"}}},
+  "mayorPerkSlot": "Extra daily challenge slot",
+  "mayorPerkOffline": "Longer time away earns income: +{hours} h",
+  "@mayorPerkOffline": {"placeholders": {"hours": {"type": "String"}}},
+  "mayorAchClaim": "Claim",
+  "mayorAchDouble": "Double with an ad",
+  "calendarTitle": "Mayor's calendar",
+  "calendarDay": "Day {day}",
+  "@calendarDay": {"placeholders": {"day": {"type": "int"}}},
+  "calendarClaim": "Claim today's gift",
+  "calendarClaimed": "Come back tomorrow",
+  "calendarStreak": "Streak: {streak} days",
+  "@calendarStreak": {"placeholders": {"streak": {"type": "int"}}},
+  "calendarFreeze": "Freeze saved: {count}",
+  "@calendarFreeze": {"placeholders": {"count": {"type": "int"}}},
+  "calendarFreezeUsed": "A freeze kept your streak safe.",
+  "calendarDropped": "Your streak dropped a step.",
+  "calendarRepairAd": "Save my streak with an ad",
+  "calendarDouble": "Double today's gift with an ad",
+  "calendarChest": "Track chest: day {day}",
+  "@calendarChest": {"placeholders": {"day": {"type": "int"}}},
+  "calendarTrackTitle": "28-day track",
+  "visitorChoose": "Choose a reward",
+  "visitorOptCoins": "Take {minutes} minutes of income now",
+  "@visitorOptCoins": {"placeholders": {"minutes": {"type": "int"}}},
+  "visitorOptBoost": "Income x{mult} for {minutes} minutes",
+  "@visitorOptBoost": {"placeholders": {"mult": {"type": "String"}, "minutes": {"type": "int"}}},
+  "visitorOptSatisfaction": "City happiness +{points}",
+  "@visitorOptSatisfaction": {"placeholders": {"points": {"type": "int"}}},
+  "visitorOptGems": "{gems} gems",
+  "@visitorOptGems": {"placeholders": {"gems": {"type": "int"}}},
+  "visitorOptStars": "{stars} council star",
+  "@visitorOptStars": {"placeholders": {"stars": {"type": "int"}}},
+  "visitorDouble": "Double with an ad",
+  "visitorLater": "Not now",
+  "visitorLeft": "The visitor moved on.",
+  "hubTabDaily": "Daily",
+  "hubTabRank": "Rank",
+  "calendarToday": "Today",
+  "calendarTomorrow": "Tomorrow: day {day}",
+  "@calendarTomorrow": {"placeholders": {"day": {"type": "int"}}},
+  "calendarStreakBest": "Best streak: {streak}",
+  "@calendarStreakBest": {"placeholders": {"streak": {"type": "int"}}},
+  "calendarMissedDays": "Days missed: {count}",
+  "@calendarMissedDays": {"placeholders": {"count": {"type": "int"}}},
+  "calendarMissedCovered": "A saved freeze covers it. Your streak is safe.",
+  "calendarStreakAfter": "Streak after claiming: {streak}",
+  "@calendarStreakAfter": {"placeholders": {"streak": {"type": "int"}}},
+  "calendarRepairHint": "An ad can forgive the missed days. Once every 7 days.",
+  "calendarRepairDone": "Missed days forgiven. Streak saved!",
+  "calendarRepairWait": "Repair is ready again in {days} d",
+  "@calendarRepairWait": {"placeholders": {"days": {"type": "int"}}},
+  "calendarChestOpened": "Track chest opened!",
+  "calendarFixedNote": "A fixed schedule: the same every week, nothing random.",
+  "calendarDayLabel": "{day}",
+  "@calendarDayLabel": {"placeholders": {"day": {"type": "int"}}},
+  "retMinutes": "{minutes} min of income",
+  "@retMinutes": {"placeholders": {"minutes": {"type": "int"}}},
+  "retGotCoins": "+{amount} coins",
+  "@retGotCoins": {"placeholders": {"amount": {"type": "String"}}},
+  "retGotGems": "+{gems} gems",
+  "@retGotGems": {"placeholders": {"gems": {"type": "int"}}},
+  "retGotStars": "+{stars} star",
+  "@retGotStars": {"placeholders": {"stars": {"type": "int"}}},
+  "mayorRankNext": "Next rank: {rank}",
+  "@mayorRankNext": {"placeholders": {"rank": {"type": "String"}}},
+  "mayorRankMax": "Top rank reached!",
+  "mayorRankPointsLeft": "{points} points to go",
+  "@mayorRankPointsLeft": {"placeholders": {"points": {"type": "int"}}},
+  "mayorPerksTitle": "Rank perks",
+  "mayorPerkNone": "No perks yet. Claim medals to rise.",
+  "mayorAchDone": "All medals earned",
+  "mayorClaimAll": "Claim all",
+  "mayorMedalsTitle": "Medals",
+  "visitorTitle": "A visitor is here",
+  "visitorStay": "Leaves in {seconds} s",
+  "@visitorStay": {"placeholders": {"seconds": {"type": "int"}}},
+  "visitorChip": "Visitor: {name}",
+  "@visitorChip": {"placeholders": {"name": {"type": "String"}}},
+  "visitorSecs": "{seconds}s",
+  "@visitorSecs": {"placeholders": {"seconds": {"type": "int"}}},
+  "visitorThanks": "The visitor thanks you!",
+  "calendarClockBack": "Your phone clock is behind. The calendar waits until the date catches up.",
+  "shopWatch": "Watch",
+  "shopToastCoins": "+{amount} coins!",
+  "@shopToastCoins": {"placeholders": {"amount": {"type": "String"}}},
+  "shopToastGems": "+{n} gems!",
+  "@shopToastGems": {"placeholders": {"n": {"type": "int"}}},
+  "shopToastDaily": "+{coins} coins & +{gems} gems!",
+  "@shopToastDaily": {"placeholders": {"coins": {"type": "String"}, "gems": {"type": "int"}}},
+  "shopWheelBoost": "Double income (5m)!",
+  "shopDayLabel": "D{n}",
+  "@shopDayLabel": {"placeholders": {"n": {"type": "int"}}},
+  "buildFreeUpgradeDone": "All buildings upgraded!",
+  "buildFreeUpgradeCounted": "Watch counted",
+  "momentDistrictTitle": "New district!",
+  "momentDistrictBody": "More room to build and grow.",
+  "momentLandmarkTitle": "Landmark complete!",
+  "momentLandmarkBody": "Your city has something to be proud of.",
+  "momentRankTitle": "New rank!",
+  "momentRankBody": "Your medals made you a bigger mayor.",
+  "tapToContinue": "Tap to continue",
+  "termSumTitle": "Your term in numbers",
+  "termSumTime": "Time played",
+  "termSumCities": "Cities finished",
+  "termSumStars": "Stars earned",
+  "termSumResidents": "Most residents",
+  "termSumRequests": "Requests answered",
+  "termSumStorms": "Storms weathered",
+  "termDurationHm": "{h} h {m} min",
+  "@termDurationHm": {"placeholders": {"h": {"type": "int"}, "m": {"type": "int"}}},
+  "termDurationM": "{m} min",
+  "@termDurationM": {"placeholders": {"m": {"type": "int"}}},
+  "termNextCity": "Next term starts in {name}",
+  "@termNextCity": {"placeholders": {"name": {"type": "String"}}},
+  "termNextHint": "A fresh start, with your council, stars and a lasting income bonus.",
+  "adNotReadyToast": "That ad is not ready yet. Nothing was lost, try again in a moment.",
+  "offlineGateHint": "The game needs the internet to run. Check Wi-Fi or mobile data, then tap Retry.",
+  "offlineGateChecking": "Checking...",
+  "offlineGateStill": "Still no connection. We will keep trying.",
+  "loadingFailed": "Something went wrong while loading. Please close the game and open it again.",
+  "termCompleteTitle": "Term complete!"
+}

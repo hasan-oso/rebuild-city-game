@@ -1,0 +1,14 @@
+{
+ "offlineDoubleReward": {
+  "en": "Watch an ad: get {amount} more",
+  "ar": "شاهد إعلانًا: احصل على {amount} إضافية",
+  "tr": "Reklam izle: {amount} daha kazan"
+ },
+ "@offlineDoubleReward": {
+  "placeholders": {
+   "amount": {
+    "type": "String"
+   }
+  }
+ }
+}

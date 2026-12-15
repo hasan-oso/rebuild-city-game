@@ -1,0 +1,96 @@
+// ignore_for_file: avoid_print
+// Probe (kept as .txt so it is not part of the suite): copy to test/sim/zz_probe_test.dart to run.
+// PROBE="ideal,ads,casual,ret" CITY="2,3" SEEDS="1,2,3,...,10" MINGAP=3
+import 'dart:io';
+import 'dart:math' as math;
+import 'package:flutter_test/flutter_test.dart';
+import 'package:omranha/game/config.dart';
+import 'package:omranha/game/engine.dart';
+import 'package:omranha/game/state.dart';
+
+import 'bot.dart';
+import 'sim_support.dart';
+
+BotProfile _p(String n, {required double period, required double watch, bool ads = false, double mult = 1.4, double first = 0, bool ign = false}) =>
+    BotProfile(n, period: period, watch: watch, expectedMult: mult, firstSession: first, stageCapHours: 8, onlyStage: true, ads: ads, adGap: ads ? 180 : 60, ignoreNeighbors: ign);
+
+String _trace(StageResult r, double sec) {
+  if (r.trace.isEmpty) return '-';
+  var best = r.trace.first;
+  for (final t in r.trace) {
+    if ((t.$1 - sec).abs() < (best.$1 - sec).abs()) best = t;
+  }
+  return 'sat ${best.$5.toStringAsFixed(0)} mult ${best.$4.toStringAsFixed(2)} rate/min ${best.$3.toStringAsFixed(0)}';
+}
+
+void main() {
+  test('robust probe', () {
+    final cfg = EconomyConfig.loadFile(Platform.environment["CFG"] ?? "assets/config/economy.json");
+    final kinds = (Platform.environment['PROBE'] ?? 'ideal,ads').split(',');
+    final cities = (Platform.environment['CITY'] ?? '2,3').split(',').map(int.parse);
+    final seeds = (Platform.environment['SEEDS'] ?? '1,2,3,4,5,6,7,8,9,10').split(',').map(int.parse);
+    final minGap = double.tryParse(Platform.environment['MINGAP'] ?? '') ?? 3.0;
+    for (final city in cities) {
+      for (final kind in kinds) {
+        final times = <String>[];
+        for (final seed in seeds) {
+          StageResult r;
+          if (kind == 'ret') {
+            const session = 1200.0, away = 24 * 3600.0 - 1200.0;
+            final e = GameEngine(cfg, GameState(cfg, stage: city - 1), rng: math.Random(seed));
+            final prof = const BotProfile('daily', period: 30, watch: 8, expectedMult: 1.25, firstSession: 5, stageCapHours: 1000, onlyStage: true);
+            r = StageResult(city - 1);
+            var days = 0;
+            final start = DateTime.utc(2026, 3, 2, 8);
+            for (var d = 0; d < 40; d++) {
+              if (d > 0) {
+                e.time += away;
+                e.applyOffline(away);
+              }
+              e.noteDay(start.add(Duration(days: d)));
+              days = d + 1;
+              final res = Bot(e, prof).run(seed * 100 + d, until: e.time + session);
+              r = res.stages.first;
+              if (r.finished) break;
+            }
+            times.add('s$seed ${r.finished ? (e.s.playSeconds / 60).toStringAsFixed(1) : 'NOFIN'}(d$days)');
+            if (!r.finished) print('  ret seed $seed stall: ${r.stall} | sat ${e.satisfaction.toStringAsFixed(0)} mult ${e.cityIncomeMult.toStringAsFixed(2)} pop ${e.population} cap ${e.housingCapacity} claimed ${e.s.questsClaimed}');
+            {
+              final nb = e.cityCfg!.neighbors!;
+              final needs = [for (final v in e.needs) "${v.id}:${v.coverage.toStringAsFixed(2)}/${v.value.toStringAsFixed(0)}"].join(" ");
+              if (!r.finished || Platform.environment["LAYOUT"] == "1") print("  end state: sat ${e.satisfaction.toStringAsFixed(1)} tgt ${e.satisfactionTarget.toStringAsFixed(1)} adj ${e.adjacencySat.toStringAsFixed(1)} cong ${e.trafficCongestion.toStringAsFixed(2)} probs ${e.problems.map((x) => x.kind).toList()} | $needs\n  layout " + [for (final v in e.parcels) if (v.type != null) "#${v.index}:${v.type}${v.level}(" + nb[v.index].where((n) => e.parcels[n].type != null).join(",") + ")"].join(" "));
+            }
+            e.dispose();
+            continue;
+          }
+          final p = switch (kind) {
+            'ideal' => _p('ideal', period: 4, watch: 4),
+            'ads' => _p('ads', period: 4, watch: 4, ads: true),
+            'ign' => _p('ign', period: 4, watch: 4, ads: true, ign: true),
+            'casual' => _p('casual', period: 60, watch: 8, mult: 1.25, first: 20),
+            _ => throw 'kind',
+          };
+          r = runStage(cfg, p, seed, city - 1).stages.first;
+          final min = r.duration / 60;
+          times.add('s$seed ${r.finished ? min.toStringAsFixed(1) : 'NOFIN'}');
+          final buys = [for (final a in r.actions) if (a.$2 != 'card') a];
+          var last = 0.0;
+          String lastName = 'start';
+          final lines = <String>[];
+          for (final a in [...buys, (r.duration, 'end', '', 0.0)]) {
+            final g = a.$1 - last;
+            if (g > minGap * 60 && lines.length < 8) {
+              lines.add('    gap ${(g / 60).toStringAsFixed(1)} min from ${(last / 60).toStringAsFixed(1)} (after $lastName) -> next ${a.$2}:${a.$3} | mid: ${_trace(r, last + g / 2)}');
+            }
+            last = a.$1;
+            lastName = '${a.$2}:${a.$3}';
+          }
+          print('  city $city $kind seed $seed: ${r.finished ? min.toStringAsFixed(1) : 'NOFIN'} min, maxGap ${(r.maxGap / 60).toStringAsFixed(1)} at ${(r.maxGapAt / 60).toStringAsFixed(1)}; avg sat ${(r.satSeconds / math.max(1, r.duration)).toStringAsFixed(0)} avg mult ${(r.multSeconds / math.max(1, r.duration)).toStringAsFixed(2)}');
+          if (Platform.environment['GAPS'] != '0') lines.forEach(print);
+          if (!r.finished) print('    stall: ${r.stall}');
+        }
+        print('TABLE city $city $kind: ${times.join(' | ')}');
+      }
+    }
+  }, timeout: const Timeout(Duration(minutes: 20)));
+}

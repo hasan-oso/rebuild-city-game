@@ -1,0 +1,6 @@
+{
+  "volume": 0.2,
+  "emergencyVolume": 0.24,
+  "fadeMs": 1000,
+  "fadeStepMs": 50
+}

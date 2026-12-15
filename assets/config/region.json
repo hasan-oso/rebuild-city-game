@@ -1,0 +1,21 @@
+{
+ "version": 1,
+ "maxStarsPerCity": 3,
+ "regionIncomePctPerStar": 0.5,
+ "regionIncomeCapPct": 15,
+ "cities": [
+  {"id": "village", "order": 1, "unlockStars": 0, "mastery": {"id": "finale_3", "metric": "finale_stars", "target": 3}},
+  {"id": "town", "order": 2, "unlockStars": 1, "mastery": {"id": "finale_3", "metric": "finale_stars", "target": 3}},
+  {"id": "city", "order": 3, "unlockStars": 3, "mastery": {"id": "no_factory_beside_home", "metric": "factories_beside_homes", "target": 0}},
+  {"id": "harbor", "order": 4, "unlockStars": 5, "mastery": {"id": "contracts_on_time", "metric": "late_contracts", "target": 0}},
+  {"id": "green_city", "order": 5, "unlockStars": 8, "mastery": {"id": "carbon_neutral", "metric": "carbon_balance_max", "target": 0}}
+ ],
+ "milestones": [
+  {"id": "m3", "stars": 3, "gems": 20, "decor": "tree_pack"},
+  {"id": "m6", "stars": 6, "gems": 30, "decor": "fountain"},
+  {"id": "m9", "stars": 9, "gems": 40, "decor": "flag_pack"},
+  {"id": "m12", "stars": 12, "gems": 60, "decor": "garden_arch"},
+  {"id": "m15", "stars": 15, "gems": 100, "decor": "golden_statue"}
+ ],
+ "legacy": {"completedStagesToCities": true, "masteryFromFinaleStars": 3}
+}

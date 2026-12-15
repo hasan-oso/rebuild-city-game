@@ -1,0 +1,133 @@
+{
+ "_note": "City visitors (timed surprise). Times are ACTIVE PLAY seconds (save playSeconds), never the wall clock. Option effects: coinMinutes (minutes of current income), boostMult+boostSeconds (income multiplier for a while), satisfaction (points), gems, stars. adDouble: that option may be doubled by an optional rewarded ad (flag only; doubles coins, gems, satisfaction, boost duration; never stars). Never while an emergency runs, at most one waiting, it expires harmlessly.",
+ "firstAfterSec": 420,
+ "intervalMinSec": 240,
+ "intervalMaxSec": 420,
+ "expireSec": 120,
+ "afterEmergencyDelaySec": 45,
+ "dailyCap": 14,
+ "minCoins": 300,
+ "kinds": [
+  {
+   "id": "inspector",
+   "weight": 3,
+   "options": [
+    {
+     "coinMinutes": 8,
+     "adDouble": true
+    },
+    {
+     "satisfaction": 4
+    }
+   ]
+  },
+  {
+   "id": "tourists",
+   "weight": 3,
+   "options": [
+    {
+     "coinMinutes": 10,
+     "adDouble": true
+    },
+    {
+     "boostMult": 1.5,
+     "boostSeconds": 600
+    }
+   ]
+  },
+  {
+   "id": "foodtruck",
+   "weight": 3,
+   "options": [
+    {
+     "satisfaction": 5
+    },
+    {
+     "coinMinutes": 6,
+     "adDouble": true
+    }
+   ]
+  },
+  {
+   "id": "schooltrip",
+   "weight": 2,
+   "options": [
+    {
+     "gems": 2,
+     "adDouble": true
+    },
+    {
+     "satisfaction": 4
+    }
+   ]
+  },
+  {
+   "id": "band",
+   "weight": 2,
+   "options": [
+    {
+     "boostMult": 2.0,
+     "boostSeconds": 300,
+     "adDouble": true
+    },
+    {
+     "satisfaction": 3
+    }
+   ]
+  },
+  {
+   "id": "filmcrew",
+   "weight": 2,
+   "options": [
+    {
+     "coinMinutes": 15,
+     "adDouble": true
+    },
+    {
+     "gems": 1
+    }
+   ]
+  },
+  {
+   "id": "gardenclub",
+   "weight": 2,
+   "options": [
+    {
+     "satisfaction": 6
+    },
+    {
+     "boostMult": 1.3,
+     "boostSeconds": 900,
+     "adDouble": true
+    }
+   ]
+  },
+  {
+   "id": "cyclists",
+   "weight": 2,
+   "options": [
+    {
+     "coinMinutes": 7
+    },
+    {
+     "boostMult": 1.5,
+     "boostSeconds": 480,
+     "adDouble": true
+    }
+   ]
+  },
+  {
+   "id": "balloons",
+   "weight": 1,
+   "options": [
+    {
+     "gems": 2
+    },
+    {
+     "coinMinutes": 8,
+     "adDouble": true
+    }
+   ]
+  }
+ ]
+}

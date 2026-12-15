@@ -1,0 +1,179 @@
+{
+ "version": 1,
+ "permanentBonus": {
+  "incomeCapPct": 60,
+  "halfLifeTerms": 5
+ },
+ "completion": {
+  "baseStars": 3,
+  "starsPerRegionStar": 0.6,
+  "firstCompletionBonus": 5,
+  "diminishPerTerm": 0.04,
+  "minFactor": 0.5
+ },
+ "charter": {
+  "baseSlots": 1,
+  "maxSlots": 3,
+  "rewardCapPct": 100,
+  "conditions": [
+   {
+    "id": "scarce_water",
+    "effects": {
+     "water_supply_pct": -25
+    },
+    "rewardPct": 20,
+    "conflicts": []
+   },
+   {
+    "id": "fewer_plots",
+    "effects": {
+     "free_plots_pct": -15
+    },
+    "rewardPct": 25,
+    "conflicts": []
+   },
+   {
+    "id": "more_incidents",
+    "effects": {
+     "incident_rate_pct": 50
+    },
+    "rewardPct": 25,
+    "conflicts": [
+     "stormy_season"
+    ]
+   },
+   {
+    "id": "stormy_season",
+    "effects": {
+     "disaster_severity_pct": 25
+    },
+    "rewardPct": 20,
+    "conflicts": [
+     "more_incidents"
+    ]
+   },
+   {
+    "id": "pricey_materials",
+    "effects": {
+     "build_cost_pct": 20
+    },
+    "rewardPct": 20,
+    "conflicts": []
+   },
+   {
+    "id": "slow_economy",
+    "effects": {
+     "income_pct": -15
+    },
+    "rewardPct": 20,
+    "conflicts": [
+     "tight_budget"
+    ]
+   },
+   {
+    "id": "picky_residents",
+    "effects": {
+     "request_patience_pct": -30
+    },
+    "rewardPct": 10,
+    "conflicts": []
+   },
+   {
+    "id": "power_shortage",
+    "effects": {
+     "power_supply_pct": -20
+    },
+    "rewardPct": 20,
+    "conflicts": []
+   },
+   {
+    "id": "tight_budget",
+    "effects": {
+     "start_coins_pct": -50
+    },
+    "rewardPct": 10,
+    "conflicts": [
+     "slow_economy"
+    ]
+   },
+   {
+    "id": "slow_crews",
+    "effects": {
+     "crew_speed_pct": -25
+    },
+    "rewardPct": 15,
+    "conflicts": [
+     "no_helpers"
+    ]
+   },
+   {
+    "id": "grumpy_city",
+    "effects": {
+     "satisfaction_start_pct": -20
+    },
+    "rewardPct": 15,
+    "conflicts": []
+   },
+   {
+    "id": "no_helpers",
+    "effects": {
+     "manager_effect_pct": -100
+    },
+    "rewardPct": 25,
+    "conflicts": [
+     "slow_crews"
+    ]
+   },
+   {
+    "id": "short_warning",
+    "effects": {
+     "warning_sec_pct": -50
+    },
+    "rewardPct": 15,
+    "conflicts": []
+   },
+   {
+    "id": "costly_upkeep",
+    "effects": {
+     "upkeep_cost_pct": 40
+    },
+    "rewardPct": 15,
+    "conflicts": []
+   }
+  ]
+ },
+ "resets": [
+  "coins",
+  "city_maps_and_stage",
+  "quests",
+  "requests_state",
+  "incidents_and_crews",
+  "current_city_stats",
+  "region_records",
+  "region_milestones"
+ ],
+ "keeps": [
+  "council_levels",
+  "banked_stars",
+  "gems",
+  "decor_collection",
+  "landmarks_completed",
+  "achievements",
+  "lifetime_stats",
+  "story_seen",
+  "settings",
+  "ads_counters",
+  "daily_limits",
+  "terms_completed",
+  "term_history",
+  "challenge_streak",
+  "landmark_projects"
+ ],
+ "history": {
+  "maxEntries": 20
+ },
+  "tuning": {
+    "_note": "Engine scales of the charter: fewer_plots (free_plots_pct) is scarce land, districts cost landCostPerFreePlotsPct x its percent more.",
+    "landCostPerFreePlotsPct": 2
+  }
+}

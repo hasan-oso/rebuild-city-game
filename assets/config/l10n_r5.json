@@ -1,0 +1,1028 @@
+{
+ "_note": "R5 strings of cities 4 and 5: key -> {en, ar, tr}. To be merged into lib/l10n/app_{en,ar,tr}.arb by the l10n step (keys starting with `_` are not strings). ICU placeholders keep the names of the existing keys ({count}, {max}, {seconds}, {min}, {pct}, {good}, {amount}).",
+ "stageName4": {
+  "en": "Harbour",
+  "ar": "الميناء",
+  "tr": "Liman"
+ },
+ "stageName5": {
+  "en": "Green Valley",
+  "ar": "الوادي الأخضر",
+  "tr": "Yeşil Vadi"
+ },
+ "stageTag4": {
+  "en": "Make it, store it, ship it before the tide turns.",
+  "ar": "أنتج وخزّن واشحن قبل أن ينقلب المدّ.",
+  "tr": "Üret, depola, gelgit dönmeden gönder."
+ },
+ "stageTag5": {
+  "en": "Power the valley without choking it.",
+  "ar": "شغّل الوادي دون أن تخنقه.",
+  "tr": "Vadiyi boğmadan aydınlat."
+ },
+ "buildingFishery": {
+  "en": "Fish Wharf",
+  "ar": "رصيف السمك",
+  "tr": "Balık İskelesi"
+ },
+ "buildingTradehouse": {
+  "en": "Trading House",
+  "ar": "بيت التجارة",
+  "tr": "Ticaret Evi"
+ },
+ "buildingShipyard": {
+  "en": "Shipyard",
+  "ar": "حوض السفن",
+  "tr": "Tersane"
+ },
+ "buildingFerry": {
+  "en": "Ferry Terminal",
+  "ar": "محطة العبّارات",
+  "tr": "Vapur İskelesi"
+ },
+ "buildingHarbour": {
+  "en": "Grand Harbour",
+  "ar": "الميناء الكبير",
+  "tr": "Büyük Liman"
+ },
+ "buildingGreenhouse": {
+  "en": "Greenhouse",
+  "ar": "الدفيئة",
+  "tr": "Sera"
+ },
+ "buildingEcomarket": {
+  "en": "Eco Market",
+  "ar": "السوق الأخضر",
+  "tr": "Eko Pazar"
+ },
+ "buildingSolarfarm": {
+  "en": "Solar Farm",
+  "ar": "مزرعة الشمس",
+  "tr": "Güneş Çiftliği"
+ },
+ "buildingTechlab": {
+  "en": "Tech Lab",
+  "ar": "مختبر التقنية",
+  "tr": "Teknoloji Laboratuvarı"
+ },
+ "buildingEcotower": {
+  "en": "Eco Tower",
+  "ar": "البرج البيئي",
+  "tr": "Eko Kule"
+ },
+ "bld_dock_name": {
+  "en": "Dock",
+  "ar": "رصيف شحن",
+  "tr": "Rıhtım"
+ },
+ "bld_dock_desc": {
+  "en": "Ships load and unload here. Earns more next to a warehouse or a lighthouse; ships need a berth to take a contract.",
+  "ar": "تُحمَّل السفن وتُفرَّغ هنا. يربح أكثر بجوار مستودع أو منارة، والسفينة تحتاج رصيفاً لتأخذ العقد.",
+  "tr": "Gemiler burada yüklenir ve boşaltılır. Depo ya da fenerin yanında daha çok kazanır; sözleşme için gemiye iskele gerekir."
+ },
+ "bld_warehouse_name": {
+  "en": "Warehouse",
+  "ar": "مستودع",
+  "tr": "Depo"
+ },
+ "bld_warehouse_desc": {
+  "en": "Stores goods until a ship comes. Works best right next to a dock. Trucks bother nearby houses.",
+  "ar": "يخزّن البضائع حتى تصل السفينة. يعمل بأفضل شكل بجوار الرصيف، لكن شاحناته تزعج البيوت القريبة.",
+  "tr": "Gemi gelene kadar malları saklar. İskelenin hemen yanında en iyi çalışır; kamyonlar yakın evleri rahatsız eder."
+ },
+ "bld_cannery_name": {
+  "en": "Cannery",
+  "ar": "مصنع التعليب",
+  "tr": "Konserve Fabrikası"
+ },
+ "bld_cannery_desc": {
+  "en": "Turns the catch into tins of fish for the contracts. Smelly: keep it away from houses and shops.",
+  "ar": "يحوّل الصيد إلى علب سمك للعقود. رائحته قوية، فأبعده عن البيوت والمتاجر.",
+  "tr": "Avı sözleşmeler için konserveye çevirir. Kokar: evlerden ve dükkânlardan uzak tut."
+ },
+ "bld_lighthouse_name": {
+  "en": "Lighthouse",
+  "ar": "منارة",
+  "tr": "Deniz Feneri"
+ },
+ "bld_lighthouse_desc": {
+  "en": "Guides ships through fog and keeps the coast safe. Docks nearby earn more and fog does less harm.",
+  "ar": "ترشد السفن في الضباب وتحمي الساحل. الأرصفة القريبة تربح أكثر والضباب يضرّ أقل.",
+  "tr": "Gemilere sisli havada yol gösterir, kıyıyı güvende tutar. Yakındaki rıhtımlar daha çok kazanır, sis daha az zarar verir."
+ },
+ "bld_terminal_name": {
+  "en": "Cargo Terminal",
+  "ar": "محطة الشحن",
+  "tr": "Kargo Terminali"
+ },
+ "bld_terminal_desc": {
+  "en": "A big harbour for liners and mixed cargo. Needs a large parcel; loud, so keep houses away.",
+  "ar": "ميناء كبير للسفن الضخمة والبضائع المختلطة. يحتاج قطعة كبيرة، وهو صاخب فأبعد البيوت عنه.",
+  "tr": "Büyük gemiler ve karışık yükler için geniş bir liman. Büyük parsel ister; gürültülüdür, evleri uzak tut."
+ },
+ "bld_gasplant_name": {
+  "en": "Gas Plant",
+  "ar": "محطة غاز",
+  "tr": "Gaz Santrali"
+ },
+ "bld_gasplant_desc": {
+  "en": "Cheap and strong power, but it adds carbon and smoke. Keep it far from houses and parks.",
+  "ar": "طاقة رخيصة وقوية، لكنها تضيف كربوناً ودخاناً. أبعدها عن البيوت والحدائق.",
+  "tr": "Ucuz ve güçlü enerji, ama karbon ve duman ekler. Evlerden ve parklardan uzak tut."
+ },
+ "bld_solar_name": {
+  "en": "Solar Field",
+  "ar": "حقل شمسي",
+  "tr": "Güneş Tarlası"
+ },
+ "bld_solar_desc": {
+  "en": "Clean power from the sun. Weaker at night, so pair it with a battery. Neighbours like it.",
+  "ar": "طاقة نظيفة من الشمس. تضعف ليلاً، فاقرنها ببطارية. الجيران يحبونها.",
+  "tr": "Güneşten temiz enerji. Geceleri zayıflar, bu yüzden bir bataryayla eşle. Komşular sever."
+ },
+ "bld_wind_name": {
+  "en": "Wind Turbines",
+  "ar": "توربينات الرياح",
+  "tr": "Rüzgâr Türbinleri"
+ },
+ "bld_wind_desc": {
+  "en": "Steady clean power on the ridge. A little noisy for houses next door.",
+  "ar": "طاقة نظيفة ثابتة على التلّة. فيها ضجيج خفيف للبيوت المجاورة.",
+  "tr": "Tepede düzenli temiz enerji. Yan evler için biraz gürültülü."
+ },
+ "bld_battery_name": {
+  "en": "Battery Bank",
+  "ar": "بنك البطاريات",
+  "tr": "Batarya Bankası"
+ },
+ "bld_battery_desc": {
+  "en": "Stores sunny-day power for the night. Best beside a solar field.",
+  "ar": "يخزّن طاقة النهار المشمس لليل. الأفضل بجوار حقل شمسي.",
+  "tr": "Güneşli günün enerjisini geceye saklar. En iyisi güneş tarlasının yanı."
+ },
+ "bld_recycling_name": {
+  "en": "Recycling Centre",
+  "ar": "مركز إعادة التدوير",
+  "tr": "Geri Dönüşüm Merkezi"
+ },
+ "bld_recycling_desc": {
+  "en": "Handles more garbage than a dump and soaks up carbon. Workshops next door get cheap material.",
+  "ar": "يعالج نفايات أكثر من المكبّ ويمتصّ الكربون. الورش المجاورة تحصل على مواد رخيصة.",
+  "tr": "Çöplükten daha fazla atık işler ve karbonu emer. Yandaki atölyeler ucuz malzeme bulur."
+ },
+ "bld_solarpark_name": {
+  "en": "Solar Park",
+  "ar": "متنزه الطاقة الشمسية",
+  "tr": "Güneş Parkı"
+ },
+ "bld_solarpark_desc": {
+  "en": "A huge field of panels on a large parcel: the cleanest power in the valley.",
+  "ar": "حقل ضخم من الألواح على قطعة كبيرة: أنظف طاقة في الوادي.",
+  "tr": "Büyük bir parselde devasa panel tarlası: vadinin en temiz enerjisi."
+ },
+ "incident_fog": {
+  "en": "Fog bank",
+  "ar": "ضباب كثيف",
+  "tr": "Sis bankı"
+ },
+ "incident_crane_jam": {
+  "en": "Crane jam",
+  "ar": "عطل في الرافعة",
+  "tr": "Vinç arızası"
+ },
+ "incident_fish_spill": {
+  "en": "Fish spill",
+  "ar": "انسكاب أسماك",
+  "tr": "Balık dökülmesi"
+ },
+ "incident_overheat": {
+  "en": "Overheating",
+  "ar": "ارتفاع حرارة",
+  "tr": "Aşırı ısınma"
+ },
+ "incident_pump_fail": {
+  "en": "Pump failure",
+  "ar": "تعطّل المضخّة",
+  "tr": "Pompa arızası"
+ },
+ "incident_grass_fire": {
+  "en": "Grass fire",
+  "ar": "حريق عشب",
+  "tr": "Ot yangını"
+ },
+ "p4_finale_title": {
+  "en": "Fog and sea storm",
+  "ar": "ضباب وعاصفة بحرية",
+  "tr": "Sis ve deniz fırtınası"
+ },
+ "p4_finale_warn": {
+  "en": "Thick fog and a storm are rolling in from the sea. Get the harbour ready!",
+  "ar": "ضباب كثيف وعاصفة قادمان من البحر. جهّز الميناء!",
+  "tr": "Denizden yoğun sis ve fırtına geliyor. Limanı hazırla!"
+ },
+ "p4_opt_seawall": {
+  "en": "Sea wall",
+  "ar": "جدار بحري",
+  "tr": "Deniz seti"
+ },
+ "p4_opt_seawall_desc": {
+  "en": "Shields a district from the waves.",
+  "ar": "يحمي حيّاً من الأمواج.",
+  "tr": "Bir mahalleyi dalgalardan korur."
+ },
+ "p4_opt_beacons": {
+  "en": "Fog beacons",
+  "ar": "منارات الضباب",
+  "tr": "Sis fenerleri"
+ },
+ "p4_opt_beacons_desc": {
+  "en": "Keeps one building working through the fog.",
+  "ar": "يُبقي مبنى واحداً يعمل وسط الضباب.",
+  "tr": "Bir binayı sis boyunca çalışır tutar."
+ },
+ "p4_opt_tugs": {
+  "en": "Extra tugboats",
+  "ar": "قاطرات إضافية",
+  "tr": "Ek römorkörler"
+ },
+ "p4_opt_tugs_desc": {
+  "en": "One more crew for the whole storm.",
+  "ar": "فريق إضافي طوال العاصفة.",
+  "tr": "Fırtına boyunca bir ekip daha."
+ },
+ "p4_opt_harbourhall": {
+  "en": "Harbour hall",
+  "ar": "قاعة الميناء",
+  "tr": "Liman salonu"
+ },
+ "p4_opt_harbourhall_desc": {
+  "en": "A shelter that keeps people safe.",
+  "ar": "مأوى يحمي الناس.",
+  "tr": "İnsanları güvende tutan bir sığınak."
+ },
+ "p4_star3_name": {
+  "en": "Clean quays",
+  "ar": "أرصفة نظيفة",
+  "tr": "Temiz rıhtımlar"
+ },
+ "p4_star3_desc": {
+  "en": "Finish the harbour with no industrial building next to a house.",
+  "ar": "أنهِ الميناء دون أي مبنى صناعي بجوار بيت.",
+  "tr": "Limanı, hiçbir sanayi binası bir evin yanında olmadan bitir."
+ },
+ "p5_finale_title": {
+  "en": "Heat wave and drought",
+  "ar": "موجة حرّ وجفاف",
+  "tr": "Sıcak hava dalgası ve kuraklık"
+ },
+ "p5_finale_warn": {
+  "en": "A heat wave is coming and the rivers are low. Get the valley ready!",
+  "ar": "موجة حرّ قادمة والأنهار منخفضة. جهّز الوادي!",
+  "tr": "Sıcak hava dalgası geliyor, nehirler çekildi. Vadiyi hazırla!"
+ },
+ "p5_opt_shade": {
+  "en": "Shade sails",
+  "ar": "مظلات ظل",
+  "tr": "Gölgelikler"
+ },
+ "p5_opt_shade_desc": {
+  "en": "Cools a district under big sails.",
+  "ar": "تبرّد حيّاً تحت مظلات كبيرة.",
+  "tr": "Bir mahalleyi büyük gölgeliklerle serinletir."
+ },
+ "p5_opt_reserve": {
+  "en": "Reserve power",
+  "ar": "طاقة احتياطية",
+  "tr": "Yedek enerji"
+ },
+ "p5_opt_reserve_desc": {
+  "en": "Keeps one building running during a blackout.",
+  "ar": "يُبقي مبنى واحداً يعمل أثناء انقطاع الكهرباء.",
+  "tr": "Elektrik kesilirken bir binayı çalışır tutar."
+ },
+ "p5_opt_waterteam": {
+  "en": "Water team",
+  "ar": "فريق المياه",
+  "tr": "Su ekibi"
+ },
+ "p5_opt_waterteam_desc": {
+  "en": "One more crew for the whole drought.",
+  "ar": "فريق إضافي طوال الجفاف.",
+  "tr": "Kuraklık boyunca bir ekip daha."
+ },
+ "p5_opt_coolhall": {
+  "en": "Cooling hall",
+  "ar": "قاعة تبريد",
+  "tr": "Serinleme salonu"
+ },
+ "p5_opt_coolhall_desc": {
+  "en": "A cool place that keeps people safe.",
+  "ar": "مكان بارد يحمي الناس.",
+  "tr": "İnsanları güvende tutan serin bir yer."
+ },
+ "p5_star3_name": {
+  "en": "Gas-free valley",
+  "ar": "وادٍ بلا غاز",
+  "tr": "Gazsız vadi"
+ },
+ "p5_star3_desc": {
+  "en": "Finish the valley with no gas plant left standing.",
+  "ar": "أنهِ الوادي دون أن تبقى أي محطة غاز.",
+  "tr": "Vadiyi, tek bir gaz santrali kalmadan bitir."
+ },
+ "good_fish": {
+  "en": "Tinned fish",
+  "ar": "سمك معلّب",
+  "tr": "Konserve balık"
+ },
+ "good_tools": {
+  "en": "Tools",
+  "ar": "أدوات",
+  "tr": "Aletler"
+ },
+ "good_any": {
+  "en": "Mixed cargo",
+  "ar": "بضائع مختلطة",
+  "tr": "Karışık yük"
+ },
+ "contract_title": {
+  "en": "Trade contracts",
+  "ar": "عقود التجارة",
+  "tr": "Ticaret sözleşmeleri"
+ },
+ "contract_offer": {
+  "en": "A ship wants {amount} x {good} before it sails.",
+  "ar": "سفينة تريد {amount} × {good} قبل أن تبحر.",
+  "tr": "Bir gemi yola çıkmadan önce {amount} adet {good} istiyor."
+ },
+ "contract_accept": {
+  "en": "Accept contract",
+  "ar": "اقبل العقد",
+  "tr": "Sözleşmeyi kabul et"
+ },
+ "contract_skip": {
+  "en": "Not this time",
+  "ar": "ليس هذه المرة",
+  "tr": "Bu sefer olmaz"
+ },
+ "contract_progress": {
+  "en": "{amount} of {max} loaded",
+  "ar": "تم تحميل {amount} من {max}",
+  "tr": "{amount} / {max} yüklendi"
+ },
+ "contract_done": {
+  "en": "Delivered on time!",
+  "ar": "سُلِّمت في الوقت المحدد!",
+  "tr": "Zamanında teslim edildi!"
+ },
+ "contract_late": {
+  "en": "Late: the reward is halved.",
+  "ar": "تأخّر التسليم: المكافأة النصف.",
+  "tr": "Geç kaldı: ödül yarıya indi."
+ },
+ "contract_full": {
+  "en": "Warehouse full",
+  "ar": "المستودع ممتلئ",
+  "tr": "Depo dolu"
+ },
+ "contract_fish_small_name": {
+  "en": "Small fish order",
+  "ar": "طلب سمك صغير",
+  "tr": "Küçük balık siparişi"
+ },
+ "contract_fish_big_name": {
+  "en": "Big fish order",
+  "ar": "طلب سمك كبير",
+  "tr": "Büyük balık siparişi"
+ },
+ "contract_tools_small_name": {
+  "en": "Small tool order",
+  "ar": "طلب أدوات صغير",
+  "tr": "Küçük alet siparişi"
+ },
+ "contract_tools_big_name": {
+  "en": "Big tool order",
+  "ar": "طلب أدوات كبير",
+  "tr": "Büyük alet siparişi"
+ },
+ "contract_mixed_liner_name": {
+  "en": "Liner cargo",
+  "ar": "شحنة السفينة الكبيرة",
+  "tr": "Yolcu gemisi yükü"
+ },
+ "quest_contractsDone": {
+  "en": "Deliver {count} trade contracts",
+  "ar": "سلّم {count} عقود تجارية",
+  "tr": "{count} ticaret sözleşmesi teslim et"
+ },
+ "carbon_title": {
+  "en": "Carbon budget",
+  "ar": "ميزانية الكربون",
+  "tr": "Karbon bütçesi"
+ },
+ "carbon_meter": {
+  "en": "Carbon {pct}%",
+  "ar": "الكربون {pct}%",
+  "tr": "Karbon %{pct}"
+ },
+ "carbon_smog": {
+  "en": "Smog is cutting your income and mood.",
+  "ar": "الضباب الدخاني يقلّل دخلك ومزاج الناس.",
+  "tr": "Smog gelirini ve halkın keyfini düşürüyor."
+ },
+ "carbon_clean": {
+  "en": "Clean air: bonus income and a happier town.",
+  "ar": "هواء نظيف: دخل إضافي وبلدة أسعد.",
+  "tr": "Temiz hava: ek gelir ve daha mutlu bir kasaba."
+ },
+ "carbon_tip": {
+  "en": "Gas plants emit carbon. Parks, recycling and solar park take it back.",
+  "ar": "محطات الغاز تنفث الكربون، والحدائق وإعادة التدوير والطاقة الشمسية تعيده.",
+  "tr": "Gaz santralleri karbon salar; parklar, geri dönüşüm ve güneş parkı onu geri alır."
+ },
+ "carbon_power_share": {
+  "en": "Clean power {pct}%",
+  "ar": "الطاقة النظيفة {pct}%",
+  "tr": "Temiz enerji %{pct}"
+ },
+ "quest_carbonBelow": {
+  "en": "Keep carbon under {max}% for {seconds} s",
+  "ar": "أبقِ الكربون تحت {max}% لمدة {seconds} ث",
+  "tr": "Karbonu {seconds} sn boyunca %{max} altında tut"
+ },
+ "quest_cleanPowerShare": {
+  "en": "Get {min}% of your power from clean sources",
+  "ar": "احصل على {min}% من طاقتك من مصادر نظيفة",
+  "tr": "Enerjinin %{min} kadarını temiz kaynaklardan al"
+ },
+ "req_h_early_ship_text": {
+  "en": "A trading ship arrived a day early and wants a berth tonight.",
+  "ar": "وصلت سفينة تجارية قبل موعدها وتريد رصيفاً الليلة.",
+  "tr": "Bir ticaret gemisi bir gün erken geldi ve bu gece rıhtım istiyor."
+ },
+ "req_h_early_ship_a": {
+  "en": "Keep the quay open all night",
+  "ar": "أبقِ الرصيف مفتوحاً طوال الليل",
+  "tr": "Rıhtımı gece boyu açık tut"
+ },
+ "req_h_early_ship_b": {
+  "en": "Keep the harbour quiet",
+  "ar": "حافظ على هدوء الميناء",
+  "tr": "Limanı sessiz tut"
+ },
+ "req_h_fish_smell_text": {
+  "en": "The neighbours say the cannery smells fishy today.",
+  "ar": "يشكو الجيران من رائحة السمك القوية قرب المعلّبات.",
+  "tr": "Komşular konserve fabrikasının bugün balık koktuğunu söylüyor."
+ },
+ "req_h_fish_smell_a": {
+  "en": "Fit smell filters",
+  "ar": "ركّب مرشّحات للرائحة",
+  "tr": "Koku filtresi taktır"
+ },
+ "req_h_fish_smell_b": {
+  "en": "Ask them to be patient",
+  "ar": "اطلب منهم الصبر",
+  "tr": "Sabır göstermelerini iste"
+ },
+ "req_h_gulls_text": {
+  "en": "Seagulls keep snatching fish from the stalls.",
+  "ar": "تخطف النوارس السمك من البسطات باستمرار.",
+  "tr": "Martılar tezgâhlardaki balıkları kapıp duruyor."
+ },
+ "req_h_gulls_a": {
+  "en": "Hire a bird scarer",
+  "ar": "استأجر من يطرد النوارس",
+  "tr": "Martıları kovacak birini tut"
+ },
+ "req_h_gulls_b": {
+  "en": "Let the gulls feast",
+  "ar": "دع النوارس تأكل",
+  "tr": "Martılar doysun"
+ },
+ "req_h_lamp_keeper_text": {
+  "en": "The lighthouse keeper would like a night off.",
+  "ar": "حارس المنارة يطلب ليلة إجازة.",
+  "tr": "Fener bekçisi bir gece izin istiyor."
+ },
+ "req_h_lamp_keeper_a": {
+  "en": "Pay a stand-in",
+  "ar": "ادفع لبديل عنه",
+  "tr": "Yerine birini görevlendir"
+ },
+ "req_h_lamp_keeper_b": {
+  "en": "Let the lamp rest",
+  "ar": "دع المصباح يرتاح",
+  "tr": "Fener bu gece dinlensin"
+ },
+ "req_h_ferry_queue_text": {
+  "en": "A long queue waits for the morning ferry.",
+  "ar": "طابور طويل ينتظر عبّارة الصباح.",
+  "tr": "Sabah vapuru için uzun bir kuyruk bekliyor."
+ },
+ "req_h_ferry_queue_a": {
+  "en": "Add an extra sailing",
+  "ar": "أضف رحلة إضافية",
+  "tr": "Fazladan bir sefer ekle"
+ },
+ "req_h_ferry_queue_b": {
+  "en": "Hand out free tea",
+  "ar": "وزّع الشاي مجاناً",
+  "tr": "Bedava çay dağıt"
+ },
+ "req_h_crates_text": {
+  "en": "Crates are piling up in the street outside the warehouse.",
+  "ar": "تتكدّس الصناديق في الشارع أمام المستودع.",
+  "tr": "Depo önündeki sokakta sandıklar birikiyor."
+ },
+ "req_h_crates_a": {
+  "en": "Build a loading yard",
+  "ar": "ابنِ ساحة تحميل",
+  "tr": "Yükleme alanı yaptır"
+ },
+ "req_h_crates_b": {
+  "en": "Stack them higher",
+  "ar": "كدّسها أعلى",
+  "tr": "Daha yüksek istifle"
+ },
+ "req_h_fish_festival_text": {
+  "en": "The town wants a fish festival on the quay.",
+  "ar": "تريد البلدة مهرجان سمك على الرصيف.",
+  "tr": "Kasaba rıhtımda bir balık festivali istiyor."
+ },
+ "req_h_fish_festival_a": {
+  "en": "Throw the festival",
+  "ar": "أقم المهرجان",
+  "tr": "Festivali düzenle"
+ },
+ "req_h_fish_festival_b": {
+  "en": "Maybe next year",
+  "ar": "ربما في العام القادم",
+  "tr": "Belki seneye"
+ },
+ "req_h_festival_crowd_text": {
+  "en": "The festival drew crowds from the next bay!",
+  "ar": "جذب المهرجان زواراً من الخليج المجاور!",
+  "tr": "Festival komşu körfezden bile kalabalık çekti!"
+ },
+ "req_h_festival_crowd_a": {
+  "en": "Open extra stalls",
+  "ar": "افتح بسطات إضافية",
+  "tr": "Ek tezgâh aç"
+ },
+ "req_h_festival_crowd_b": {
+  "en": "Count the donations",
+  "ar": "عُدّ التبرعات",
+  "tr": "Bağışları say"
+ },
+ "req_h_night_shift_text": {
+  "en": "Dockers ask for a late shift to load before the tide turns.",
+  "ar": "يطلب العمال وردية متأخرة للتحميل قبل أن ينقلب المدّ.",
+  "tr": "Rıhtım işçileri gelgit dönmeden yüklemek için geç vardiya istiyor."
+ },
+ "req_h_night_shift_a": {
+  "en": "Approve the late shift",
+  "ar": "وافق على الوردية المتأخرة",
+  "tr": "Geç vardiyayı onayla"
+ },
+ "req_h_night_shift_b": {
+  "en": "Send them home to rest",
+  "ar": "أرسلهم ليرتاحوا",
+  "tr": "Dinlenmeye gönder"
+ },
+ "req_h_dark_clouds_text": {
+  "en": "Dark clouds are rolling in from the sea.",
+  "ar": "غيوم داكنة تتجمع قادمة من البحر.",
+  "tr": "Denizden kara bulutlar geliyor."
+ },
+ "req_h_dark_clouds_a": {
+  "en": "Tie down the boats and stalls",
+  "ar": "ثبّت القوارب والبسطات",
+  "tr": "Tekneleri ve tezgâhları bağla"
+ },
+ "req_h_dark_clouds_b": {
+  "en": "Trust the weather",
+  "ar": "ثق بالطقس",
+  "tr": "Havaya güven"
+ },
+ "req_h_old_anchor_text": {
+  "en": "Fishermen pulled up a huge old anchor and want it on display.",
+  "ar": "سحب الصيادون مرساة قديمة ضخمة ويريدون عرضها.",
+  "tr": "Balıkçılar çok eski, kocaman bir çapa çıkardı ve sergilenmesini istiyor."
+ },
+ "req_h_old_anchor_a": {
+  "en": "Put it on the square",
+  "ar": "ضعها في الساحة",
+  "tr": "Meydana koy"
+ },
+ "req_h_old_anchor_b": {
+  "en": "Sell it as scrap metal",
+  "ar": "بِعها حديداً قديماً",
+  "tr": "Hurda olarak sat"
+ },
+ "req_h_fish_stall_text": {
+  "en": "A fisherman wants to sell his catch in front of the shop.",
+  "ar": "صياد يريد بيع صيده أمام المتجر.",
+  "tr": "Bir balıkçı avını dükkânın önünde satmak istiyor."
+ },
+ "req_h_fish_stall_a": {
+  "en": "Let him set up a stall",
+  "ar": "دعه يفتح بسطة",
+  "tr": "Tezgâh kurmasına izin ver"
+ },
+ "req_h_fish_stall_b": {
+  "en": "Keep the pavement free",
+  "ar": "أبقِ الرصيف خالياً",
+  "tr": "Kaldırımı boş tut"
+ },
+ "req_h_tourist_boat_text": {
+  "en": "A little tourist boat pulls into the harbour.",
+  "ar": "قارب سياحي صغير يدخل الميناء.",
+  "tr": "Küçük bir turist teknesi limana yanaşıyor."
+ },
+ "req_h_tourist_boat_a": {
+  "en": "Roll out a welcome",
+  "ar": "استقبلهم بترحيب",
+  "tr": "Karşılama yap"
+ },
+ "req_h_tourist_boat_b": {
+  "en": "Charge a docking fee",
+  "ar": "اطلب رسم رصيف",
+  "tr": "İskele ücreti al"
+ },
+ "req_h_tide_clock_text": {
+  "en": "The kids want a big tide clock on the pier.",
+  "ar": "يريد الأطفال ساعة مدّ كبيرة على الرصيف.",
+  "tr": "Çocuklar iskeleye büyük bir gelgit saati istiyor."
+ },
+ "req_h_tide_clock_a": {
+  "en": "Build the clock",
+  "ar": "ابنِ الساعة",
+  "tr": "Saati yaptır"
+ },
+ "req_h_tide_clock_b": {
+  "en": "Not this year",
+  "ar": "ليس هذا العام",
+  "tr": "Bu yıl olmaz"
+ },
+ "req_h_ship_cat_text": {
+  "en": "A ship's cat has moved into the warehouse and refuses to leave.",
+  "ar": "قطة سفينة انتقلت إلى المستودع وترفض المغادرة.",
+  "tr": "Bir gemi kedisi depoya yerleşti ve çıkmak istemiyor."
+ },
+ "req_h_ship_cat_a": {
+  "en": "Adopt the cat",
+  "ar": "تبنَّ القطة",
+  "tr": "Kediyi sahiplen"
+ },
+ "req_h_ship_cat_b": {
+  "en": "Sell the story to a magazine",
+  "ar": "بِع القصة لمجلة",
+  "tr": "Hikâyeyi bir dergiye sat"
+ },
+ "req_h_new_lens_text": {
+  "en": "The lighthouse lamp is dim and needs a new lens.",
+  "ar": "مصباح المنارة خافت ويحتاج عدسة جديدة.",
+  "tr": "Fener lambası loşlaştı, yeni bir mercek gerekiyor."
+ },
+ "req_h_new_lens_a": {
+  "en": "Order a new lens",
+  "ar": "اطلب عدسة جديدة",
+  "tr": "Yeni mercek sipariş et"
+ },
+ "req_h_new_lens_b": {
+  "en": "Polish the old one",
+  "ar": "لمّع القديمة",
+  "tr": "Eskisini parlat"
+ },
+ "req_h_night_noise_text": {
+  "en": "Night loading is noisy for the houses nearby.",
+  "ar": "تحميل الليل مزعج للبيوت القريبة.",
+  "tr": "Gece yükleme yakındaki evleri rahatsız ediyor."
+ },
+ "req_h_night_noise_a": {
+  "en": "Build a sound wall",
+  "ar": "ابنِ جداراً عازلاً للصوت",
+  "tr": "Ses duvarı ördür"
+ },
+ "req_h_night_noise_b": {
+  "en": "Stop loading after dark",
+  "ar": "أوقف التحميل بعد الغروب",
+  "tr": "Akşamdan sonra yüklemeyi durdur"
+ },
+ "req_h_pier_planks_text": {
+  "en": "The old pier planks creak louder every day.",
+  "ar": "ألواح الرصيف القديمة تصرّ أكثر كل يوم.",
+  "tr": "Eski iskele tahtaları her gün daha çok gıcırdıyor."
+ },
+ "req_h_pier_planks_a": {
+  "en": "Replace the planks",
+  "ar": "استبدل الألواح",
+  "tr": "Tahtaları değiştir"
+ },
+ "req_h_pier_planks_b": {
+  "en": "Put up a warning sign",
+  "ar": "ضع لافتة تحذير",
+  "tr": "Uyarı levhası as"
+ },
+ "req_h_chowder_text": {
+  "en": "The cooks offer a pot of chowder for a crate of fish.",
+  "ar": "يعرض الطهاة قدر حساء مقابل صندوق سمك.",
+  "tr": "Aşçılar bir sandık balığa karşılık bir kazan çorba öneriyor."
+ },
+ "req_h_chowder_a": {
+  "en": "Share the chowder with everyone",
+  "ar": "وزّع الحساء على الجميع",
+  "tr": "Çorbayı herkesle paylaş"
+ },
+ "req_h_chowder_b": {
+  "en": "Sell the fish for coins",
+  "ar": "بِع السمك بالنقود",
+  "tr": "Balığı paraya çevir"
+ },
+ "req_g_roof_panels_text": {
+  "en": "Residents ask for solar panels on their roofs.",
+  "ar": "يطلب السكان ألواحاً شمسية على أسطح بيوتهم.",
+  "tr": "Sakinler çatılarına güneş paneli istiyor."
+ },
+ "req_g_roof_panels_a": {
+  "en": "Fund the panels",
+  "ar": "موّل الألواح",
+  "tr": "Panelleri finanse et"
+ },
+ "req_g_roof_panels_b": {
+  "en": "Keep the budget",
+  "ar": "احتفظ بالميزانية",
+  "tr": "Bütçeyi koru"
+ },
+ "req_g_bike_lane_text": {
+  "en": "Cyclists want a safe lane through the valley.",
+  "ar": "يريد راكبو الدراجات مساراً آمناً عبر الوادي.",
+  "tr": "Bisikletliler vadiden geçen güvenli bir şerit istiyor."
+ },
+ "req_g_bike_lane_a": {
+  "en": "Paint the bike lane",
+  "ar": "ارسم مسار الدراجات",
+  "tr": "Bisiklet şeridini çiz"
+ },
+ "req_g_bike_lane_b": {
+  "en": "Keep the road as it is",
+  "ar": "أبقِ الطريق كما هو",
+  "tr": "Yolu olduğu gibi bırak"
+ },
+ "req_g_smoke_day_text": {
+  "en": "The air smells of smoke whenever the gas plant runs.",
+  "ar": "تفوح رائحة دخان كلما اشتغلت محطة الغاز.",
+  "tr": "Gaz santrali çalıştıkça hava duman kokuyor."
+ },
+ "req_g_smoke_day_a": {
+  "en": "Add smoke filters",
+  "ar": "ركّب مرشّحات للدخان",
+  "tr": "Duman filtresi taktır"
+ },
+ "req_g_smoke_day_b": {
+  "en": "Run it only at night",
+  "ar": "شغّلها ليلاً فقط",
+  "tr": "Sadece geceleri çalıştır"
+ },
+ "req_g_compost_text": {
+  "en": "The gardeners would like a compost heap in the park.",
+  "ar": "يرغب البستانيون بكومة سماد عضوي في الحديقة.",
+  "tr": "Bahçıvanlar parka bir kompost yığını istiyor."
+ },
+ "req_g_compost_a": {
+  "en": "Build the compost corner",
+  "ar": "ابنِ ركن السماد",
+  "tr": "Kompost köşesi kur"
+ },
+ "req_g_compost_b": {
+  "en": "Skip it",
+  "ar": "تجاوز الأمر",
+  "tr": "Boş ver"
+ },
+ "req_g_sun_day_text": {
+  "en": "A bright, cloudless day: the panels are overflowing with power.",
+  "ar": "يوم مشمس صافٍ: الألواح تفيض بالطاقة.",
+  "tr": "Güneşli, bulutsuz bir gün: paneller enerjiyle taşıyor."
+ },
+ "req_g_sun_day_a": {
+  "en": "Sell the extra power",
+  "ar": "بِع الطاقة الزائدة",
+  "tr": "Fazla enerjiyi sat"
+ },
+ "req_g_sun_day_b": {
+  "en": "Light the whole valley",
+  "ar": "أضئ الوادي كله",
+  "tr": "Tüm vadiyi aydınlat"
+ },
+ "req_g_wind_hum_text": {
+  "en": "A neighbour says the wind turbine hums at night.",
+  "ar": "يقول جار إن توربين الرياح يطنّ ليلاً.",
+  "tr": "Bir komşu rüzgâr türbininin geceleri vızıldadığını söylüyor."
+ },
+ "req_g_wind_hum_a": {
+  "en": "Fit quiet blades",
+  "ar": "ركّب شفرات هادئة",
+  "tr": "Sessiz kanatlar taktır"
+ },
+ "req_g_wind_hum_b": {
+  "en": "Slow it down at night",
+  "ar": "أبطئه ليلاً",
+  "tr": "Geceleri yavaşlat"
+ },
+ "req_g_battery_tune_text": {
+  "en": "A tech student offers to tune the battery bank.",
+  "ar": "طالب تقنية يعرض ضبط بطاريات التخزين.",
+  "tr": "Bir teknoloji öğrencisi batarya bankasını ayarlamayı teklif ediyor."
+ },
+ "req_g_battery_tune_a": {
+  "en": "Let her tune it",
+  "ar": "دعها تضبطها",
+  "tr": "Ayarlamasına izin ver"
+ },
+ "req_g_battery_tune_b": {
+  "en": "Thank her and decline",
+  "ar": "اشكرها وارفض",
+  "tr": "Teşekkür et ve reddet"
+ },
+ "req_g_recycle_day_text": {
+  "en": "School kids invite you to a recycling day.",
+  "ar": "يدعوك أطفال المدرسة إلى يوم إعادة التدوير.",
+  "tr": "Okul çocukları seni geri dönüşüm gününe çağırıyor."
+ },
+ "req_g_recycle_day_a": {
+  "en": "Join and bring snacks",
+  "ar": "شارك وأحضر وجبات خفيفة",
+  "tr": "Katıl, atıştırmalık götür"
+ },
+ "req_g_recycle_day_b": {
+  "en": "Send the mayor's bike instead",
+  "ar": "أرسل دراجة العمدة بدلاً منك",
+  "tr": "Başkanın bisikletini gönder"
+ },
+ "req_g_dry_gardens_text": {
+  "en": "The gardens look thirsty after a dry week.",
+  "ar": "تبدو الحدائق عطشى بعد أسبوع جاف.",
+  "tr": "Kurak bir haftadan sonra bahçeler susamış görünüyor."
+ },
+ "req_g_dry_gardens_a": {
+  "en": "Water the gardens",
+  "ar": "اسقِ الحدائق",
+  "tr": "Bahçeleri sula"
+ },
+ "req_g_dry_gardens_b": {
+  "en": "Save the water",
+  "ar": "وفّر الماء",
+  "tr": "Suyu biriktir"
+ },
+ "req_g_shade_trees_text": {
+  "en": "People ask for shade trees on the market square.",
+  "ar": "يطلب الناس أشجار ظل في ساحة السوق.",
+  "tr": "İnsanlar pazar meydanına gölge ağaçları istiyor."
+ },
+ "req_g_shade_trees_a": {
+  "en": "Plant the trees",
+  "ar": "ازرع الأشجار",
+  "tr": "Ağaçları dik"
+ },
+ "req_g_shade_trees_b": {
+  "en": "Put up a few umbrellas",
+  "ar": "ضع بضع مظلات",
+  "tr": "Birkaç şemsiye kur"
+ },
+ "req_g_shade_thanks_text": {
+  "en": "The square is cool and busy: shoppers stay longer.",
+  "ar": "الساحة باردة ومزدحمة: يطيل المتسوقون البقاء.",
+  "tr": "Meydan serin ve hareketli: alışverişçiler daha uzun kalıyor."
+ },
+ "req_g_shade_thanks_a": {
+  "en": "Open evening stalls",
+  "ar": "افتح بسطات المساء",
+  "tr": "Akşam tezgâhları aç"
+ },
+ "req_g_shade_thanks_b": {
+  "en": "Collect the market fees",
+  "ar": "اجمع رسوم السوق",
+  "tr": "Pazar harçlarını topla"
+ },
+ "req_g_fountain_text": {
+  "en": "A drinking fountain would cool down the market.",
+  "ar": "نافورة شرب ستخفف الحرارة في السوق.",
+  "tr": "İçme çeşmesi pazarı serinletirdi."
+ },
+ "req_g_fountain_a": {
+  "en": "Build the fountain",
+  "ar": "ابنِ النافورة",
+  "tr": "Çeşmeyi yaptır"
+ },
+ "req_g_fountain_b": {
+  "en": "Sell bottled water",
+  "ar": "بِع المياه المعبأة",
+  "tr": "Şişe suyu sat"
+ },
+ "req_g_retire_gas_text": {
+  "en": "An engineer offers a plan to retire the old gas plant early.",
+  "ar": "تقترح مهندسة خطة لإيقاف محطة الغاز القديمة مبكراً.",
+  "tr": "Bir mühendis eski gaz santralini erkenden emekli etmeyi öneriyor."
+ },
+ "req_g_retire_gas_a": {
+  "en": "Back the plan",
+  "ar": "ادعم الخطة",
+  "tr": "Planı destekle"
+ },
+ "req_g_retire_gas_b": {
+  "en": "Keep the plant running",
+  "ar": "أبقِ المحطة تعمل",
+  "tr": "Santral çalışmaya devam etsin"
+ },
+ "req_g_farm_market_text": {
+  "en": "Farmers want a weekly green market.",
+  "ar": "يريد المزارعون سوقاً أخضر أسبوعياً.",
+  "tr": "Çiftçiler haftalık bir yeşil pazar istiyor."
+ },
+ "req_g_farm_market_a": {
+  "en": "Host the market",
+  "ar": "استضف السوق",
+  "tr": "Pazarı ağırla"
+ },
+ "req_g_farm_market_b": {
+  "en": "Keep the square calm",
+  "ar": "أبقِ الساحة هادئة",
+  "tr": "Meydanı sakin tut"
+ },
+ "req_g_seed_library_text": {
+  "en": "The school would like a seed library for the kids.",
+  "ar": "تريد المدرسة مكتبة بذور للأطفال.",
+  "tr": "Okul çocuklar için bir tohum kütüphanesi istiyor."
+ },
+ "req_g_seed_library_a": {
+  "en": "Start the seed library",
+  "ar": "ابدأ مكتبة البذور",
+  "tr": "Tohum kütüphanesini kur"
+ },
+ "req_g_seed_library_b": {
+  "en": "Not now",
+  "ar": "ليس الآن",
+  "tr": "Şimdi değil"
+ },
+ "req_g_ev_points_text": {
+  "en": "Drivers ask for charging points for electric carts.",
+  "ar": "يطلب السائقون نقاط شحن للعربات الكهربائية.",
+  "tr": "Sürücüler elektrikli arabalar için şarj noktası istiyor."
+ },
+ "req_g_ev_points_a": {
+  "en": "Install charging points",
+  "ar": "ركّب نقاط الشحن",
+  "tr": "Şarj noktaları kur"
+ },
+ "req_g_ev_points_b": {
+  "en": "Wait for next year's budget",
+  "ar": "انتظر ميزانية العام القادم",
+  "tr": "Gelecek yılın bütçesini bekle"
+ },
+ "req_g_owl_text": {
+  "en": "An owl has nested in the old park tree.",
+  "ar": "بومة بنت عشها في شجرة الحديقة القديمة.",
+  "tr": "Parktaki yaşlı ağaca bir baykuş yuva yaptı."
+ },
+ "req_g_owl_a": {
+  "en": "Fence off the tree",
+  "ar": "أحط الشجرة بسياج",
+  "tr": "Ağacı çitle koru"
+ },
+ "req_g_owl_b": {
+  "en": "Sell owl postcards",
+  "ar": "بِع بطاقات البومة",
+  "tr": "Baykuş kartpostalı sat"
+ },
+ "req_g_hot_roofs_text": {
+  "en": "The roofs bake in the afternoon sun.",
+  "ar": "تسخن الأسطح تحت شمس العصر.",
+  "tr": "Çatılar öğleden sonra güneşinde kavruluyor."
+ },
+ "req_g_hot_roofs_a": {
+  "en": "Paint the roofs white",
+  "ar": "اصبغ الأسطح بالأبيض",
+  "tr": "Çatıları beyaza boyat"
+ },
+ "req_g_hot_roofs_b": {
+  "en": "Hand out sun hats",
+  "ar": "وزّع قبعات الشمس",
+  "tr": "Güneş şapkası dağıt"
+ },
+ "req_g_battery_night_text": {
+  "en": "At dusk the batteries are full: the lights could stay on all night.",
+  "ar": "عند الغروب تمتلئ البطاريات: يمكن إبقاء الأنوار طوال الليل.",
+  "tr": "Akşam olunca bataryalar dolu: ışıklar bütün gece yanabilir."
+ },
+ "req_g_battery_night_a": {
+  "en": "Light up the streets",
+  "ar": "أضئ الشوارع",
+  "tr": "Sokakları aydınlat"
+ },
+ "req_g_battery_night_b": {
+  "en": "Save the charge",
+  "ar": "احتفظ بالشحنة",
+  "tr": "Şarjı sakla"
+ }
+}

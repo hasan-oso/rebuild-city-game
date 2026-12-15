@@ -1,0 +1,424 @@
+{
+ "newTermCardTitle": {
+  "en": "New term",
+  "ar": "فترة جديدة",
+  "tr": "Yeni dönem"
+ },
+ "newTermCardLocked": {
+  "en": "Finish every city to open a new term.",
+  "ar": "أنهِ كل المدن لتفتح فترة جديدة.",
+  "tr": "Yeni dönem için tüm şehirleri bitir."
+ },
+ "newTermCardReady": {
+  "en": "Every city is done. Start a new term and keep what you earned.",
+  "ar": "أنهيت كل المدن. ابدأ فترة جديدة واحتفظ بما كسبته.",
+  "tr": "Tüm şehirler bitti. Yeni dönemi başlat, kazandıklarını koru."
+ },
+ "newTermCardTerms": {
+  "en": "Terms completed: {n}, permanent income +{pct}%",
+  "ar": "الفترات المنجزة: {n}، دخل دائم +{pct}%",
+  "tr": "Biten dönem: {n}, kalıcı gelir +%{pct}"
+ },
+ "@newTermCardTerms": {
+  "placeholders": {
+   "n": {
+    "type": "int"
+   },
+   "pct": {
+    "type": "String"
+   }
+  }
+ },
+ "newTermOpen": {
+  "en": "Plan the new term",
+  "ar": "خطّط للفترة الجديدة",
+  "tr": "Yeni dönemi planla"
+ },
+ "newTermTitle": {
+  "en": "A new term",
+  "ar": "فترة جديدة",
+  "tr": "Yeni dönem"
+ },
+ "newTermKeepsTitle": {
+  "en": "You keep",
+  "ar": "تحتفظ بـ",
+  "tr": "Sende kalanlar"
+ },
+ "newTermKeepsBody": {
+  "en": "Council levels, stars, gems, decor, landmarks, achievements and your history.",
+  "ar": "مستويات المجلس والنجوم والجواهر والزينة والمعالم والإنجازات وسجلّك.",
+  "tr": "Meclis seviyeleri, yıldızlar, elmaslar, süsler, anıtlar, başarılar ve geçmişin."
+ },
+ "newTermResetsTitle": {
+  "en": "Starts over",
+  "ar": "يبدأ من جديد",
+  "tr": "Baştan başlar"
+ },
+ "newTermResetsBody": {
+  "en": "Coins, the cities and their buildings, quests and records.",
+  "ar": "العملات والمدن ومبانيها والمهام والسجلات.",
+  "tr": "Para, şehirler ve binaları, görevler ve kayıtlar."
+ },
+ "newTermStars": {
+  "en": "This term banks {stars} stars ({region} from the cities, {bonus} for finishing).",
+  "ar": "هذه الفترة تُضيف {stars} نجمة ({region} من المدن و{bonus} لإتمامها).",
+  "tr": "Bu dönem {stars} yıldız ekler ({region} şehirlerden, {bonus} bitirme için)."
+ },
+ "@newTermStars": {
+  "placeholders": {
+   "stars": {
+    "type": "int"
+   },
+   "region": {
+    "type": "int"
+   },
+   "bonus": {
+    "type": "int"
+   }
+  }
+ },
+ "newTermPermanent": {
+  "en": "Permanent income: +{before}% now, +{after}% after this term.",
+  "ar": "الدخل الدائم: +{before}% الآن، و+{after}% بعد هذه الفترة.",
+  "tr": "Kalıcı gelir: şimdi %{before}, bu dönemden sonra %{after}."
+ },
+ "@newTermPermanent": {
+  "placeholders": {
+   "before": {
+    "type": "String"
+   },
+   "after": {
+    "type": "String"
+   }
+  }
+ },
+ "newTermCharterTitle": {
+  "en": "Choose conditions (optional)",
+  "ar": "اختر شروطًا (اختياري)",
+  "tr": "Koşul seç (isteğe bağlı)"
+ },
+ "newTermCharterHint": {
+  "en": "Harder conditions pay more stars at the end of the term.",
+  "ar": "الشروط الأصعب تمنح نجومًا أكثر في نهاية الفترة.",
+  "tr": "Zor koşullar dönem sonunda daha çok yıldız verir."
+ },
+ "newTermCharterSlots": {
+  "en": "Conditions: {used} of {max}",
+  "ar": "الشروط: {used} من {max}",
+  "tr": "Koşul: {used} / {max}"
+ },
+ "@newTermCharterSlots": {
+  "placeholders": {
+   "used": {
+    "type": "int"
+   },
+   "max": {
+    "type": "int"
+   }
+  }
+ },
+ "newTermCharterReward": {
+  "en": "Bonus stars: +{pct}%",
+  "ar": "نجوم إضافية: +{pct}%",
+  "tr": "Ek yıldız: %{pct}"
+ },
+ "@newTermCharterReward": {
+  "placeholders": {
+   "pct": {
+    "type": "String"
+   }
+  }
+ },
+ "newTermCharterRewardChip": {
+  "en": "+{pct}%",
+  "ar": "+{pct}%",
+  "tr": "+%{pct}"
+ },
+ "@newTermCharterRewardChip": {
+  "placeholders": {
+   "pct": {
+    "type": "String"
+   }
+  }
+ },
+ "newTermConflict": {
+  "en": "Cannot be combined with another chosen condition.",
+  "ar": "لا يمكن جمعه مع شرط آخر مختار.",
+  "tr": "Seçili başka bir koşulla birlikte olmaz."
+ },
+ "newTermFull": {
+  "en": "All condition slots are used.",
+  "ar": "كل خانات الشروط مستخدمة.",
+  "tr": "Tüm koşul yuvaları dolu."
+ },
+ "newTermStart": {
+  "en": "Start the new term",
+  "ar": "ابدأ الفترة الجديدة",
+  "tr": "Yeni dönemi başlat"
+ },
+ "newTermCancel": {
+  "en": "Not now",
+  "ar": "ليس الآن",
+  "tr": "Şimdi değil"
+ },
+ "newTermConfirmTitle": {
+  "en": "Start over?",
+  "ar": "أنبدأ من جديد؟",
+  "tr": "Baştan başlansın mı?"
+ },
+ "newTermConfirmBody": {
+  "en": "Your cities and coins reset. What you keep stays. This cannot be undone.",
+  "ar": "ستُعاد مدنك وعملاتك. ما تحتفظ به يبقى. لا يمكن التراجع.",
+  "tr": "Şehirlerin ve paran sıfırlanır. Sendeki kalanlar durur. Geri alınamaz."
+ },
+ "newTermStartedToast": {
+  "en": "New term started. +{stars} stars banked.",
+  "ar": "بدأت فترة جديدة. أُضيفت {stars} نجمة.",
+  "tr": "Yeni dönem başladı. {stars} yıldız eklendi."
+ },
+ "@newTermStartedToast": {
+  "placeholders": {
+   "stars": {
+    "type": "int"
+   }
+  }
+ },
+ "charter_scarce_water_name": {
+  "en": "Scarce water",
+  "ar": "ندرة المياه",
+  "tr": "Kıt su"
+ },
+ "charter_scarce_water_desc": {
+  "en": "Water plants give {pct}% less.",
+  "ar": "محطات المياه تعطي أقل بـ {pct}%.",
+  "tr": "Su tesisleri %{pct} daha az verir."
+ },
+ "charter_fewer_plots_name": {
+  "en": "Fewer plots",
+  "ar": "أراضٍ أقل",
+  "tr": "Az arsa"
+ },
+ "charter_fewer_plots_desc": {
+  "en": "Land costs {pct}% more.",
+  "ar": "الأرض أغلى بـ {pct}%.",
+  "tr": "Arsa %{pct} daha pahalı."
+ },
+ "charter_more_incidents_name": {
+  "en": "More incidents",
+  "ar": "حوادث أكثر",
+  "tr": "Daha çok olay"
+ },
+ "charter_more_incidents_desc": {
+  "en": "Incidents appear {pct}% faster.",
+  "ar": "الحوادث تظهر أسرع بـ {pct}%.",
+  "tr": "Olaylar %{pct} daha sık çıkar."
+ },
+ "charter_stormy_season_name": {
+  "en": "Stormy season",
+  "ar": "موسم عواصف",
+  "tr": "Fırtınalı mevsim"
+ },
+ "charter_stormy_season_desc": {
+  "en": "Disasters hurt {pct}% more.",
+  "ar": "الكوارث أشد بـ {pct}%.",
+  "tr": "Afetler %{pct} daha çok zarar verir."
+ },
+ "charter_pricey_materials_name": {
+  "en": "Pricey materials",
+  "ar": "مواد غالية",
+  "tr": "Pahalı malzeme"
+ },
+ "charter_pricey_materials_desc": {
+  "en": "Building costs {pct}% more.",
+  "ar": "البناء أغلى بـ {pct}%.",
+  "tr": "İnşaat %{pct} daha pahalı."
+ },
+ "charter_slow_economy_name": {
+  "en": "Slow economy",
+  "ar": "اقتصاد بطيء",
+  "tr": "Yavaş ekonomi"
+ },
+ "charter_slow_economy_desc": {
+  "en": "Income is {pct}% lower.",
+  "ar": "الدخل أقل بـ {pct}%.",
+  "tr": "Gelir %{pct} düşük."
+ },
+ "charter_picky_residents_name": {
+  "en": "Picky residents",
+  "ar": "سكان متطلبون",
+  "tr": "Titiz sakinler"
+ },
+ "charter_picky_residents_desc": {
+  "en": "Thanks for answered requests pay {pct}% less.",
+  "ar": "مكافأة الطلبات أقل بـ {pct}%.",
+  "tr": "Yanıtlanan isteklerin ödülü %{pct} az."
+ },
+ "charter_power_shortage_name": {
+  "en": "Power shortage",
+  "ar": "نقص الكهرباء",
+  "tr": "Elektrik kıtlığı"
+ },
+ "charter_power_shortage_desc": {
+  "en": "Power plants give {pct}% less.",
+  "ar": "محطات الكهرباء تعطي أقل بـ {pct}%.",
+  "tr": "Elektrik santralleri %{pct} daha az verir."
+ },
+ "charter_tight_budget_name": {
+  "en": "Tight budget",
+  "ar": "ميزانية ضيقة",
+  "tr": "Dar bütçe"
+ },
+ "charter_tight_budget_desc": {
+  "en": "Each city starts with {pct}% fewer coins.",
+  "ar": "كل مدينة تبدأ بعملات أقل بـ {pct}%.",
+  "tr": "Her şehir %{pct} daha az parayla başlar."
+ },
+ "charter_slow_crews_name": {
+  "en": "Slow crews",
+  "ar": "فرق بطيئة",
+  "tr": "Yavaş ekipler"
+ },
+ "charter_slow_crews_desc": {
+  "en": "Crews work {pct}% slower.",
+  "ar": "الفرق أبطأ بـ {pct}%.",
+  "tr": "Ekipler %{pct} daha yavaş."
+ },
+ "charter_grumpy_city_name": {
+  "en": "Grumpy city",
+  "ar": "مدينة متذمرة",
+  "tr": "Huysuz şehir"
+ },
+ "charter_grumpy_city_desc": {
+  "en": "Each city starts {pct}% less happy.",
+  "ar": "كل مدينة تبدأ أقل سعادة بـ {pct}%.",
+  "tr": "Her şehir %{pct} daha mutsuz başlar."
+ },
+ "charter_no_helpers_name": {
+  "en": "No helpers",
+  "ar": "بلا مساعدين",
+  "tr": "Yardımcı yok"
+ },
+ "charter_no_helpers_desc": {
+  "en": "Managers give no income boost.",
+  "ar": "المديرون لا يزيدون الدخل.",
+  "tr": "Yöneticiler gelir artırmaz."
+ },
+ "charter_short_warning_name": {
+  "en": "Short warning",
+  "ar": "إنذار قصير",
+  "tr": "Kısa uyarı"
+ },
+ "charter_short_warning_desc": {
+  "en": "Disaster warnings are {pct}% shorter.",
+  "ar": "إنذار الكوارث أقصر بـ {pct}%.",
+  "tr": "Afet uyarısı %{pct} daha kısa."
+ },
+ "charter_costly_upkeep_name": {
+  "en": "Costly upkeep",
+  "ar": "صيانة مكلفة",
+  "tr": "Pahalı bakım"
+ },
+ "charter_costly_upkeep_desc": {
+  "en": "Service upkeep costs {pct}% more.",
+  "ar": "صيانة الخدمات أغلى بـ {pct}%.",
+  "tr": "Hizmet bakımı %{pct} daha pahalı."
+ },
+ "@charter_scarce_water_desc": {
+  "placeholders": {
+   "pct": {
+    "type": "String"
+   }
+  }
+ },
+ "@charter_fewer_plots_desc": {
+  "placeholders": {
+   "pct": {
+    "type": "String"
+   }
+  }
+ },
+ "@charter_more_incidents_desc": {
+  "placeholders": {
+   "pct": {
+    "type": "String"
+   }
+  }
+ },
+ "@charter_stormy_season_desc": {
+  "placeholders": {
+   "pct": {
+    "type": "String"
+   }
+  }
+ },
+ "@charter_pricey_materials_desc": {
+  "placeholders": {
+   "pct": {
+    "type": "String"
+   }
+  }
+ },
+ "@charter_slow_economy_desc": {
+  "placeholders": {
+   "pct": {
+    "type": "String"
+   }
+  }
+ },
+ "@charter_picky_residents_desc": {
+  "placeholders": {
+   "pct": {
+    "type": "String"
+   }
+  }
+ },
+ "@charter_power_shortage_desc": {
+  "placeholders": {
+   "pct": {
+    "type": "String"
+   }
+  }
+ },
+ "@charter_tight_budget_desc": {
+  "placeholders": {
+   "pct": {
+    "type": "String"
+   }
+  }
+ },
+ "@charter_slow_crews_desc": {
+  "placeholders": {
+   "pct": {
+    "type": "String"
+   }
+  }
+ },
+ "@charter_grumpy_city_desc": {
+  "placeholders": {
+   "pct": {
+    "type": "String"
+   }
+  }
+ },
+ "@charter_no_helpers_desc": {
+  "placeholders": {
+   "pct": {
+    "type": "String"
+   }
+  }
+ },
+ "@charter_short_warning_desc": {
+  "placeholders": {
+   "pct": {
+    "type": "String"
+   }
+  }
+ },
+ "@charter_costly_upkeep_desc": {
+  "placeholders": {
+   "pct": {
+    "type": "String"
+   }
+  }
+ }
+}
